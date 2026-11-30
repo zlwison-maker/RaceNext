@@ -2519,10 +2519,10 @@
       "applyBlocked": false,
       "risk": "high_impact",
       "reason": "High-impact race fact cannot be auto-applied in V1. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
-      "status": "pending",
+      "status": "rejected",
       "createdAt": "2026-11-27T06:27:37.951Z",
-      "reviewedAt": null,
-      "reviewReason": null,
+      "reviewedAt": "2026-11-30T08:23:03.879Z",
+      "reviewReason": "Human 2026-11-30：同一地点的英译，不构成地点变化。保留 PR #53 已正式批准的中文起点「外滩金牛广场」。",
       "appliedAt": null
     },
     {
@@ -2562,10 +2562,10 @@
       "applyBlocked": false,
       "risk": "high_impact",
       "reason": "High-impact race fact cannot be auto-applied in V1. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
-      "status": "pending",
+      "status": "rejected",
       "createdAt": "2026-11-27T06:27:37.951Z",
-      "reviewedAt": null,
-      "reviewReason": null,
+      "reviewedAt": "2026-11-30T08:23:03.947Z",
+      "reviewReason": "Human 2026-11-30：官网首页日期未提供枪时，不能替换已核实的 FMG 10K 发枪时间 2027-04-18 10:00（北京时间）。",
       "appliedAt": null
     },
     {
@@ -2605,10 +2605,10 @@
       "applyBlocked": false,
       "risk": "high_impact",
       "reason": "High-impact race fact cannot be auto-applied in V1. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
-      "status": "pending",
+      "status": "rejected",
       "createdAt": "2026-11-27T06:27:37.951Z",
-      "reviewedAt": null,
-      "reviewReason": null,
+      "reviewedAt": "2026-11-30T08:23:04.011Z",
+      "reviewReason": "Human 2026-11-30：沿用 2026-11-20 当届正式竞赛规程来源优先级裁定，保留 FMG 10K 340 m。首页旧口径不构成新事实。",
       "appliedAt": null
     },
     {
@@ -2648,10 +2648,10 @@
       "applyBlocked": false,
       "risk": "high_impact",
       "reason": "High-impact race fact cannot be auto-applied in V1. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
-      "status": "pending",
+      "status": "rejected",
       "createdAt": "2026-11-27T06:27:37.951Z",
-      "reviewedAt": null,
-      "reviewReason": null,
+      "reviewedAt": "2026-11-30T08:23:04.074Z",
+      "reviewReason": "Human 2026-11-30：沿用 2026-11-20 当届正式竞赛规程来源优先级裁定，保留 DMG 100K 5110 m。组别页 5000 m 不构成新事实。",
       "appliedAt": null
     },
     {
@@ -2691,9 +2691,9 @@
       "applyBlocked": false,
       "risk": "low",
       "reason": "Source is extractable but not eligible for automatic application. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
-      "status": "pending",
+      "status": "approved",
       "createdAt": "2026-11-27T06:27:37.951Z",
-      "reviewedAt": null,
+      "reviewedAt": "2026-11-30T08:23:04.136Z",
       "reviewReason": null,
       "appliedAt": null
     },
@@ -2820,9 +2820,9 @@
       "applyBlocked": false,
       "risk": "low",
       "reason": "Source is extractable but not eligible for automatic application. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
-      "status": "pending",
+      "status": "approved",
       "createdAt": "2026-11-27T06:27:37.951Z",
-      "reviewedAt": null,
+      "reviewedAt": "2026-11-30T08:23:04.199Z",
       "reviewReason": null,
       "appliedAt": null
     }
