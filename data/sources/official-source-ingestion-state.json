@@ -42,7 +42,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-05T07:03:31.795Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:34.860Z",
+      "lastCheckedAt": "2026-12-02T21:50:13.508Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -57,7 +57,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-18T07:45:24.555Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:35.452Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.121Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -72,7 +72,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:13.874Z",
+      "lastCheckedAt": "2026-12-02T21:49:52.723Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -87,7 +87,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:19:44.063Z",
+      "lastCheckedAt": "2026-12-02T21:49:14.798Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -102,7 +102,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": null,
-      "lastCheckedAt": "2026-12-01T16:20:08.683Z",
+      "lastCheckedAt": "2026-12-02T21:49:48.356Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -162,7 +162,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:35.748Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.376Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -177,7 +177,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.022Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.493Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -192,7 +192,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.156Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.536Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -207,7 +207,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.543Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.736Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -222,7 +222,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.674Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.961Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -312,7 +312,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-03T07:04:05.899Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:52.007Z",
+      "lastCheckedAt": "2026-12-02T21:50:29.255Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -327,7 +327,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": null,
-      "lastCheckedAt": "2026-12-01T16:20:52.225Z",
+      "lastCheckedAt": "2026-12-02T21:50:29.533Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -342,7 +342,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-03T07:04:14.363Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:54.441Z",
+      "lastCheckedAt": "2026-12-02T21:50:50.286Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -357,7 +357,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T11:03:42.753Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:56.934Z",
+      "lastCheckedAt": "2026-12-02T21:50:51.332Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -365,16 +365,16 @@
       "sourceId": "shanghai-marathon-official-notice-2026",
       "editionId": "shanghai-marathon-2026",
       "lastObservedContentHash": "0e9eaae69ed99c95b93c36f18887013bd86d72f553fbda6c5fc221014654c6ec",
-      "lastSuccessfulExtractionHash": "fd2f565af642f39eebe29114e6cc6eaaf728150d9741cadace82c66324c9372e",
+      "lastSuccessfulExtractionHash": "0e9eaae69ed99c95b93c36f18887013bd86d72f553fbda6c5fc221014654c6ec",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-11-27T06:20:57.175Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:49:35.788Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:05.060Z",
+      "lastCheckedAt": "2026-12-02T21:49:35.788Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "success"
     },
     {
       "sourceId": "hk100-official-home",
@@ -387,7 +387,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:52:48.081Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:35.618Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.267Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -402,7 +402,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:53:20.140Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:35.877Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.431Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -417,7 +417,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:53:56.595Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.283Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.606Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -432,7 +432,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:54:11.277Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.414Z",
+      "lastCheckedAt": "2026-12-02T21:50:14.668Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -447,7 +447,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:54:40.899Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.812Z",
+      "lastCheckedAt": "2026-12-02T21:50:15.014Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -597,7 +597,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-03T07:03:43.117Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:50.099Z",
+      "lastCheckedAt": "2026-12-02T21:50:27.016Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -612,7 +612,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-07T06:17:18.765Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:54.497Z",
+      "lastCheckedAt": "2026-12-02T21:50:50.445Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -627,9 +627,9 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-03T07:01:53.624Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:36.946Z",
+      "lastCheckedAt": "2026-12-02T21:50:15.064Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "validation_error"
     },
     {
       "sourceId": "hk100-hkjogging-2027",
@@ -642,7 +642,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:37.877Z",
+      "lastCheckedAt": "2026-12-02T21:50:26.807Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -717,7 +717,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-03T07:05:22.318Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:59.002Z",
+      "lastCheckedAt": "2026-12-02T21:50:52.413Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -732,7 +732,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-06T07:04:31.237Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:59.005Z",
+      "lastCheckedAt": "2026-12-02T21:50:52.415Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -822,7 +822,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": null,
-      "lastCheckedAt": "2026-12-01T16:21:00.978Z",
+      "lastCheckedAt": "2026-12-02T21:51:13.362Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -837,7 +837,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:01.483Z",
+      "lastCheckedAt": "2026-12-02T21:51:14.175Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_uncertain"
     },
@@ -852,7 +852,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:02.725Z",
+      "lastCheckedAt": "2026-12-02T21:51:15.252Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_uncertain"
     },
@@ -867,7 +867,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:02.980Z",
+      "lastCheckedAt": "2026-12-02T21:51:15.464Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_uncertain"
     },
@@ -882,7 +882,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:03.234Z",
+      "lastCheckedAt": "2026-12-02T21:51:15.674Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -897,7 +897,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:04.584Z",
+      "lastCheckedAt": "2026-12-02T21:51:16.801Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_uncertain"
     },
@@ -912,7 +912,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": null,
-      "lastCheckedAt": "2026-12-01T16:21:05.721Z",
+      "lastCheckedAt": "2026-12-02T21:51:18.418Z",
       "lastFetchStatus": "unsupported_content_type",
       "lastExtractionStatus": "not_attempted"
     },
@@ -927,7 +927,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": null,
-      "lastCheckedAt": "2026-12-01T16:21:08.189Z",
+      "lastCheckedAt": "2026-12-02T21:51:20.110Z",
       "lastFetchStatus": "parse_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -942,7 +942,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-17T08:13:32.886Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:09.441Z",
+      "lastCheckedAt": "2026-12-02T21:51:21.268Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -957,7 +957,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:14.550Z",
+      "lastCheckedAt": "2026-12-02T21:51:28.854Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -972,14 +972,14 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:23:04.505Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:27.413Z",
+      "lastCheckedAt": "2026-12-02T21:51:42.082Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:bab67acdd08456113e86fab4",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "1dc9f7faab36648b43b39bd1b24e42a810c9565ac3b3a576af5321a3f1067f0c",
+      "lastObservedContentHash": "8fd154452647c3d318012a1ff239b3a6b94d3f34b4a4ab22e095dc14fb7fa709",
       "lastSuccessfulExtractionHash": null,
       "lastSuccessfulProvider": null,
       "lastSuccessfulModel": null,
@@ -987,14 +987,14 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:27.414Z",
+      "lastCheckedAt": "2026-12-02T21:51:42.083Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:a0895ed395fd1cec15ccd0b4",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "6b95c623e53672cf96ae042c2866d30a70401e2e4f85170f28e64d064acbdbcf",
+      "lastObservedContentHash": "7c79e4dc26be3b0b42e58ffc76fa779f3a42770c2086b4dff232ce1e6f532cde",
       "lastSuccessfulExtractionHash": null,
       "lastSuccessfulProvider": null,
       "lastSuccessfulModel": null,
@@ -1002,7 +1002,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:32.389Z",
+      "lastCheckedAt": "2026-12-02T21:51:47.839Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1017,9 +1017,9 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-17T08:14:17.548Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:35.811Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "unchanged"
+      "lastCheckedAt": "2026-12-02T21:52:10.775Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "panda-shudao-shan-registration-2027",
@@ -1032,7 +1032,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:36.878Z",
+      "lastCheckedAt": "2026-12-02T21:52:31.760Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1047,7 +1047,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": null,
-      "lastCheckedAt": "2026-12-01T16:21:38.067Z",
+      "lastCheckedAt": "2026-12-02T21:52:32.687Z",
       "lastFetchStatus": "unsupported_content_type",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1077,9 +1077,9 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-28T08:08:34.955Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:59.006Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastCheckedAt": "2026-12-02T21:50:52.415Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "nanjing-marathon-official-2026",
@@ -1137,37 +1137,37 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:22:26.970Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:12.028Z",
+      "lastCheckedAt": "2026-12-02T21:51:23.873Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
     {
       "sourceId": "hengqin-marathon-result-2026",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "195811c4a748dfa63d922d27555af0a4f4f68850e293b96d90f6dd149c822343",
-      "lastSuccessfulExtractionHash": "8154548d2b2ccc942cd841924d7f1aeb8b2438b8cefd5435471572d09e6878e0",
+      "lastObservedContentHash": "7ae699f2d5402efae6a0fb4798beb2dd91960646e66a1dbb1c4e44b988c95c28",
+      "lastSuccessfulExtractionHash": "7ae699f2d5402efae6a0fb4798beb2dd91960646e66a1dbb1c4e44b988c95c28",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-11-30T08:49:02.425Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:51:24.746Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:13.377Z",
+      "lastCheckedAt": "2026-12-02T21:51:24.746Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "success"
     },
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:ee00260daf9747a1f304af5a",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "a2296ab4a0fb3c6e1cf5a19ab1bfaf2d8bad3061f9982f7ecb1aa37c91c907ce",
-      "lastSuccessfulExtractionHash": "a2296ab4a0fb3c6e1cf5a19ab1bfaf2d8bad3061f9982f7ecb1aa37c91c907ce",
+      "lastObservedContentHash": "8c2330dc272bf8888da35f37697e29adc45782e4dda680763839a89e2ed88e8a",
+      "lastSuccessfulExtractionHash": "8c2330dc272bf8888da35f37697e29adc45782e4dda680763839a89e2ed88e8a",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-12-01T16:21:15.829Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:51:30.214Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:15.829Z",
+      "lastCheckedAt": "2026-12-02T21:51:30.214Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "success"
     },
@@ -1182,7 +1182,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-03T07:10:19.584Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:21.894Z",
+      "lastCheckedAt": "2026-12-02T21:51:36.355Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1212,9 +1212,9 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-06T07:06:45.305Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:34.657Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "validation_error"
+      "lastCheckedAt": "2026-12-02T21:51:49.792Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:4f96c7d650d7cdb4128e0168",
@@ -1242,7 +1242,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:20:06.627Z",
+      "lastCheckedAt": "2026-12-02T21:49:47.017Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1257,7 +1257,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:42.669Z",
+      "lastCheckedAt": "2026-12-02T21:52:35.780Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1272,7 +1272,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:46.644Z",
+      "lastCheckedAt": "2026-12-02T21:52:37.313Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1287,7 +1287,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:48.871Z",
+      "lastCheckedAt": "2026-12-02T21:52:39.305Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1302,7 +1302,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:51.946Z",
+      "lastCheckedAt": "2026-12-02T21:52:55.394Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1317,9 +1317,9 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:53.146Z",
+      "lastCheckedAt": "2026-12-02T21:53:06.369Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "validation_error"
     },
     {
       "sourceId": "ultra-trail-mogan-by-utmb-official-mmg-2027",
@@ -1332,9 +1332,9 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:53.908Z",
+      "lastCheckedAt": "2026-12-02T21:53:18.115Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "validation_error"
     },
     {
       "sourceId": "ultra-trail-mogan-by-utmb-official-emg-2027",
@@ -1347,7 +1347,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:54.675Z",
+      "lastCheckedAt": "2026-12-02T21:53:27.456Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1362,7 +1362,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:54.939Z",
+      "lastCheckedAt": "2026-12-02T21:53:28.597Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1377,7 +1377,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:55.173Z",
+      "lastCheckedAt": "2026-12-02T21:53:28.920Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1392,7 +1392,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:55.422Z",
+      "lastCheckedAt": "2026-12-02T21:53:29.480Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1407,7 +1407,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:55.781Z",
+      "lastCheckedAt": "2026-12-02T21:53:29.717Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1422,9 +1422,9 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:55.964Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastCheckedAt": "2026-12-02T21:53:29.966Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "dalian-100-2027-official-schedule",
@@ -1437,9 +1437,9 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:04.750Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "validation_error"
+      "lastCheckedAt": "2026-12-02T21:54:38.154Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "dalian-100-2027-zuicool-registration",
@@ -1452,7 +1452,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:05.022Z",
+      "lastCheckedAt": "2026-12-02T21:54:59.140Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1467,9 +1467,9 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:05.922Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "validation_error"
+      "lastCheckedAt": "2026-12-02T21:55:00.071Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "dalian-100-2027-official-entry-50k",
@@ -1482,9 +1482,9 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:06.194Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "validation_error"
+      "lastCheckedAt": "2026-12-02T21:55:20.622Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "dalian-100-2027-official-entry-30k",
@@ -1497,9 +1497,9 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:06.469Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "validation_error"
+      "lastCheckedAt": "2026-12-02T21:55:41.605Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "dalian-100-2027-official-rules::announcement:51af2fa00a8bf704c1a0832c",
@@ -1519,60 +1519,60 @@
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:0a3160e7be90dc155f213d5c",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "3bdd8960546c4b853976984b61244c839a6c2fc674c52506068a890cda933540",
-      "lastSuccessfulExtractionHash": "3bdd8960546c4b853976984b61244c839a6c2fc674c52506068a890cda933540",
+      "lastObservedContentHash": "6b982b48e5de3dd73863d6d91b19a8580eed5a82c96a4293534f34ea7f02eb6b",
+      "lastSuccessfulExtractionHash": "6b982b48e5de3dd73863d6d91b19a8580eed5a82c96a4293534f34ea7f02eb6b",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-12-01T16:21:20.641Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:51:35.342Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:20.641Z",
+      "lastCheckedAt": "2026-12-02T21:51:35.342Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "success"
     },
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:dfc1e7a39ea7bb8bf613b69a",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "9619fde2a8d53faf21cfbc7e30e315c6f21cb4812650bd9dda92925e26d3bdd1",
-      "lastSuccessfulExtractionHash": "9619fde2a8d53faf21cfbc7e30e315c6f21cb4812650bd9dda92925e26d3bdd1",
+      "lastObservedContentHash": "f72e87f01ae655f6ddd969e17bbf6af44ed9d63bc7cd0b8d61ba87761b621dbe",
+      "lastSuccessfulExtractionHash": "f72e87f01ae655f6ddd969e17bbf6af44ed9d63bc7cd0b8d61ba87761b621dbe",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-12-01T16:21:21.895Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:51:36.355Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:21.895Z",
+      "lastCheckedAt": "2026-12-02T21:51:36.355Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "success"
     },
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:de95a7a5a673c9aa4fb459fe",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "03a36d3933482314d407a158de1288cc1b60edeca20c7731684f3d1ac9c804b1",
-      "lastSuccessfulExtractionHash": "03a36d3933482314d407a158de1288cc1b60edeca20c7731684f3d1ac9c804b1",
+      "lastObservedContentHash": "d0d9a31211a1f150453902cc89fe1d4afb8908f1b46b8c3791a68d6b01649387",
+      "lastSuccessfulExtractionHash": "d0d9a31211a1f150453902cc89fe1d4afb8908f1b46b8c3791a68d6b01649387",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-12-01T16:21:25.427Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:51:39.935Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:25.427Z",
+      "lastCheckedAt": "2026-12-02T21:51:39.935Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "success"
     },
     {
       "sourceId": "hengqin-marathon-official-2026::announcement:d0c1668ce32c0a76923e4bc6",
       "editionId": "hengqin-marathon-2026",
-      "lastObservedContentHash": "2e690a5333272c05d92a8ff699c44538be5df5028659abeda4b44f40b12c8606",
-      "lastSuccessfulExtractionHash": "2e690a5333272c05d92a8ff699c44538be5df5028659abeda4b44f40b12c8606",
+      "lastObservedContentHash": "fd5af997bf6b450f6c56660219732987dc7d596c50be206aaefa6a74e09de851",
+      "lastSuccessfulExtractionHash": "fd5af997bf6b450f6c56660219732987dc7d596c50be206aaefa6a74e09de851",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-12-01T16:21:30.400Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:51:45.864Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:30.400Z",
+      "lastCheckedAt": "2026-12-02T21:51:45.864Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "success"
     },
@@ -1580,61 +1580,61 @@
       "sourceId": "ultra-trail-mogan-by-utmb-official-home",
       "editionId": "ultra-trail-mogan-by-utmb-2027",
       "lastObservedContentHash": "8e09de19ae7dd6087553f0db83289a20129f02eb929c4b3b16ceaafaa02eb4ea",
-      "lastSuccessfulExtractionHash": "8ca8bc8e9ac0500fe9e1a1cf6e1e3f7d871362e65ee297a19835e21f9089108d",
+      "lastSuccessfulExtractionHash": "8e09de19ae7dd6087553f0db83289a20129f02eb929c4b3b16ceaafaa02eb4ea",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-11-27T06:23:44.116Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:52:40.638Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:50.518Z",
+      "lastCheckedAt": "2026-12-02T21:52:40.638Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "success"
     },
     {
       "sourceId": "ultra-trail-mogan-by-utmb-official-dmg-2027",
       "editionId": "ultra-trail-mogan-by-utmb-2027",
       "lastObservedContentHash": "7360169d5884422b8f17a05d67345a69cbd5317f100406b7e45aafa3552cda06",
-      "lastSuccessfulExtractionHash": "1a6d526f43212b00c32b2bdf399e93778903ee7321c58781176e9f34810e8c5a",
+      "lastSuccessfulExtractionHash": "7360169d5884422b8f17a05d67345a69cbd5317f100406b7e45aafa3552cda06",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-11-27T06:24:26.321Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:52:56.460Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:52.299Z",
+      "lastCheckedAt": "2026-12-02T21:52:56.460Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "success"
     },
     {
       "sourceId": "outopia-mogan-cloud-flower-trail-2027-partner-registration",
       "editionId": "outopia-mogan-cloud-flower-trail-2027",
       "lastObservedContentHash": "a202cad6d05d9ff27b7d62beac8412b8cd7ac967a481ea018bab3fd9fcb3e29b",
-      "lastSuccessfulExtractionHash": "32d115ab8e2191cfb2c31c0580d61b1c44edb31b1bab12321344f74a501f2ecd",
+      "lastSuccessfulExtractionHash": "a202cad6d05d9ff27b7d62beac8412b8cd7ac967a481ea018bab3fd9fcb3e29b",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-11-27T06:25:13.991Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:53:50.461Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:58.066Z",
+      "lastCheckedAt": "2026-12-02T21:53:50.461Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "success"
     },
     {
       "sourceId": "huangshan-huizhou-ancient-city-trail-2027-partner-registration",
       "editionId": "huangshan-huizhou-ancient-city-trail-2027",
       "lastObservedContentHash": "435ae1caa20df65f6628eaa4e5afcadcaade21d0d848fc7dd0ce67f814b3d2f4",
-      "lastSuccessfulExtractionHash": "93d79c7d6c9bfbb49e389ad81a3239c5ba8dfb420d5070d92b1b4ef0880a7490",
+      "lastSuccessfulExtractionHash": "435ae1caa20df65f6628eaa4e5afcadcaade21d0d848fc7dd0ce67f814b3d2f4",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
       "lastSuccessfulPromptVersion": "race-fact-extraction-v1.5",
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
-      "lastSuccessfulExtractionAt": "2026-11-28T08:10:44.892Z",
+      "lastSuccessfulExtractionAt": "2026-12-02T21:54:07.243Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:21:59.752Z",
+      "lastCheckedAt": "2026-12-02T21:54:07.243Z",
       "lastFetchStatus": "success",
-      "lastExtractionStatus": "extraction_error"
+      "lastExtractionStatus": "success"
     },
     {
       "sourceId": "meishan-renshou-half-marathon-2027-official-home",
@@ -1647,7 +1647,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:25:51.799Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:01.163Z",
+      "lastCheckedAt": "2026-12-02T21:54:14.825Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1662,7 +1662,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:25:58.369Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:02.212Z",
+      "lastCheckedAt": "2026-12-02T21:54:15.993Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1677,7 +1677,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:26:08.836Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:03.026Z",
+      "lastCheckedAt": "2026-12-02T21:54:17.173Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1692,9 +1692,9 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:26:09.973Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-01T16:22:03.027Z",
-      "lastFetchStatus": "success",
-      "lastExtractionStatus": "unchanged"
+      "lastCheckedAt": "2026-12-02T21:54:17.173Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     },
     {
       "sourceId": "dalian-100-2027-official-rules::announcement:315e7f7360e1d5c953923d1a",

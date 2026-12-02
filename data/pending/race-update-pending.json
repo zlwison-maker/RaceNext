@@ -2825,6 +2825,49 @@
       "reviewedAt": "2026-11-30T08:23:04.199Z",
       "reviewReason": null,
       "appliedAt": null
+    },
+    {
+      "changeId": "chg-64cb354c50d26c4c569d6f9f",
+      "eventId": "huangshan-huizhou-ancient-city-trail",
+      "editionId": "huangshan-huizhou-ancient-city-trail-2027",
+      "categoryId": null,
+      "entityType": "Edition",
+      "field": "registrationCloseDate",
+      "currentValue": null,
+      "candidateValue": "2027-03-01T23:59:59+08:00",
+      "sourceId": "huangshan-huizhou-ancient-city-trail-2027-partner-registration",
+      "sourceUrl": "https://reg.zuicool.com/38938",
+      "evidenceText": "报名截止时间：2027年3月1日 23:59:59",
+      "evidenceLocator": "text:166-191; untrustedDocumentText",
+      "confidence": 0.95,
+      "fetchedAt": "2026-12-02T21:54:07.243Z",
+      "contentHash": "435ae1caa20df65f6628eaa4e5afcadcaade21d0d848fc7dd0ce67f814b3d2f4",
+      "extractionMethod": "aliyun-qwen-structured-output",
+      "provider": "aliyun-model-studio",
+      "model": "qwen3.8-flash",
+      "promptVersion": "race-fact-extraction-v1.5",
+      "evidence": [
+        {
+          "sourceId": "huangshan-huizhou-ancient-city-trail-2027-partner-registration",
+          "sourceUrl": "https://reg.zuicool.com/38938",
+          "evidenceText": "报名截止时间：2027年3月1日 23:59:59",
+          "evidenceLocator": "text:166-191; untrustedDocumentText",
+          "confidence": 0.95,
+          "fetchedAt": "2026-12-02T21:54:07.243Z",
+          "contentHash": "435ae1caa20df65f6628eaa4e5afcadcaade21d0d848fc7dd0ce67f814b3d2f4",
+          "extractionMethod": "aliyun-qwen-structured-output"
+        }
+      ],
+      "conflict": false,
+      "candidateOptions": [],
+      "applyBlocked": false,
+      "risk": "low",
+      "reason": "Source is extractable but not eligible for automatic application. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
+      "status": "pending",
+      "createdAt": "2026-12-02T21:56:02.590Z",
+      "reviewedAt": null,
+      "reviewReason": null,
+      "appliedAt": null
     }
   ]
 }
