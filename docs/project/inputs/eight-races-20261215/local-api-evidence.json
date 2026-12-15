@@ -1,0 +1,1099 @@
+{
+  "scope": "Built local Next server, list + 33 details. Digest of detail excluding global dataUpdatedAt only. All 25 previous details also match main and live snapshots.",
+  "listStatus": 200,
+  "publicEditions": 33,
+  "publicCategories": 95,
+  "records": [
+    {
+      "editionId": "kailas-gongga-100-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "b64e8bc2b70113dfc408ebd980c9518b30850c482d4617c4c471bac6b9ba6c60",
+      "groups": 3,
+      "hotels": 0,
+      "coursePoints": 26,
+      "assets": [
+        {
+          "path": "/races/kailas-gongga-100/2026/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 200355,
+          "sha256": "fba121a39b1e6999d51f635cd339c1cfd78f0f66218791dcdda1af7ede5e7897"
+        },
+        {
+          "path": "/races/kailas-gongga-100/2026/hero-original.jpeg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 215734,
+          "sha256": "e9d7e5d90bfe83c7e3ea6763d8ba2f9ab41c2304825d8f2c35cbf327fd7597b7"
+        },
+        {
+          "path": "/races/kailas-gongga-100/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 149682,
+          "sha256": "de8a2ce7b7da2c63b13d4f025a734377a67eecf777dd938bea30cc3838c0a9a0"
+        }
+      ]
+    },
+    {
+      "editionId": "beijing-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "c59873c12c152e95cb118c92020b595625bada8019b712771500e3fcb04d359c",
+      "groups": 1,
+      "hotels": 3,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/beijing-marathon/2026/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 201254,
+          "sha256": "0cd9141782cb53a33be5102bec2734a5506ee89bd1ea071349118960f4641ed2"
+        },
+        {
+          "path": "/races/beijing-marathon/2026/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 598272,
+          "sha256": "10ba81b76d1c4e65aa9d6e8ae365d6fc09426f6a098152b8cb11d071b444f846"
+        },
+        {
+          "path": "/races/beijing-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 163910,
+          "sha256": "9e08877549e281d61092db097153941b2a165bfe61b22ba9bf5c3519c1bdfd82"
+        }
+      ]
+    },
+    {
+      "editionId": "xian-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "0ba2b94405c67cef5aaf4e19f5ec98a784669e6beee12f6c82c88641daccff22",
+      "groups": 2,
+      "hotels": 3,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/xian-marathon/2026/cover-original.png",
+          "status": 200,
+          "mime": "image/png",
+          "bytes": 412005,
+          "sha256": "32c95927e96fb6e4ee9f1f75ebde1f118cb0e552dc0393bc5d14b0cb05ace2b1"
+        },
+        {
+          "path": "/races/xian-marathon/2026/hero-original.png",
+          "status": 200,
+          "mime": "image/png",
+          "bytes": 442660,
+          "sha256": "a52d0b31cf550a0c25aff972ddc081f205ca519161862b483786fc6230062133"
+        },
+        {
+          "path": "/races/xian-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 141015,
+          "sha256": "76909ad2241302c4897d1d2a7ea89d80df5e5d0b01b4c7bcb671eb4958f22617"
+        }
+      ]
+    },
+    {
+      "editionId": "chengdu-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "c358f8fd0c1d2d6281022e6a8ebc7a860ce471b7de430dec19ceb1fbd425a989",
+      "groups": 2,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/chengdu-marathon/2026/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 430208,
+          "sha256": "528d4068c45cb9d9b91fa39ccf75a26cffecd50891e05ab91000b17df560896b"
+        },
+        {
+          "path": "/races/chengdu-marathon/2026/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 609031,
+          "sha256": "537907911006abe5e90859541529686aac6095b05d1fbdedc1579c0845ddd5e1"
+        },
+        {
+          "path": "/races/chengdu-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 166223,
+          "sha256": "df8100302e04632aeb862e6544452aee3ee78b59c24ab167f2e4c3070aa9f094"
+        }
+      ]
+    },
+    {
+      "editionId": "tsaigu-kuocang-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "8afcaebe3dd5452b6026e5b51af0905fe602ec6c53e6108ddaadf4c6815c93ed",
+      "groups": 3,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/tsaigu-kuocang/2026/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 440155,
+          "sha256": "5c9a1f4fbbed3cdbde36f1531f0708e472d3e45ae3ba41c2da6e1d9f8f8043fd"
+        },
+        {
+          "path": "/races/tsaigu-kuocang/2026/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 656726,
+          "sha256": "7770ab09f315b8b9cb2869c83d460e76ccc3912b5e710b251b67c19f0d7786ec"
+        },
+        {
+          "path": "/races/tsaigu-kuocang/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 199802,
+          "sha256": "40cc2e5da52236da1b9899c82e3606979d2e231abdf2c60f845e8968fba6a144"
+        }
+      ]
+    },
+    {
+      "editionId": "ninghai-ultra-trail-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "dce03725af9aa5d365be761dae54c66cb99761695fd86bd8b875bc5c363ee6fa",
+      "groups": 3,
+      "hotels": 5,
+      "coursePoints": 21,
+      "assets": [
+        {
+          "path": "/races/ninghai-ultra-trail/2026/cover-original.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 310265,
+          "sha256": "fc0fcaa5efd710216d7234918f5581990a680d6eb2c0251066b07f5606a298f8"
+        },
+        {
+          "path": "/races/ninghai-ultra-trail/2026/hero-original.jpeg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 252661,
+          "sha256": "c1ae54de4312f4f724134121bba57371cc4e535d6cb7fe676e80d75af689d1a9"
+        },
+        {
+          "path": "/races/ninghai-ultra-trail/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 143095,
+          "sha256": "9fc5c3e1b2d5297bf2742e2c4f3cdd74e54de3caf7e355d3618e8378097d0597"
+        }
+      ]
+    },
+    {
+      "editionId": "nanjing-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "944daff01aeb479454395c3fd94e3f6f44166f01f33d1515b0a08426f339e252",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/nanjing-marathon/2026/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 141883,
+          "sha256": "b6d9a3542bd87671710b8fa76a64677c689314902da1d9694b637cf95fd479fc"
+        },
+        {
+          "path": "/races/nanjing-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 112504,
+          "sha256": "aa6600c06681b6d4dc25926f5eeb9f4ee36a2cb942c9fe875e61864a7ffeed38"
+        }
+      ]
+    },
+    {
+      "editionId": "shaoxing-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "a44430837ec6563f08aa377094c0b55ada2945c8e660d716958c3ef9e846a879",
+      "groups": 2,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/shaoxing-marathon/2026/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 346599,
+          "sha256": "146a016ffc15349546eb66d330cc76ffba75634f0112d4b1a341f800f92cac1f"
+        },
+        {
+          "path": "/races/shaoxing-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 275680,
+          "sha256": "edfbb883beb19972dc8a0bdfc7e817285d11ca2f22ae8486be1aca1903ec5931"
+        }
+      ]
+    },
+    {
+      "editionId": "shanghai-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "ff02ed9cd70f30f8e01181b08038fe28dcaa35e65b7fb8ec9312429cff023682",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/shanghai-marathon/2026/cover-original.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 181018,
+          "sha256": "22eb77348ae5f14e5dde47347f8a49283ea3a4988ec6d25923da07515f39da97"
+        },
+        {
+          "path": "/races/shanghai-marathon/2026/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 240276,
+          "sha256": "c50669f3855be71a1fbd5b13bc35314e212f0f4074a65622f897cb7e3e23ed20"
+        },
+        {
+          "path": "/races/shanghai-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 158140,
+          "sha256": "64340e2dec1b2d5c04f6e3855df96fbe18336c75b221fe5de1d9eb1957022f4b"
+        }
+      ]
+    },
+    {
+      "editionId": "shenzhen-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "f733bd0e2cf7014d845e7cec0b7e811623bdbb20fa017da75a7f835eeee3d4e2",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/shenzhen-marathon/2026/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 508190,
+          "sha256": "8311750bcb03af69a092d7707c2fc0e1dd391b21cb9b775856f35443bcdd9af2"
+        },
+        {
+          "path": "/races/shenzhen-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 171094,
+          "sha256": "161f5354cb1c8336735a157dd111cfa5d6e58c29407d8396f057fbc696465a83"
+        }
+      ]
+    },
+    {
+      "editionId": "guangzhou-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "e5ff21cdd04896dec9c5f4d092dff7adafb293cd455b088e1b77affa581a8da7",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/guangzhou-marathon/2026/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 173120,
+          "sha256": "30165b857e14f15081b2fbc72e007e3941eb235d4378662ef1879216a4ce13aa"
+        },
+        {
+          "path": "/races/guangzhou-marathon/2026/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 615270,
+          "sha256": "d9b44a967418ea4364756cf5eb81c3cb70b715991e731cf61523508fa2bbcccb"
+        },
+        {
+          "path": "/races/guangzhou-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 130046,
+          "sha256": "f4865bd322bdd8f9b11c061ffd436f2bbe77caa06c5e8b7ed91ccf3b639b8ed8"
+        }
+      ]
+    },
+    {
+      "editionId": "shenzhen-100-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "6d151381f665733ac195e7dd5925186dd42d4bf555bd8ab939050294976efa60",
+      "groups": 5,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/shenzhen-100/2026/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 345980,
+          "sha256": "81f6db7296c836ca943ba2acb99b0cc749800ccfb89aa09319cc3bac5c3bbfda"
+        },
+        {
+          "path": "/races/shenzhen-100/2026/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 345980,
+          "sha256": "81f6db7296c836ca943ba2acb99b0cc749800ccfb89aa09319cc3bac5c3bbfda"
+        },
+        {
+          "path": "/races/shenzhen-100/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 168691,
+          "sha256": "848151c4592879698159e2a87d7fff98b7bdef2376ef1d094d33a27de3cc24d8"
+        }
+      ]
+    },
+    {
+      "editionId": "fuzhou-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "5bfee8abd41a33dddc9c415e0a86310d1bc9ba2aec5fefd03af11d583073a2a8",
+      "groups": 2,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/fuzhou-marathon/2026/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 296515,
+          "sha256": "ed40924406dc826e42c8931766f2f2692bf76fe98945508e94c0a179e5db9428"
+        },
+        {
+          "path": "/races/fuzhou-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 112638,
+          "sha256": "c8ab5e2b7b2a14f115ed6a9cab926f3be5fe1d75d6fe9e0e2dda6f08d9297b5c"
+        }
+      ]
+    },
+    {
+      "editionId": "hengqin-marathon-2026",
+      "detail": 200,
+      "old": true,
+      "digest": "efa6918ded6ccaf7ff98ff2528ce70bc086bbc29e296312472d93b0bd0c081fa",
+      "groups": 2,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/hengqin-marathon/2026/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 184961,
+          "sha256": "4e9184f47830138b570603fce504eb6e4f7efdcc596734b6d933b2f466208b65"
+        },
+        {
+          "path": "/races/hengqin-marathon/2026/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 122449,
+          "sha256": "b34e5c6027a478df09415e54b9fb38c9dacfc6d74d9bbbaa45004044b0e3bba9"
+        }
+      ]
+    },
+    {
+      "editionId": "chongqing-marathon-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "39b603bf335ec5409e4c9a500365b50d20b180e37d2e3fa34e0c6bd16935ac32",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/chongqing-marathon/2027/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 123230,
+          "sha256": "c8c264f4956be084c457739f7a6a1b1c5a4ff5baace89fb32350e698e896b4fb"
+        },
+        {
+          "path": "/races/chongqing-marathon/2027/cover-hero-original.png",
+          "status": 200,
+          "mime": "image/png",
+          "bytes": 699795,
+          "sha256": "c8c4986d136c648de89f0a9b577d7cc4d77196f197e180afbdf60ae1da43d2fe"
+        },
+        {
+          "path": "/races/chongqing-marathon/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 75650,
+          "sha256": "92ddc2cf615938a50e86775b086a1ae8fa75badf39c2cd0e806daed7a2598506"
+        }
+      ]
+    },
+    {
+      "editionId": "xiamen-marathon-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "1d302050de839ae6f352dd7742c49debe49addbef3ed31f77d115d1dbcea93f4",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/xiamen-marathon/2027/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 382715,
+          "sha256": "b176fa562bda7cc4cb60eadc097fdf905e38f0ba401f579bcd5f409648b9e48f"
+        },
+        {
+          "path": "/races/xiamen-marathon/2027/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 579576,
+          "sha256": "a01c4cdc5c38241f5337a9be455928cdb1ea3a32d1e53237b16c6f42a9dc9535"
+        },
+        {
+          "path": "/races/xiamen-marathon/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 144002,
+          "sha256": "cb8cd1843ffc258d93bb6f2e2f95bc521b48fc63bfc034f132da3695d6ce1681"
+        }
+      ]
+    },
+    {
+      "editionId": "guangzhou-100-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "b04e8032219cb4d5cdf8c6fabb2b5aae04b9c77c939af76e76ffaa15c43d42c0",
+      "groups": 4,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/guangzhou-100/2027/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 462195,
+          "sha256": "481155a47eb0189ea38ce924ef7ebb44d0984bda9e118c5946fccc9684d04f1f"
+        },
+        {
+          "path": "/races/guangzhou-100/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 251354,
+          "sha256": "bad51f17c66c9c53c31d586a88a5a80ba56cf4481a35056be8c1e7525fb32694"
+        }
+      ]
+    },
+    {
+      "editionId": "standard-chartered-hong-kong-marathon-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "77d75d1cd1da3431d605b35a854f744dcadde5477bf05bf449c85709a7fed501",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/standard-chartered-hong-kong-marathon/2027/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 224394,
+          "sha256": "0d7e9b306a8de05d8c5862b6b5761722178ed0e3664e6da6050c5f9e0a57b162"
+        },
+        {
+          "path": "/races/standard-chartered-hong-kong-marathon/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 124254,
+          "sha256": "941e5151565d95b3b8952e94daba897e00c5ae1981dc6ae2d618f646cd15b2d7"
+        }
+      ]
+    },
+    {
+      "editionId": "hk100-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "e03cf96d74f5e9bc5867ef5f8065750c60244ba07e0b16e1fd4654cfd13a61e0",
+      "groups": 3,
+      "hotels": 5,
+      "coursePoints": 21,
+      "assets": [
+        {
+          "path": "/races/hk100/2027/cover-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 438769,
+          "sha256": "5d690156a9d89f2f05604fba19e994f6c5cc45ad1499b861de1ae6c092571f12"
+        },
+        {
+          "path": "/races/hk100/2027/hero-display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 246490,
+          "sha256": "1bc3475fa0fe78bdc1350384a9f0d62a84ff9c4233ef8394fa7269eba6a1bb40"
+        },
+        {
+          "path": "/races/hk100/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 181081,
+          "sha256": "1fb520a77b53b892fe321432ceadec289652192027cc4daf9f3f8b2d359c4c78"
+        }
+      ]
+    },
+    {
+      "editionId": "meishan-renshou-half-marathon-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "dd8d4467c13f0711d75ccaf91cd72ba83ec68a12084300326acbd99ba145be44",
+      "groups": 1,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/meishan-renshou-half-marathon/2027/cover-display-v3.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 150949,
+          "sha256": "7662c34534d39700a857de36d4fb6d6522c19158e5c3b6e630d1f35993ed930a"
+        },
+        {
+          "path": "/races/meishan-renshou-half-marathon/2027/hero-display-v2.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 135139,
+          "sha256": "874ae3d4419d7000efa2768bc5f366b1faf47208273196657c4d7551b1cb5387"
+        },
+        {
+          "path": "/races/meishan-renshou-half-marathon/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 82352,
+          "sha256": "2480c4b23a68e1eed2b52f6e667c93b2c56da62f969d0602dd809472737ca249"
+        }
+      ]
+    },
+    {
+      "editionId": "wuxi-marathon-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "64c62666ca21568558a608629188888c4134a7e5453462dca4f49d5b491e766e",
+      "groups": 2,
+      "hotels": 2,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/wuxi-marathon/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 127790,
+          "sha256": "c0e7fef665ee27ab6102a4cf395b49371241fcaec5eddb390de72896560bbb9d"
+        },
+        {
+          "path": "/races/wuxi-marathon/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 175571,
+          "sha256": "3d594d31df7427b9c2d563f26808d97a1ca869c74eeff41076ee2428a079def6"
+        },
+        {
+          "path": "/races/wuxi-marathon/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 88571,
+          "sha256": "36cc5653a26da1ae6edb6c2159e1a815a15dc6eb065438ed2d9b1029e3dbee61"
+        },
+        {
+          "path": "/races/wuxi-marathon/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 104366,
+          "sha256": "06fcc36316608890a8db0b394b787b94d1d74d43ff4bd564e4d85bdbb9832688"
+        },
+        {
+          "path": "/races/wuxi-marathon/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 130947,
+          "sha256": "a0c7e2e8a822692b240b9bf37ed6833a8c1274970bf6b82116fb2007ec31b7c9"
+        }
+      ]
+    },
+    {
+      "editionId": "tengchong-gaoligong-ultra-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "8f6c22e3ebc62eeae0e2090954f3aed835f3589f43b8cf308d732b7481a6afec",
+      "groups": 6,
+      "hotels": 0,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/tengchong-gaoligong-ultra/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 185547,
+          "sha256": "d717fd8d7d2027d80803967f6112393de0fbbc39006b94c4c12719a3978b7e6d"
+        },
+        {
+          "path": "/races/tengchong-gaoligong-ultra/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 222221,
+          "sha256": "afb3030237ba0b4e8435654738a194602db7d6773d113164e4019ce14bb7b031"
+        },
+        {
+          "path": "/races/tengchong-gaoligong-ultra/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 119342,
+          "sha256": "dae034f3ba48b8a13da970366a105af2b5dfbddb109dbba636314f07905f6f61"
+        },
+        {
+          "path": "/races/tengchong-gaoligong-ultra/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 157918,
+          "sha256": "1820a5f4b9b0d7e936028b3230c1aeb4a3feaa588573ea442cb5b977dbf0c99e"
+        },
+        {
+          "path": "/races/tengchong-gaoligong-ultra/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 163000,
+          "sha256": "b58aaaae4d83e09333676aa1fd7978424a5d1c8d7d5a31a07ab756a8dc61eb63"
+        }
+      ]
+    },
+    {
+      "editionId": "donghai-yunding-trail-race-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "d937fc28a39c9924f02c052dcd69af7bb8881110a4ffe45f739490be6eee3ba8",
+      "groups": 3,
+      "hotels": 0,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/donghai-yunding-trail-race/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 206415,
+          "sha256": "c53f642a79c6e82660abd178e3a68029dae1ec474e475deff0908700c9f77ddf"
+        },
+        {
+          "path": "/races/donghai-yunding-trail-race/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 238079,
+          "sha256": "0e2e5aa034ab29abde69dd49bfc6ce418bc4cc841d9b72d976011b878ba10b75"
+        },
+        {
+          "path": "/races/donghai-yunding-trail-race/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 133950,
+          "sha256": "230e34c429c4368bc9fee5a664e8fb77d82d929ac98316816732b740613077aa"
+        },
+        {
+          "path": "/races/donghai-yunding-trail-race/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 193356,
+          "sha256": "aee335a0603c3a058f6e82eca6ab6570f4e8f1c3d754bab012eb03260fcabebc"
+        },
+        {
+          "path": "/races/donghai-yunding-trail-race/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 190901,
+          "sha256": "363c05512267a8afc2acb61d7f70ecf09e79b8305401234029306fd306a3b09c"
+        }
+      ]
+    },
+    {
+      "editionId": "wenling-golden-coast-trail-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "dc0f42876cbcc90ea58f553c8c539c16187259766883e44acfc746a422d6a757",
+      "groups": 3,
+      "hotels": 2,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/wenling-golden-coast-trail/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 117196,
+          "sha256": "0f18029eef87b2466b06674d2217d471caf5e2b884cc8ecf2323810f11900816"
+        },
+        {
+          "path": "/races/wenling-golden-coast-trail/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 137170,
+          "sha256": "2e905fe68b1294d1b3776ead9b82f4fdd1d6a0beab6f0cd14ee1b203368bf22d"
+        },
+        {
+          "path": "/races/wenling-golden-coast-trail/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 81212,
+          "sha256": "6eeac5048b076d404b8d682c4ac35123f938b7b45e90668bcc0a17d76d4807a6"
+        },
+        {
+          "path": "/races/wenling-golden-coast-trail/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 51182,
+          "sha256": "901af76c50d33cae2428f84e04782db4e9a1bdc5125e227160f9bbf7a0893a23"
+        },
+        {
+          "path": "/races/wenling-golden-coast-trail/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 116792,
+          "sha256": "6dfc674dc2a044519ebfd57213571f8b735a0d3e6a13e99cd7571123ba2a31e4"
+        }
+      ]
+    },
+    {
+      "editionId": "wuhan-marathon-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "ab62da2c5f731b3ec5c22f8c104683420ed3dce52597b44880a4b361bfabd683",
+      "groups": 2,
+      "hotels": 3,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/wuhan-marathon/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 264362,
+          "sha256": "4070a8a0d4a7f55bcd92131cf4d5877c488ea99346e0bcbc1a32e01ea086aadc"
+        },
+        {
+          "path": "/races/wuhan-marathon/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 320215,
+          "sha256": "7f5e1b6a58b63c55daacd66a60b623c5e3cd350223b9d0b79c9aa9ec02922f28"
+        },
+        {
+          "path": "/races/wuhan-marathon/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 152421,
+          "sha256": "6523db55d8951a040cfc7a6136a13c25337b94f97aa722214a7bded9fa30fc7f"
+        },
+        {
+          "path": "/races/wuhan-marathon/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 385636,
+          "sha256": "8a803135111b301fcaa153ff4b25a26414b230f0988b2b101f3862ce87d7299a"
+        },
+        {
+          "path": "/races/wuhan-marathon/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 213904,
+          "sha256": "1ea4271e715fbe1e6b6e1e7d338c26afc0c706c7c3d9f7faa6fd5aced3221700"
+        }
+      ]
+    },
+    {
+      "editionId": "panda-shudao-shan-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "7bb4c2ec616d439660ad9788000ec9d4fc9f1a3b0157fd664139c1933bff6396",
+      "groups": 5,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/panda-shudao-shan/2027/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 60129,
+          "sha256": "090cf9d155c82c081b37ac3321003bfcf57681f4cc47d01e115c9308c1c0383c"
+        },
+        {
+          "path": "/races/panda-shudao-shan/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 32012,
+          "sha256": "b4e29cf780abac6001127cd4d1c7e2722b96b2f63749e5186dd42ff7825546ae"
+        }
+      ]
+    },
+    {
+      "editionId": "huangshan-huizhou-ancient-city-trail-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "c4fc57f5f13c653450f3e0119573df6a57c31a354a336a328b251bca3dcce2e2",
+      "groups": 5,
+      "hotels": 4,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/huangshan-huizhou-ancient-city-trail/2027/display-v2.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 201540,
+          "sha256": "4ccf46ebc6ed6001f7dd8f507db7d7a9d7e93f2a383ed0f12aed7fefdb508ca4"
+        },
+        {
+          "path": "/races/huangshan-huizhou-ancient-city-trail/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 231277,
+          "sha256": "01a6908da8996d0b293691d1f50141d811dd6b27ebe0cf5e3567fba91ea03c52"
+        }
+      ]
+    },
+    {
+      "editionId": "outopia-mogan-cloud-flower-trail-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "0bd07f4373376cebb4fb34c6eda35396e8f1e163386661f623b5c5fcaa9676be",
+      "groups": 3,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/outopia-mogan-cloud-flower-trail/2027/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 61696,
+          "sha256": "111a0e9b4de80102849ba4824cebfb63c4390fac9bf530daaa64aad76b554581"
+        },
+        {
+          "path": "/races/outopia-mogan-cloud-flower-trail/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 62439,
+          "sha256": "002e61beb3080b8cfa4ba53a2cc7838cbddbd6a0234ed4a0816c27f624ad752d"
+        }
+      ]
+    },
+    {
+      "editionId": "tnf100-emeishan-trail-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "39fca6ff0173b716cef3d2833c6b7535b0ba360d7dea4ce102a0eb1891b57041",
+      "groups": 8,
+      "hotels": 4,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/tnf100-emeishan-trail/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 172691,
+          "sha256": "bcee55f095b368568453b40e4da1abc6ce261cdfb1a0701577c7d6141b036fc3"
+        },
+        {
+          "path": "/races/tnf100-emeishan-trail/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 216829,
+          "sha256": "8cb78df2c4e1109a4780ac5b7fa96da10be50de8893d031ad22a4a5448b2133b"
+        },
+        {
+          "path": "/races/tnf100-emeishan-trail/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 91102,
+          "sha256": "b9f23beb766be8f9bb58bde243840232a9f1f8d6b74c04358965de3ade661a7f"
+        },
+        {
+          "path": "/races/tnf100-emeishan-trail/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 166528,
+          "sha256": "095d4b5d6f6989060cd3510a39500154425cdde93f0a6445b353c125cd7f6960"
+        },
+        {
+          "path": "/races/tnf100-emeishan-trail/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 140938,
+          "sha256": "c6749704fe8fde282de2a7e610c36d05972678fb8d55073ca0f9001507c978bf"
+        }
+      ]
+    },
+    {
+      "editionId": "outopia-baofujiao-trail-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "fe8e15b68a1499520ca82b99e32ecce49eba5e94c8b9d6f54ad9606195939e61",
+      "groups": 1,
+      "hotels": 2,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/outopia-baofujiao-trail/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 83866,
+          "sha256": "263568ac6b6e674abf3c567edcea44bc2d45c2e30fce8a76163a5b1de4437209"
+        },
+        {
+          "path": "/races/outopia-baofujiao-trail/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 98221,
+          "sha256": "9671d5540bf137c4cbd09a215ddfccdf63df59ec0b3444f9801630c212a568e1"
+        },
+        {
+          "path": "/races/outopia-baofujiao-trail/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 54418,
+          "sha256": "dbad3e2cbebd63e203af4da08f32df998baa5ba02306b7411ea7f8b7d59225da"
+        },
+        {
+          "path": "/races/outopia-baofujiao-trail/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 63460,
+          "sha256": "94b3495169a7d0fd2a521f9e40c5d392679f05192ffb4e3640332408e0fbb7da"
+        },
+        {
+          "path": "/races/outopia-baofujiao-trail/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 76056,
+          "sha256": "50fe4cbbb4eedfab9825ce1e985983b33cdd3cae4f9f274b90e19254a8e9206e"
+        }
+      ]
+    },
+    {
+      "editionId": "ultra-trail-mogan-by-utmb-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "8467b8759f544352f032b70321cf4da310855ed0d0f710a4f40367a7621dd4b4",
+      "groups": 6,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/ultra-trail-mogan-by-utmb/2027/display-v1.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 191202,
+          "sha256": "db8866592baa066b190cc531400d769ca1a695789971c1d0d098e27df279e92c"
+        },
+        {
+          "path": "/races/ultra-trail-mogan-by-utmb/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 85348,
+          "sha256": "ce2d866d3ff90f62aecdd7f353a16f4f6ab4bb66d8927e9f2e6a86fb9965fec9"
+        }
+      ]
+    },
+    {
+      "editionId": "weihai-100-2027",
+      "detail": 200,
+      "old": false,
+      "digest": "19fbbe69d2fb18970a90be24b0930e3445b894b889e5253852a0493e6ff3b08c",
+      "groups": 8,
+      "hotels": 5,
+      "coursePoints": 72,
+      "assets": [
+        {
+          "path": "/races/weihai-100/2027/cover-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 45999,
+          "sha256": "24b33a38e2d87fc4713ed4a2820d055bda6b3db0648e95e2a1b26c4cdf6c45e5"
+        },
+        {
+          "path": "/races/weihai-100/2027/hero-display-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 50689,
+          "sha256": "6a55ea22da561aa525cc10653223811c9fa0cb26f20751f2968371eb11153a3c"
+        },
+        {
+          "path": "/races/weihai-100/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 48211,
+          "sha256": "7c3ebada69ee28446b3ed04a34989631cabe78c287d23ca983b070cab917e6c7"
+        },
+        {
+          "path": "/races/weihai-100/2027/original.webp",
+          "status": 200,
+          "mime": "image/webp",
+          "bytes": 23388,
+          "sha256": "d73ccbc9111398368e6502918505e15ee01d5aed7af93ecb76ed1ac49a2099de"
+        },
+        {
+          "path": "/races/weihai-100/2027/share-source-20261215.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 68759,
+          "sha256": "6b050cc5390ac8891c815a3b4e2ee6441c8ba549fd8cf2a757a31a5bac336c58"
+        }
+      ]
+    },
+    {
+      "editionId": "dalian-100-2027",
+      "detail": 200,
+      "old": true,
+      "digest": "503e96c5d4a378ca9ca05f736c1a3fec89b286ddbb82b5d2667b3cf6ef673054",
+      "groups": 3,
+      "hotels": 5,
+      "coursePoints": 0,
+      "assets": [
+        {
+          "path": "/races/dalian-100/2027/cover-display-v3.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 155691,
+          "sha256": "0e4a44095230ddb6f0e5e2e9494ba94ff657f3f82c2ecdb3e69814d1a7e763dd"
+        },
+        {
+          "path": "/races/dalian-100/2027/hero-display-v2.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 208169,
+          "sha256": "67929c17a5c0efaa26556c538600cbb01d5866ed63d8d5d4b25cdb2c1aacc9cc"
+        },
+        {
+          "path": "/races/dalian-100/2027/share-cover-5x4.jpg",
+          "status": 200,
+          "mime": "image/jpeg",
+          "bytes": 71527,
+          "sha256": "5edab9fb94c1c8447a37488a432934ca30d5d248aa6e060228c88fc67e3ec66a"
+        }
+      ]
+    }
+  ]
+}

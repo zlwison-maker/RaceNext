@@ -1,0 +1,643 @@
+{
+  "checkedDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "race": "wuxi",
+      "scope": "官网竞赛规程，三枪与自然关门表",
+      "url": "https://wuxi.marathon.org.cn/page/YdXRQ6Vj9MnRj9ApN3b2.html",
+      "observedAt": "2026-12-15T09:10:51Z",
+      "sha256": "b0c78a22d5f8ba366c374f1b07322ef612c734597d0d0707bf9f595be27b6b94"
+    },
+    {
+      "race": "wuxi",
+      "scope": "官网当届赛道起终点",
+      "url": "https://wuxi.marathon.org.cn/page/4NeEAkw0R9yGjv9x3WJM.html",
+      "observedAt": "2026-12-15T09:10:06Z",
+      "sha256": "44ab23906b81c283cade69e1a569377a8e41b9cda2c570bc724e4d1a5356a449"
+    },
+    {
+      "race": "wuxi",
+      "scope": "官网预报名须知",
+      "url": "https://wuxi.marathon.org.cn/page/KeAJ9w3DgOygDqnE1o28.html",
+      "observedAt": "2026-12-15T09:10:06Z",
+      "sha256": "624074c0d7f07bace0ca41e98325e4648019ea81a7b3a2a457c317d6b29099f6"
+    },
+    {
+      "race": "wuxi",
+      "scope": "官网立即报名二维码",
+      "url": "https://wuxi.marathon.org.cn/page/n6MVGlkDo9er0wvZWQB3.html",
+      "observedAt": "2026-12-15T09:10:06Z",
+      "sha256": "2f64a0160e0492bf1b586a3758fdfd53c4dca27cb4a1958a2486041a29927a4e"
+    },
+    {
+      "race": "emeishan",
+      "scope": "两周逐组参数与平台报名按钮",
+      "url": "https://zuicool.com/event/35028",
+      "observedAt": "2026-12-15T09:10:12Z",
+      "sha256": "1bb5d1454b2048e4c467e91d2f8c82f907bd2890acf53c3b5e022d611b1b9dc0"
+    },
+    {
+      "race": "emeishan",
+      "scope": "平台刊登当届规程原图，首张赛事数据与巅峰周日程",
+      "url": "https://zuicool.com/news/archives/324260",
+      "observedAt": "2026-12-15T09:10:12Z",
+      "sha256": "28bd53908d3d0d7aaf7114c6ef60a45e23b13b2b908955be5db03382bc2c5554"
+    },
+    {
+      "race": "emeishan",
+      "scope": "预报名公告与公众号二维码",
+      "url": "https://zuicool.com/news/archives/324235",
+      "observedAt": "2026-12-15T09:10:12Z",
+      "sha256": "f45a185399436b2f24665e6e5bc7f1acb6f77e343aec1e7b91a05a5e81779f77"
+    },
+    {
+      "race": "baofujiao",
+      "scope": "赛事详情及本场截止按钮",
+      "url": "https://zuicool.com/event/27784",
+      "observedAt": "2026-12-15T09:10:18Z",
+      "sha256": "3410724712ec3a1823625925d9540033d85ec7e5d994bff6a54d1a174e14f7cc"
+    },
+    {
+      "race": "baofujiao",
+      "scope": "规程图比赛时间、比赛项目和领物地点",
+      "url": "https://zuicool.com/news/archives/323918",
+      "observedAt": "2026-12-15T09:10:18Z",
+      "sha256": "4546131a6cfa3b34719e8d63ad848a53e1610f247af4e58bc3f276942d839ccf"
+    },
+    {
+      "race": "wenling",
+      "scope": "仅核日期、会场和即将报名，组别以主办方海报为准，排除转载42KM",
+      "url": "https://zuicool.com/event/79498",
+      "observedAt": "2026-12-15T09:10:26Z",
+      "sha256": "46a4121417e5db26782d4f3558b87897de0b8ab044e55d8ba99fb0902a634ced"
+    },
+    {
+      "race": "gaoligong",
+      "scope": "六组当届分枪参数和报名按钮",
+      "url": "https://zuicool.com/event/85320",
+      "observedAt": "2026-12-15T09:10:33Z",
+      "sha256": "af1dccf29e39b5f18d246e9b624792c9daccb744a6ad8bda8317aee9cf19ad46"
+    },
+    {
+      "race": "gaoligong",
+      "scope": "预报名、抽签及条件补录公告",
+      "url": "https://zuicool.com/news/archives/324405",
+      "observedAt": "2026-12-15T09:10:33Z",
+      "sha256": "42d8b8e1286ffa25308f5af680c8ac957c036adc4d93b87dfc84be4b906beb42"
+    },
+    {
+      "race": "gaoligong",
+      "scope": "平台登载的报名须知图片",
+      "url": "https://zuicool.com/news/archives/324399",
+      "observedAt": "2026-12-15T09:10:33Z",
+      "sha256": "6788c2ee8a8c07aaf554016c29f03ecbe7796e5eb432f87c9b173ac68eb8d945"
+    },
+    {
+      "race": "weihai",
+      "scope": "赛事页八组参数、分批安排及报名按钮",
+      "url": "https://zuicool.com/event/89565",
+      "observedAt": "2026-12-15T09:10:40Z",
+      "sha256": "0c3a10af74716818b7c7a114be7221600a5239df2d0f3499a37f4c457e789654"
+    },
+    {
+      "race": "weihai",
+      "scope": "分批报名及落基体育、微步计时渠道",
+      "url": "https://zuicool.com/news/archives/324509",
+      "observedAt": "2026-12-15T09:10:40Z",
+      "sha256": "59af14aa3f154494b4388fe6c5741626aee97442ebebbaf0d76ab88eeb9a0565"
+    },
+    {
+      "race": "wuhan",
+      "scope": "当届规程正文，起终点、分枪及关门表",
+      "url": "https://zuicool.com/news/archives/324590",
+      "observedAt": "2026-12-15T09:10:45Z",
+      "sha256": "a2f65ad248f457217fcdfa03feb337db2c4664e8d9fee217705cff3194cbf7b2"
+    },
+    {
+      "race": "wuhan",
+      "scope": "当届预报名起止与官方渠道",
+      "url": "https://zuicool.com/event/79117",
+      "observedAt": "2026-12-15T09:11:11Z",
+      "sha256": "c9662c671ebaf86fca704b30623e919b1fb55a794ad6efc037b33ed8ecb20b64"
+    },
+    {
+      "race": "wuhan",
+      "scope": "武汉马拉松官网，仅确认可达，未登录",
+      "url": "https://www.wuhanmarathon.org/",
+      "observedAt": "2026-12-15T09:10:41Z",
+      "sha256": "e9c93f2387e0c1b596298d891b82c5ce035ff1f1d78c0608c2c34920b7d25df4"
+    },
+    {
+      "race": "donghai",
+      "scope": "组别、起终点、双枪和平台报名按钮",
+      "url": "https://zuicool.com/event/71104",
+      "observedAt": "2026-12-15T09:10:49Z",
+      "sha256": "2b4ebfbe6142db25fabf0d390a92c4c1b68442a8871a4ce063a4d749f4af9b0f"
+    },
+    {
+      "race": "donghai",
+      "scope": "公告与官方小程序入口说明",
+      "url": "https://zuicool.com/news/archives/324675",
+      "observedAt": "2026-12-15T09:10:49Z",
+      "sha256": "f1778151b98f6091947dff941be592a6a78331fe88c6ea43515d313b43913689"
+    },
+    {
+      "race": "wuxi",
+      "scope": "当届规程图",
+      "url": "https://stor.ihuipao.com/image/5ad7e253d2e1b4dd62173df5985b96e9.png",
+      "observedAt": "2026-12-15T09:15:22Z",
+      "sha256": "f41002511d7415676e194d835af0556811220c6c18bdfa40a58ea6817fc44199"
+    },
+    {
+      "race": "emeishan",
+      "scope": "当届规程图",
+      "url": "https://zc3wp-uploads.bkt.zuicool.com/2026/12/ab043ce54d4882e4bd8d7caa4235b8fd4eb7b04e.jpeg?imageView2/2/w/1024",
+      "observedAt": "2026-12-15T09:11:23Z",
+      "sha256": "44c89f62445c02d2c671c5ba42b1de12cdb184b1afb990366e5865f3c6da5134"
+    },
+    {
+      "race": "baofujiao",
+      "scope": "当届规程图",
+      "url": "https://zc3wp-uploads.bkt.zuicool.com/2026/12/c7d60f323b0ade74a756599c49a13dfb0638f70d.jpeg?imageView2/2/w/750",
+      "observedAt": "2026-12-15T09:11:34Z",
+      "sha256": "5955c71334e56df84d965ce9e08e7462271ae69e3918cc7d562f647c4b37d3d8"
+    }
+  ],
+  "hotels": [
+    {
+      "race": "wuxi",
+      "hotel": "无锡华怡明都大酒店（万象汇体育中心地铁站店）",
+      "id": "437114",
+      "decision": "公开",
+      "note": "保留｜历史赛事住宿证据；不承诺赛日步行时间。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "831f01ed9ed10fed6893ff5df7cfe38f08df9659b9d76d367d62c616ff030537"
+    },
+    {
+      "race": "wuxi",
+      "hotel": "无锡太湖智选假日酒店",
+      "id": "2646399",
+      "decision": "公开",
+      "note": "保留｜仅区域价值；2026体育中心站有赛日限制，不能以地铁站近推导可检录。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "4b5a44ccbbbaa67c9c165538550f8e9d9bc4210762f000ff61b6f0c3ebba0d0a"
+    },
+    {
+      "race": "wuxi",
+      "hotel": "无锡太湖新城智选假日酒店",
+      "id": "23635313",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜赛晨到场方案须落实。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "33b45ae874313d6974aebae131825f00c27c2ea14f3286fb578c1b3dccdf20c5"
+    },
+    {
+      "race": "wuxi",
+      "hotel": "无锡江南大学长广溪地铁站亚朵酒店",
+      "id": "134307259",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜校内终点至酒店路线及赛晨到场待核；不称出终点即到。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "8aba4950ff53acba9a5114129be728164a34f60eb515dc97f259e86903d0fa26"
+    },
+    {
+      "race": "wuxi",
+      "hotel": "无锡太湖新城洲际酒店",
+      "id": "114608594",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜赛晨到场方案；不继承2026赛事专属权益。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "9c765c4f8096bec3e997ca3d239badc74fc88519ab433c798cddcf206021eb94"
+    },
+    {
+      "race": "emeishan",
+      "hotel": "峨眉山大酒店（峨眉山景区报国寺店）",
+      "id": "436962",
+      "decision": "公开",
+      "note": "保留｜历史官方推荐；27K/50K完赛另安排返程。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "1e49dc65cb29903e5317af163fddb9bd1896630756ec2d89b9302797be6fa674"
+    },
+    {
+      "race": "emeishan",
+      "hotel": "天下峨眉酒店（峨眉山）",
+      "id": "1607339",
+      "decision": "HOLD",
+      "note": "HOLD｜网页可检索但回读失败；无 Action，经营/联盟状态不明；找不到则移出公开名单，不强制补位。",
+      "reception": "24小时营业",
+      "cleanliness": "3.9",
+      "sha256": "4812d3d4de205d5d97b4245fe4082a616384bb2cddc30954df85c099340d01a7"
+    },
+    {
+      "race": "emeishan",
+      "hotel": "峨眉山恒邦艾美度假酒店",
+      "id": "6839302",
+      "decision": "公开",
+      "note": "保留｜位置证据为地标关系，不是实走检录路径。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "1a9dd13d16de4a7da497cb45d5003298c9a778166311c1cad81bdf66350f6c04"
+    },
+    {
+      "race": "emeishan",
+      "hotel": "峨眉山温泉饭店（灵秀温泉店）",
+      "id": "436898",
+      "decision": "公开",
+      "note": "保留｜不承诺赛事套餐、温泉权益或接驳。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "3bb4d1b609306192725c346a7ebe26f78e89f28851bb694d9c5d15fb85bf2a56"
+    },
+    {
+      "race": "emeishan",
+      "hotel": "峨眉山红珠山宾馆",
+      "id": "436891",
+      "decision": "公开",
+      "note": "保留｜历史资料距牌坊约2km；不称步行近场；需安排到场，异地终点另安排返程。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "f8806abc52126d07890413a59f7c44dc33b4b90a52a95097cb62171cfb8810ca"
+    },
+    {
+      "race": "baofujiao",
+      "hotel": "桔子酒店（杭州西湖浙大玉泉校区店）",
+      "id": "134658470",
+      "decision": "公开",
+      "note": "保留｜区域优势，不承诺步行直达检录。",
+      "reception": "24小时营业",
+      "cleanliness": "4.9",
+      "sha256": "fe3ed134f4c928ca7302d4becd6fdede9c3b0c9981e3567bfb04da01878f2457"
+    },
+    {
+      "race": "baofujiao",
+      "hotel": "清欢民宿（西湖青芝坞店）",
+      "id": "5247103",
+      "decision": "HOLD",
+      "note": "前台 08:00 开始，晚于 07:00 发枪。确认清晨可独立进出后再审。",
+      "reception": "[周一-周日]08:00-22:00",
+      "cleanliness": "4.8",
+      "sha256": "383844e1a4fcca2a2b3273eca7120027a773271c46f74c66aed13dd4945918ce"
+    },
+    {
+      "race": "baofujiao",
+      "hotel": "杭州青隐·坞月听溪民宿（西湖灵隐景区青芝坞店）",
+      "id": "28330359",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜靠近青芝坞门不代表清晨检录通行；需核可行替代路线。删除“安静”保证。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "796a85ffe71883497eb1d0583ba1fb78d817ab54b4d741d4646be95cc743b3be"
+    },
+    {
+      "race": "baofujiao",
+      "hotel": "全季酒店（杭州黄龙店）",
+      "id": "975704",
+      "decision": "公开",
+      "note": "保留｜仅片区价值，非赛日门到门距离。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "3560c091313d1d7a6a7bffcc065f1b1c33cc31da49d295ce600f8acb85b6f338"
+    },
+    {
+      "race": "baofujiao",
+      "hotel": "海棠艺墅民宿（西湖风景区青芝坞店）",
+      "id": "44743024",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜与清欢同场景；需证明独立价值及替代到场路线，若不足优先删减。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "c480c130617f338a5a1db8d5f0e98abd3ee0f75ca2085cf7c84e21909eca2d6e"
+    },
+    {
+      "race": "wenling",
+      "hotel": "温岭憩园乡梦（石塘半岛旅游度假区店）",
+      "id": "112763034",
+      "decision": "公开",
+      "note": "优先候选｜2025-03-23/26参赛评论；不继承早餐、接驳及店主接送。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "8058dde59ba57c56c24724ffc70b0e15a7e59a40ccce785d44ed67c46154b843"
+    },
+    {
+      "race": "wenling",
+      "hotel": "海边的家（温岭石塘半岛旅游度假区店）",
+      "id": "123389687",
+      "decision": "公开",
+      "note": "优先候选｜酒店自述近海上公路，非独立实走。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "446ae66709a5466e68e13d8ab8b19e4438977fe2bea1dd25d09a53da9e9b1f0d"
+    },
+    {
+      "race": "wenling",
+      "hotel": "温岭石塘开元名庭酒店",
+      "id": "112495983",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜比赛日到场路线待核。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "2d044f87fa5b17096015fa687ef44c622203f31a1bad7bf565680eeba981f593"
+    },
+    {
+      "race": "wenling",
+      "hotel": "温岭相宜情怀·超一线日出海景度假别院（石塘半岛景区金沙滩店）",
+      "id": "109629394",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜历史参赛反馈存在，但当届交通未证。Human已补充普通酒店详情Action（ID 109629394），原预售套餐入口不再使用；套餐专项阻断解除，仍需独立住宿交通Gate及真机落地验收。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "37e3ee0239089148dcf164eba0e0b8872ce634b894444f84f73592298b4e5c6a"
+    },
+    {
+      "race": "wenling",
+      "hotel": "琳朵艺术空间·海景美宿（石塘七彩小岛店）",
+      "id": "63057850",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜台阶/疲劳返程与赛日通路；若不能成立优先移出。",
+      "reception": "24小时营业",
+      "cleanliness": "3.8",
+      "sha256": "ce633dcade9fcc230bad96666561674b90e1a2299b714bf35d7ea997d335bdbd"
+    },
+    {
+      "race": "gaoligong",
+      "hotel": "腾冲美尔翡翠皇冠建国酒店（文星楼砚湖公园店）",
+      "id": "689375",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜待核当届对应组别砚湖起点；历史合作线索不作当前承诺。",
+      "reception": "24小时营业",
+      "cleanliness": "4.4",
+      "sha256": "7511e0de8dfefa7be8179c1b5c462690dbff99f6721999b99e91c2dd22f2a9c7"
+    },
+    {
+      "race": "gaoligong",
+      "hotel": "维也纳国际酒店（腾冲砚湖公园店）",
+      "id": "68091564",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜起点事实及近期住宿品质，完赛返程；不承诺早早餐。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "8376b0ad7c6957bc22c443d782aaa5b423d5515fea0bf7a27b0f5d35457f1f50"
+    },
+    {
+      "race": "gaoligong",
+      "hotel": "云景溪畔·全景温泉民宿（和顺古镇店）",
+      "id": "125178143",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜双虹桥当届组别终点及夜间出入；不承诺温泉恢复功效。",
+      "reception": "[周一-周日]08:00-23:00",
+      "cleanliness": "4.9",
+      "sha256": "0665f5af583996dd2db5c56961295219305f28f80574079437c4c35eecc2310a"
+    },
+    {
+      "race": "gaoligong",
+      "hotel": "腾冲熠熠生辉·河畔客栈（和顺古镇景区店）",
+      "id": "54546415",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜当届终点、夜间实际可入店与道路；删除未证“减少爬坡”/深夜直达。",
+      "reception": "24小时营业",
+      "cleanliness": "4.9",
+      "sha256": "26c7b0fc006db4eb5b17984d20b4fa3fcf74d3f0f0a372435d8215d0c6a6abd1"
+    },
+    {
+      "race": "gaoligong",
+      "hotel": "腾冲翠翠家观景民宿（和顺古镇店）",
+      "id": "117037026",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜终点/入店路线及独立价值；如和前两家重复可减至四家。",
+      "reception": "24小时营业",
+      "cleanliness": "4.9",
+      "sha256": "eb51dda44a0036715d3668e6fca7e05e8f7174a40c92075e1925aea69b55c26b"
+    },
+    {
+      "race": "weihai",
+      "hotel": "如家酒店（威海威高广场刘公岛景区店）",
+      "id": "427909",
+      "decision": "公开",
+      "note": "保留｜同ID旧称如家neo，用户Action以当前名称为准。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "10ee35d1ce012e56f913fa1fcc026d11d3428dab69c351ebde550d8ec414d494"
+    },
+    {
+      "race": "weihai",
+      "hotel": "鲸跃观海假日酒店（威海至海港湾店）",
+      "id": "122807906",
+      "decision": "公开",
+      "note": "保留片区价值｜深夜入店未证；不保证24h通行，若确认门禁阻断则单项HOLD。",
+      "reception": "24小时营业",
+      "cleanliness": "4.5",
+      "sha256": "f0535df366ea42f5c39124d64580378dc1ec6c8439c35e733e149ce58e48ef97"
+    },
+    {
+      "race": "weihai",
+      "hotel": "威海威高希尔顿逸林酒店",
+      "id": "3244731",
+      "decision": "公开",
+      "note": "保留｜不承诺延迟退房；需按完赛窗口订足晚数。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "4d1052bd5effdf6ec275a86726044510c96407de2e774ee21d8a69df64943488"
+    },
+    {
+      "race": "weihai",
+      "hotel": "威海市区威高广场亚朵酒店",
+      "id": "535463",
+      "decision": "公开",
+      "note": "保留｜同一区域而非步行时间；与幸福门亚朵非同一ID。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "cc436bdd31381dbb6fbe6901c7df5cedeca69be0325826e1d18d4a50dbcb0c2c"
+    },
+    {
+      "race": "weihai",
+      "hotel": "威海百纳瑞汀酒店（刘公岛幸福门店）",
+      "id": "454752",
+      "decision": "公开",
+      "note": "保留｜亲子配套有公开依据，不承诺所有房型。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "28ac794f12139870ae4c20c57db493026818d3a269d4f9fe48bf3eb454fe7954"
+    },
+    {
+      "race": "wuhan",
+      "hotel": "武汉汉口江滩福朋喜来登酒店",
+      "id": "131943141",
+      "decision": "公开",
+      "note": "保留｜2026赛事接待报道；不继承礼包/早餐/接驳。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "8d2d4c8da777d2ea1e26b280247d750ece3cde8021031f0f073863b23fb395fa"
+    },
+    {
+      "race": "wuhan",
+      "hotel": "武汉汉口江滩丹枫白露酒店",
+      "id": "534059",
+      "decision": "公开",
+      "note": "保留｜部分套房，不承诺全房型；原研究有老旧/烟味/噪声反馈，预订房型需要关注。",
+      "reception": "24小时营业",
+      "cleanliness": "4.7",
+      "sha256": "84cb8b79037b862d64d1ad1416eda1999f06827a60333715edf187f60552160f"
+    },
+    {
+      "race": "wuhan",
+      "hotel": "武汉福顺宾馆（三阳路地铁站店）",
+      "id": "2306875",
+      "decision": "公开",
+      "note": "保留｜历史评论日期未单独确认；基础隔音和卫生需复核，若质量不达标单项HOLD。",
+      "reception": "24小时营业",
+      "cleanliness": "4.2",
+      "sha256": "59190ade129692e03488f18bd22f2dfebf54ef5e36c8adb5a94b365901d0e422"
+    },
+    {
+      "race": "wuhan",
+      "hotel": "华美达酒店（武汉青山江滩店）",
+      "id": "36184407",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜赛晨跨江到场可行性，不能用终点近覆盖。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "6ebd962e5ea034ae1e6b664f8cfaf3a74e3d4aa9f038a097b08da8eea96279e8"
+    },
+    {
+      "race": "wuhan",
+      "hotel": "武汉大学街道口桔子水晶酒店",
+      "id": "124565185",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜不是书卷路终点步行酒店；赛晨跨江交通待核。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "a127b2d9f53d0c15de15767c5d9d26e5ad33e03fc85f66612495ada2edf86a9c"
+    },
+    {
+      "race": "donghai",
+      "hotel": "宁海双林3号农家乐",
+      "id": "1003980",
+      "decision": "HOLD",
+      "note": "当前详情仅一条点评，星海小学完赛回村方案未证。待经营稳定性和赛后返程确认。",
+      "reception": "24小时营业",
+      "cleanliness": "4.8",
+      "sha256": "42c9c8ef063f3dcf516c0a6112b5b718dee98f5cf6e05fa82d7748e88a3630ad"
+    },
+    {
+      "race": "donghai",
+      "hotel": "EZ逸宿酒店（宁海桥头胡市场店）",
+      "id": "119243016",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜同街道非步行可达，须核车辆路线及早枪到场。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "410e5f181ef5bd727aba7e48021b7f56c8f7c69139b27457b4085411f0796cf2"
+    },
+    {
+      "race": "donghai",
+      "hotel": "宁海星悦城酒店",
+      "id": "56449298",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜星海小学具体路线未核；参赛点评未指明本场，删除引用。",
+      "reception": "24小时营业",
+      "cleanliness": "4.2",
+      "sha256": "88828e3460326941215c7009fb9a1fb77deec6448e9ddf471407444b32361cf3"
+    },
+    {
+      "race": "donghai",
+      "hotel": "宁海世贸中心大酒店",
+      "id": "1302028",
+      "decision": "HOLD",
+      "note": "条件审核｜学校采购公告地址桃源中路218号，酒店161号；不等同实际赛日入口，优先补证15K路径，长组另核赛晨。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "7e0d304252220c626d7f53a7c0b6e88c9a4539793c9f98507d5e8fc5f855608a"
+    },
+    {
+      "race": "donghai",
+      "hotel": "宁海西子国际大酒店",
+      "id": "14221815",
+      "decision": "HOLD",
+      "note": "条件 HOLD｜学校路线及长组赛晨交通；与星悦城重复时以更强参赛价值优先。",
+      "reception": "24小时营业",
+      "cleanliness": "4.6",
+      "sha256": "cbc52a46ff1b4221f581af73bba3d21afd44f13b0d18dc064fe7549abfb1b2e1"
+    }
+  ],
+  "attachments": [
+    {
+      "file": "weihai/evidence/IMG_2901.webp",
+      "sha256": "ed33466fc3ebf13b9ca2b5016b9e29a9eaa7359c16b4bb25e174d6cb3835b0b0"
+    },
+    {
+      "file": "weihai/evidence/IMG_2902.webp",
+      "sha256": "700c1fbadb8099819a2cf757937a5325a888a29508b84f24f427edf6c86749a1"
+    },
+    {
+      "file": "weihai/evidence/image(1).webp",
+      "sha256": "41444e67af4a2edf2fe02eefa3ca4815a3eeb21a84d7a3921c85920b70cad64b"
+    },
+    {
+      "file": "weihai/evidence/image(10).webp",
+      "sha256": "8c7a7c0c31d4fd317cdb4c0f64bc50cc12da391893004f834c8a90fff6880eeb"
+    },
+    {
+      "file": "weihai/evidence/image(2).webp",
+      "sha256": "333a08d6156ae6aa6d2d730d05b1a2e49e5e07d7950f4ca0c768e3c6aef10e6a"
+    },
+    {
+      "file": "weihai/evidence/image(20261214-012338).webp",
+      "sha256": "628e3f026b27127826fb32ad88956aa57377e7250fb6a6cc497b1f14fc1f1bd9"
+    },
+    {
+      "file": "weihai/evidence/image(20261214-012345).webp",
+      "sha256": "5f185e9f7ea279194dc0f910c7803ca76c09c907518e53e4153b27ce2b44afef"
+    },
+    {
+      "file": "weihai/evidence/image(20261214-012353).webp",
+      "sha256": "cdcaeff8478a5aaaac970b6649885fc8dde909198e44d8edb8923cc461d0368a"
+    },
+    {
+      "file": "weihai/evidence/image(20261214-012401).webp",
+      "sha256": "94d112b1b18235fc9e6410d25f20909322043d20d30d2b159d4bae116e705055"
+    },
+    {
+      "file": "weihai/evidence/image(20261214-012409).webp",
+      "sha256": "20fd6480428e72d5c3a4e49d4a947e205cf64bd583a69b3b9089cd27a92be4a9"
+    },
+    {
+      "file": "weihai/evidence/image(3).webp",
+      "sha256": "c80c24431248977f911ddd3389d0a9720d6fb6cc4b002055468553a40577590f"
+    },
+    {
+      "file": "weihai/evidence/image(4).webp",
+      "sha256": "dbd25054b041b0d0ff82a83b1efdab0b2f5438c56b74dba960696d0ef84305d2"
+    },
+    {
+      "file": "weihai/evidence/image(5).webp",
+      "sha256": "8887780cd374d9653d413a957423522659dfb63fb02965e047240cd296606363"
+    },
+    {
+      "file": "weihai/evidence/image(6).webp",
+      "sha256": "a53d2457587f6e7d51891f263d8c29362608e843078d46796632d94ad209101a"
+    },
+    {
+      "file": "weihai/evidence/image(7).webp",
+      "sha256": "29a659f731e4527c5cf8df7938acaf80e15cd95d5c658353204550c5000be578"
+    },
+    {
+      "file": "weihai/evidence/image(8).webp",
+      "sha256": "d8a2934e793b0ae2842432b41e126a39b3315e0a91c62b50ce4b2bac8b21fe65"
+    },
+    {
+      "file": "weihai/evidence/image(9).webp",
+      "sha256": "03bb7ee385b3f1c8e3912ccb188de291d4ac97243a217daf4b8eb6394fcf7dbb"
+    },
+    {
+      "file": "wenling/wenling_official_announcement.webp",
+      "sha256": "4b9af1c2660e8654c20f5ad5f3837e20ef852b99cfc7ef84b29c53ae26b195dd"
+    }
+  ]
+}

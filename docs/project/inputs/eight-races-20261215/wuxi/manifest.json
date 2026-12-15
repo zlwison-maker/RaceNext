@@ -1,0 +1,107 @@
+{
+  "slug": "wuxi",
+  "raceName": "无锡马拉松",
+  "finalDocument": "wuxi/FINAL_WUXI_2027_20261215.md",
+  "researchDocument": "wuxi/RaceNext_2027_Wuxi_Research_V2_20261213.md",
+  "nominalDistancesKm": [
+    42.195,
+    21.0975
+  ],
+  "categoryTargetCount": 2,
+  "factsGateNotes": "两组标称42.195/21.0975；共同起点、各自终点依据当届官网。大会07:00不是各组唯一枪次；07:00/07:20/07:40仅待核线索。关门、费用原图及总名额口径继续按证据核验；分项27000+9000不等同官方单列总人数。预报名、缴费、抽签分别处理。",
+  "guideSha256": "5e36ab70356f34a8368245990969383ed828a2343936e56e37ca2f4a9bda8d40",
+  "image": {
+    "file": "wuxi/original.webp",
+    "originalFilename": "2027 无锡马拉松 cover&hero.webp",
+    "width": 2048,
+    "height": 870,
+    "bytes": 104366,
+    "sha256": "06fcc36316608890a8db0b394b787b94d1d74d43ff4bd564e4d85bdbb9832688",
+    "visibleEditionYear": "2027",
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "标题、底部日期和距离、人物、赞助标识；底部叠字安全区。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "无锡华怡明都大酒店（万象汇体育中心地铁站店）",
+      "hotelId": "437114",
+      "recommendationTitle": "起跑片区的优先选择",
+      "reason": "酒店位于隐秀路，靠近全马和半马共同的起跑区域。2026年锡马期间曾接待参赛者及亲友，适合希望减少赛晨跨区赶路的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜历史赛事住宿证据；不承诺赛日步行时间。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=437114&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797322610554&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/437114.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "无锡太湖智选假日酒店",
+      "hotelId": "2646399",
+      "recommendationTitle": "起跑片区的连锁备选",
+      "reason": "酒店位于太湖西大道、体育中心与万象汇一带，便于安排赛前用餐。适合希望住在起跑片区、偏好连锁酒店的全马和半马跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜仅区域价值；2026体育中心站有赛日限制，不能以地铁站近推导可检录。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=2646399&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797322647154&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/2646399.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "无锡太湖新城智选假日酒店",
+      "hotelId": "23635313",
+      "recommendationTitle": "全马领物与完赛同片区",
+      "reason": "酒店邻近太湖国际博览中心，适合希望把领物和全马完赛后的休息安排在同一区域的跑者。选择这里时，需提前安排比赛早晨前往起点的交通。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜赛晨到场方案须落实。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=23635313&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797322667263&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/23635313.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "无锡江南大学长广溪地铁站亚朵酒店",
+      "hotelId": "134307259",
+      "recommendationTitle": "半马完赛后的大学城住宿",
+      "reason": "酒店位于江南大学与长广溪地铁站周边，适合计划半马完赛后留在大学城片区休息的跑者。赛晨需另行安排前往太湖大道起点的交通。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜校内终点至酒店路线及赛晨到场待核；不称出终点即到。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=134307259&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797322688602&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/134307259.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "无锡太湖新城洲际酒店",
+      "hotelId": "114608594",
+      "recommendationTitle": "全马完赛与家人同行",
+      "reason": "酒店位于太湖新城国际会议中心片区，靠近全马终点所在区域。适合与家人同行、计划完赛后多留一晚的全马跑者，赛前需安排前往起点的交通。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜赛晨到场方案；不继承2026赛事专属权益。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=114608594&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797322713068&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/114608594.html"
+    }
+  ]
+}

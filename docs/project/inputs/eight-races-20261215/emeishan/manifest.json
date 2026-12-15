@@ -1,0 +1,110 @@
+{
+  "slug": "emeishan",
+  "raceName": "TNF100 峨眉山越野挑战赛",
+  "finalDocument": "emeishan/FINAL_EMEISHAN_2027_20261215.md",
+  "researchDocument": "emeishan/RaceNext_2027_TNF100_Emeishan_Research_V2_20261213.md",
+  "nominalDistancesKm": [
+    6,
+    18,
+    28,
+    42,
+    27,
+    50,
+    102,
+    102
+  ],
+  "categoryTargetCount": 8,
+  "factsGateNotes": "双周4月10–11日、17–18日，一届而非连续九天比赛；七个人组及102K四人接力（团队独立身份），不将接力分棒创建为四个个人组；若当前合同不支持接力则单项HOLD，不套用个人102K总限时。具体枪次及返程接驳待核，不继承往届。27K金顶、50K峨眉南山里终点须独立确认；无证不得填。",
+  "guideSha256": "1d8901221b25212a9cdbac61848fceb5839e6d87d3db75a6a30e09f88b61adac",
+  "image": {
+    "file": "emeishan/original.webp",
+    "originalFilename": "2027 TNF100 峨眉山越野挑战赛 cover&hero.webp",
+    "width": 1340,
+    "height": 608,
+    "bytes": 166528,
+    "sha256": "095d4b5d6f6989060cd3510a39500154425cdde93f0a6445b353c125cd7f6960",
+    "visibleEditionYear": null,
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "左侧赛事标题、右侧建筑；无印刷年份，来源/届次需核实。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "峨眉山大酒店（峨眉山景区报国寺店）",
+      "hotelId": "436962",
+      "recommendationTitle": "山脚会场与客运中心附近",
+      "reason": "酒店位于报国寺景区客运中心附近，2026年曾进入赛事住宿推荐。适合希望住在山脚起跑片区、兼顾赛前到场与日常交通的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜历史官方推荐；27K/50K完赛另安排返程。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=436962&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321287935&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/436962.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "天下峨眉酒店（峨眉山）",
+      "hotelId": "1607339",
+      "recommendationTitle": "牌坊内的镇区住宿",
+      "reason": "酒店公开资料显示位于天下名山牌坊内、靠近景区客运站与餐饮街。适合希望把赛前住宿和用餐安排在山脚片区的跑者。",
+      "gateStatus": "HOLD_NO_ACTION",
+      "reviewNote": "HOLD｜网页可检索但回读失败；无 Action，经营/联盟状态不明；找不到则移出公开名单，不强制补位。",
+      "action": null,
+      "actionKind": null,
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/1607339.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "峨眉山恒邦艾美度假酒店",
+      "hotelId": "6839302",
+      "recommendationTitle": "山脚近场与家人同行",
+      "reason": "酒店位于峨眉山景区山脚入口一带，靠近天下名山牌坊。适合携家人前往峨眉山、希望兼顾赛前休息和比赛之外的度假安排的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜位置证据为地标关系，不是实走检录路径。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=6839302&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321380792&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/6839302.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "峨眉山温泉饭店（灵秀温泉店）",
+      "hotelId": "436898",
+      "recommendationTitle": "问道组与百公里环线住宿",
+      "reason": "酒店位于报国寺景区，2026年曾被列入赛事住宿推荐。适合问道组及102K环线选手在山脚连续住宿，比赛前后不必更换住宿区域。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜不承诺赛事套餐、温泉权益或接驳。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=436898&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321402752&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/436898.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "峨眉山红珠山宾馆",
+      "hotelId": "436891",
+      "recommendationTitle": "赛后延住的山脚选择",
+      "reason": "宾馆位于报国寺附近，2026年曾进入赛事合作住宿名单。适合计划完赛后继续留在峨眉山休息、重视园林住宿环境的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜历史资料距牌坊约2km；不称步行近场；需安排到场，异地终点另安排返程。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=436891&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321439699&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/436891.html"
+    }
+  ]
+}

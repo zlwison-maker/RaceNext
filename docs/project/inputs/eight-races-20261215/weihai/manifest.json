@@ -1,0 +1,113 @@
+{
+  "slug": "weihai",
+  "raceName": "威海100超级越野赛",
+  "finalDocument": "weihai/FINAL_WEIHAI_2027_20261215.md",
+  "researchDocument": "weihai/RaceNext_2027_Weihai100_Research_V2_20261214.md",
+  "nominalDistancesKm": [
+    168,
+    100,
+    60,
+    55,
+    45,
+    35,
+    35,
+    20
+  ],
+  "categoryTargetCount": 8,
+  "factsGateNotes": "八组168/100/60/55/45/35夜/35日/20；35日夜不同ID，168测试组，均至海港湾。原始报名截图与15张路线图附包；按组独立绑定，拟评ITRA/π不可作正式认证；分项合计9600而非已确认总人数10000。100K 4/24 24:00规范化4/25 00:00。分批报名须刷新，不把全组开放等同首批已开。CP按原图逐项核对、现有CoursePoint合同及独立Gate接入；全72段，不用跨组站点复用；Race Strategy HOLD。",
+  "guideSha256": "9cd891ce52ee0ba7ad0888fda47a1d998d250802287a061f921d86b68f68346c",
+  "image": {
+    "file": "weihai/original.webp",
+    "originalFilename": "2027威海100超级越野赛 cover&hero.webp",
+    "width": 1348,
+    "height": 602,
+    "bytes": 23388,
+    "sha256": "d73ccbc9111398368e6502918505e15ee01d5aed7af93ecb76ed1ac49a2099de",
+    "visibleEditionYear": null,
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "中间小Logo需小卡真机检查，避免扩边进一步缩小识别主体。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "如家酒店（威海威高广场刘公岛景区店）",
+      "hotelId": "427909",
+      "recommendationTitle": "共同起终点片区的连锁酒店",
+      "reason": "酒店位于昆明路，靠近至海港湾与威高广场，便于安排赛前用餐。适合以参赛为主要目的、希望把住宿集中在起终点片区的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜同ID旧称如家neo，用户Action以当前名称为准。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=427909&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315642450&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/427909.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "鲸跃观海假日酒店（威海至海港湾店）",
+      "hotelId": "122807906",
+      "recommendationTitle": "至海港湾附近的夜赛住宿",
+      "reason": "酒店位于海滨北路，靠近八组共同起终点至海港湾。适合参加夜间发枪组别、希望减少额外城市内往返的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留片区价值｜深夜入店未证；不保证24h通行，若确认门禁阻断则单项HOLD。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=122807906&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315677752&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/122807906.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "威海威高希尔顿逸林酒店",
+      "hotelId": "3244731",
+      "recommendationTitle": "长距离赛前赛后连续住宿",
+      "reason": "酒店位于威高广场商圈，靠近至海港湾，周边用餐与采购选择较多。适合168K、100K等长距离跑者在同一片区连续住宿，赛后留出休息时间。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜不承诺延迟退房；需按完赛窗口订足晚数。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=3244731&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315702343&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/3244731.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "威海市区威高广场亚朵酒店",
+      "hotelId": "535463",
+      "recommendationTitle": "商圈内的连锁备选",
+      "reason": "酒店靠近威高广场商圈，适合希望住在赛事片区、兼顾赛前用餐和日常采购的跑者。海滨近场房源紧张时，可以把这家作为同一区域的备选。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜同一区域而非步行时间；与幸福门亚朵非同一ID。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=535463&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315723482&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/535463.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "威海百纳瑞汀酒店（刘公岛幸福门店）",
+      "hotelId": "454752",
+      "recommendationTitle": "家人陪同参赛的中心城区住宿",
+      "reason": "酒店位于新威路商圈，靠近海滨活动区域，并有亲子住宿配套。适合和家人一同来威海、希望兼顾比赛和家庭活动的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜亲子配套有公开依据，不承诺所有房型。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=454752&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315745990&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/454752.html"
+    }
+  ]
+}
