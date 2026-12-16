@@ -46,7 +46,6 @@ const trustedOnlyCounts = new Map([
   ["tnf100-emeishan-trail-2027", 3],
   ["outopia-baofujiao-trail-2027", 2],
   ["wenling-golden-coast-trail-2027", 1],
-  ["tengchong-gaoligong-ultra-2027", 3],
   ["weihai-100-2027", 2],
   ["donghai-yunding-trail-race-2027", 2],
 ]);
@@ -187,6 +186,10 @@ test("Phase 4A checks all eligible model/JSON sources and unchanged hashes produ
   for (const coverage of first.report.editions) {
     const trustedOnly = trustedOnlyCounts.has(coverage.editionId);
     equal(coverage.health, trustedOnly ? "PARTIAL" : "HEALTHY");
+    if (coverage.editionId === "tengchong-gaoligong-ultra-2027") {
+      equal(coverage.officialSourcesSuccessful, 1);
+      equal(coverage.trustedSourcesSuccessful, 3);
+    }
     if (trustedOnly) {
       equal(coverage.officialSourcesSuccessful, 0);
       equal(coverage.trustedSourcesSuccessful, trustedOnlyCounts.get(coverage.editionId));

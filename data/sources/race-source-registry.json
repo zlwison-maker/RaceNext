@@ -1438,6 +1438,16 @@
           "status": "active",
           "isPrimary": false,
           "notes": "平台登载的报名须知图片"
+        },
+        {
+          "sourceId": "tengchong-gaoligong-ultra-2027-official-routes",
+          "url": "https://mgucn.saihuitong.com/m/text?mid=58941",
+          "domain": "mgucn.saihuitong.com",
+          "tier": "primary_official",
+          "sourceType": "category_page",
+          "status": "active",
+          "isPrimary": true,
+          "notes": "官方赛道信息页底部六份 2027 分组附件。按组核对 JPG 起点与 GPX 终点，15K 用 GPX 起终点。仅作地点证据。"
         }
       ]
     },

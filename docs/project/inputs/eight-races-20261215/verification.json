@@ -162,6 +162,20 @@
       "url": "https://zc3wp-uploads.bkt.zuicool.com/2026/12/c7d60f323b0ade74a756599c49a13dfb0638f70d.jpeg?imageView2/2/w/750",
       "observedAt": "2026-12-15T09:11:34Z",
       "sha256": "5955c71334e56df84d965ce9e08e7462271ae69e3918cc7d562f647c4b37d3d8"
+    },
+    {
+      "race": "gaoligong",
+      "scope": "2027 六组附件下载页，原始 ZIP 内 JPG 与 GPX 仅支持起终点，字段对应及成员散列见 Canonical",
+      "url": "https://mgucn.saihuitong.com/m/text?mid=58941",
+      "observedAt": "2026-12-16T02:06:11Z",
+      "sha256": "6cde76423e1035e19258b34b841e044ad39163423fd60d3d37854fe9a7e25c82"
+    },
+    {
+      "race": "donghai",
+      "scope": "星海小学采购公告第八节，分清采购人与监管部门",
+      "url": "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608",
+      "observedAt": "2026-12-16T02:07:19Z",
+      "sha256": "9c89265588d3ff49ee3605356b492bf1d6d0af5b9d6b70b49af6a11b6ad43ccb"
     }
   ],
   "hotels": [
@@ -189,11 +203,19 @@
       "race": "wuxi",
       "hotel": "无锡太湖新城智选假日酒店",
       "id": "23635313",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜赛晨到场方案须落实。",
+      "decision": "公开",
+      "note": "清舒道77号，领物及全马终点同片区，赛晨另安排车辆或符合当届公告的地铁路线。",
       "reception": "24小时营业",
       "cleanliness": "4.8",
-      "sha256": "33b45ae874313d6974aebae131825f00c27c2ea14f3286fb578c1b3dccdf20c5"
+      "sha256": "984f85928521d92bb3052f18db734b4fb54f0056aae78c40694147c40cc3ed64",
+      "recommendationTitle": "全马领物与完赛同片区",
+      "recommendationReason": "酒店邻近无锡太湖国际博览中心，适合希望把赛前领物和全马完赛后的休息安排在同一区域的跑者。比赛早晨需提前安排前往起点的交通。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/23635313.html",
+        "https://2027wuxics.ihuipao.com/page/yvkrBMpD549lmWn9281Z.html",
+        "https://wuxi.marathon.org.cn/page/4NeEAkw0R9yGjv9x3WJM.html"
+      ],
+      "observedAt": "2026-12-16T01:20:10Z"
     },
     {
       "race": "wuxi",
@@ -289,11 +311,18 @@
       "race": "baofujiao",
       "hotel": "杭州青隐·坞月听溪民宿（西湖灵隐景区青芝坞店）",
       "id": "28330359",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜靠近青芝坞门不代表清晨检录通行；需核可行替代路线。删除“安静”保证。",
+      "decision": "公开",
+      "note": "玉古路青芝坞148号，按园外街区安排行程，不依赖青芝坞门。17点后抵达需提前一天联系。",
       "reception": "24小时营业",
       "cleanliness": "4.7",
-      "sha256": "796a85ffe71883497eb1d0583ba1fb78d817ab54b4d741d4646be95cc743b3be"
+      "sha256": "94f5c6bcacf8533f674981c46ea21552718d9e161a99465f21e431d24e9dca5a",
+      "recommendationTitle": "青芝坞山脚民宿",
+      "recommendationReason": "民宿位于青芝坞靠近杭州植物园的一侧，周围是山林与街巷，适合偏好山脚民宿、希望在植物园周边安排赛前住宿的跑者。赛晨请根据赛事指定的检录入口安排出发路线。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/28330359.html",
+        "https://hznews.hangzhou.com.cn/chengshi/content/2021-02/22/content_7914165_0.html"
+      ],
+      "observedAt": "2026-12-16T01:20:11Z"
     },
     {
       "race": "baofujiao",
@@ -339,21 +368,35 @@
       "race": "wenling",
       "hotel": "温岭石塘开元名庭酒店",
       "id": "112495983",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜比赛日到场路线待核。",
+      "decision": "公开",
+      "note": "曙光大道9号，启明路、北沙路周边有常规车辆到达条件。主会场与起跑区域分开，不承诺直达。",
       "reception": "24小时营业",
       "cleanliness": "4.7",
-      "sha256": "2d044f87fa5b17096015fa687ef44c622203f31a1bad7bf565680eeba981f593"
+      "sha256": "0bab2256d1373c89ab8aa27f59a8ef0797701d13385829cb997c83d41c1d6505",
+      "recommendationTitle": "石塘镇内的常规酒店选择",
+      "recommendationReason": "酒店位于石塘镇曙光大道，适合希望在石塘镇内住宿、偏好常规酒店的跑者。比赛日需提前安排前往石塘海上公路起跑区域的交通，并为沿途管制和换乘预留时间。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/112495983.html",
+        "https://ditu.city8.com/zjtaizhou/hotel/8dd0fp7669vpb4fdaa"
+      ],
+      "observedAt": "2026-12-16T01:20:10Z"
     },
     {
       "race": "wenling",
       "hotel": "温岭相宜情怀·超一线日出海景度假别院（石塘半岛景区金沙滩店）",
       "id": "109629394",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜历史参赛反馈存在，但当届交通未证。Human已补充普通酒店详情Action（ID 109629394），原预售套餐入口不再使用；套餐专项阻断解除，仍需独立住宿交通Gate及真机落地验收。",
+      "decision": "公开",
+      "note": "金沙村231号，历史跑者赛后留宿反馈与普通车辆到店记录相互补充，限赛后场景。",
       "reception": "24小时营业",
       "cleanliness": "4.8",
-      "sha256": "37e3ee0239089148dcf164eba0e0b8872ce634b894444f84f73592298b4e5c6a"
+      "sha256": "765638f3a49991ac3e5bed00f225f8288c7547c465807c5dfa25cf57f6579602",
+      "recommendationTitle": "兼顾完赛休息与海滨旅行",
+      "recommendationReason": "民宿位于石塘金沙滩片区，曾有黄金海岸跑山赛参赛者在完赛后选择这里住宿。适合已经安排好赛后交通、计划在石塘多住一晚，顺便享受海滨风景的跑者。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/109629394.html",
+        "https://wap.ctrip.com/html5/hotel/hoteldetail/109629394.html"
+      ],
+      "observedAt": "2026-12-16T01:20:10Z"
     },
     {
       "race": "wenling",
@@ -369,51 +412,78 @@
       "race": "gaoligong",
       "hotel": "腾冲美尔翡翠皇冠建国酒店（文星楼砚湖公园店）",
       "id": "689375",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜待核当届对应组别砚湖起点；历史合作线索不作当前承诺。",
+      "decision": "公开",
+      "note": "砚湖路口文星楼旁，近期住客到访相邻公园，12月有在营反馈。由文星楼一侧前往公园外围，按指定检录位置进场。",
       "reception": "24小时营业",
       "cleanliness": "4.4",
-      "sha256": "7511e0de8dfefa7be8179c1b5c462690dbff99f6721999b99e91c2dd22f2a9c7"
+      "sha256": "7511e0de8dfefa7be8179c1b5c462690dbff99f6721999b99e91c2dd22f2a9c7",
+      "recommendationTitle": "砚湖起跑片区住宿",
+      "recommendationReason": "酒店位于文星楼与砚湖广场之间，适合参加168K、120K、80K、55K及35K、希望将赛前住宿安排在起跑区域的跑者。各组均在和顺古镇完赛，需提前安排赛后返回酒店的交通。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/689375.html",
+        "https://mgucn.saihuitong.com/m/text?mid=58941"
+      ]
     },
     {
       "race": "gaoligong",
       "hotel": "维也纳国际酒店（腾冲砚湖公园店）",
       "id": "68091564",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜起点事实及近期住宿品质，完赛返程；不承诺早早餐。",
+      "decision": "公开",
+      "note": "砚湖国际花园锦湖华墅1幢，砚湖公园周边，有12月入住与交通反馈。经小区出入口至公园外围，历史异味反馈保留，不承诺房况。",
       "reception": "24小时营业",
       "cleanliness": "4.7",
-      "sha256": "8376b0ad7c6957bc22c443d782aaa5b423d5515fea0bf7a27b0f5d35457f1f50"
+      "sha256": "8376b0ad7c6957bc22c443d782aaa5b423d5515fea0bf7a27b0f5d35457f1f50",
+      "recommendationTitle": "起跑片区的连锁酒店备选",
+      "recommendationReason": "酒店位于砚湖社区，适合偏好连锁酒店、希望在出发区域安排赛前休息的跑者。比赛当天根据指定检录位置安排到场，完赛后提前规划从和顺古镇返回酒店的交通。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/68091564.html",
+        "https://mgucn.saihuitong.com/m/text?mid=58941"
+      ]
     },
     {
       "race": "gaoligong",
       "hotel": "云景溪畔·全景温泉民宿（和顺古镇店）",
       "id": "125178143",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜双虹桥当届组别终点及夜间出入；不承诺温泉恢复功效。",
+      "decision": "公开",
+      "note": "十字路村七组67号，双虹桥附近，12月古镇入口出行反馈。前台08:00–23:00，不保证夜间入店。",
       "reception": "[周一-周日]08:00-23:00",
       "cleanliness": "4.9",
-      "sha256": "0665f5af583996dd2db5c56961295219305f28f80574079437c4c35eecc2310a"
+      "sha256": "0665f5af583996dd2db5c56961295219305f28f80574079437c4c35eecc2310a",
+      "recommendationTitle": "双虹桥附近的古镇住宿",
+      "recommendationReason": "民宿靠近和顺古镇双虹桥，适合参加15K或计划完赛后继续在古镇休息的跑者。前台服务时间为08:00–23:00，参加跨夜组别的跑者，应提前与民宿确认深夜返回及入店安排。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/125178143.html",
+        "https://mgucn.saihuitong.com/m/text?mid=58941"
+      ]
     },
     {
       "race": "gaoligong",
       "hotel": "腾冲熠熠生辉·河畔客栈（和顺古镇景区店）",
       "id": "54546415",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜当届终点、夜间实际可入店与道路；删除未证“减少爬坡”/深夜直达。",
+      "decision": "公开",
+      "note": "十字路村第9小组5号，近期路边出行反馈，古镇内留宿。非入住时间办理需提前一天电话联系，不保证夜路或无台阶。",
       "reception": "24小时营业",
       "cleanliness": "4.9",
-      "sha256": "26c7b0fc006db4eb5b17984d20b4fa3fcf74d3f0f0a372435d8215d0c6a6abd1"
+      "sha256": "26c7b0fc006db4eb5b17984d20b4fa3fcf74d3f0f0a372435d8215d0c6a6abd1",
+      "recommendationTitle": "完赛后留宿和顺古镇",
+      "recommendationReason": "客栈位于和顺古镇内，适合希望完赛后留在古镇休息、减少跨城区返程安排的跑者。参加前五个组别的跑者，需提前安排赛前前往砚湖公园的交通；跨夜组别还应确认返回客栈的路线及出入条件。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/54546415.html",
+        "https://mgucn.saihuitong.com/m/text?mid=58941"
+      ]
     },
     {
       "race": "gaoligong",
       "hotel": "腾冲翠翠家观景民宿（和顺古镇店）",
       "id": "117037026",
       "decision": "HOLD",
-      "note": "条件 HOLD｜终点/入店路线及独立价值；如和前两家重复可减至四家。",
+      "note": "古镇住宿与现有两家重叠，缺少独立推荐价值。",
       "reception": "24小时营业",
       "cleanliness": "4.9",
-      "sha256": "eb51dda44a0036715d3668e6fca7e05e8f7174a40c92075e1925aea69b55c26b"
+      "sha256": "eb51dda44a0036715d3668e6fca7e05e8f7174a40c92075e1925aea69b55c26b",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/117037026.html"
+      ]
     },
     {
       "race": "weihai",
@@ -520,50 +590,81 @@
       "hotel": "宁海双林3号农家乐",
       "id": "1003980",
       "decision": "HOLD",
-      "note": "当前详情仅一条点评，星海小学完赛回村方案未证。待经营稳定性和赛后返程确认。",
+      "note": "同村起跑价值成立，缺近期稳定经营证据。",
       "reception": "24小时营业",
       "cleanliness": "4.8",
-      "sha256": "42c9c8ef063f3dcf516c0a6112b5b718dee98f5cf6e05fa82d7748e88a3630ad"
+      "sha256": "19f6462039739ac0198e8d235e82aeee05a9dc4e7c8f7daf519693b64fd13297",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/1003980.html"
+      ],
+      "observedAt": "2026-12-16T01:20:10Z"
     },
     {
       "race": "donghai",
       "hotel": "EZ逸宿酒店（宁海桥头胡市场店）",
       "id": "119243016",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜同街道非步行可达，须核车辆路线及早枪到场。",
+      "decision": "公开",
+      "note": "九都路2号，正常车辆可经建设、慈云佛学院方向进双林村外围。需预约车辆并规划异地完赛返程。12月7日有清洁差评，其他近期正面反馈未显示集中问题。",
       "reception": "24小时营业",
       "cleanliness": "4.6",
-      "sha256": "410e5f181ef5bd727aba7e48021b7f56c8f7c69139b27457b4085411f0796cf2"
+      "sha256": "c73ceb2567bbd22923ca3932dfa8cf0c5543bb641740abef6d4635c178d4635d",
+      "recommendationTitle": "桥头胡住宿，赛晨乘车去双林村",
+      "recommendationReason": "酒店位于桥头胡街道九都路，适合已安排赛晨车辆前往双林村的云顶40和双龙30跑者。两组都在城区星海小学完赛，若要回酒店取车或行李，需提前安排返程。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/119243016.html",
+        "https://k.sina.com.cn/article_6161540331_16f41a4eb00100fnfm.html",
+        "https://www.sohu.com/a/997638462_121123874"
+      ],
+      "observedAt": "2026-12-16T02:07:19Z"
     },
     {
       "race": "donghai",
       "hotel": "宁海星悦城酒店",
       "id": "56449298",
       "decision": "HOLD",
-      "note": "条件 HOLD｜星海小学具体路线未核；参赛点评未指明本场，删除引用。",
+      "note": "跃龙路169号有叫车条件，城区场景与西子国际重叠。参赛评论未指明本场，近期烟味及多条异味反馈，缺少独立优势。",
       "reception": "24小时营业",
       "cleanliness": "4.2",
-      "sha256": "88828e3460326941215c7009fb9a1fb77deec6448e9ddf471407444b32361cf3"
+      "sha256": "70a955638b7e2ef605d33882cd56b5e382707d1696b522388a4e0d0f8bdde7d5",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/56449298.html"
+      ],
+      "observedAt": "2026-12-16T02:07:19Z"
     },
     {
       "race": "donghai",
       "hotel": "宁海世贸中心大酒店",
       "id": "1302028",
       "decision": "HOLD",
-      "note": "条件审核｜学校采购公告地址桃源中路218号，酒店161号；不等同实际赛日入口，优先补证15K路径，长组另核赛晨。",
+      "note": "星海小学为跃龙街道白石头路150号，桃源中路218号属于县政府采购管理办公室。酒店位于桃源中路161号，同路依据失效，独立参赛价值不足。",
       "reception": "24小时营业",
       "cleanliness": "4.6",
-      "sha256": "7e0d304252220c626d7f53a7c0b6e88c9a4539793c9f98507d5e8fc5f855608a"
+      "sha256": "a66962dcca5517c8735c4c70b8e3cedd38db132bddb288d6ccb3a974580f5231",
+      "recommendationReason": "酒店位于桃源中路161号，星海小学位于白石头路150号。暂未确认这家酒店的独立参赛住宿价值。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/1302028.html",
+        "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608"
+      ],
+      "observedAt": "2026-12-16T01:20:10Z"
     },
     {
       "race": "donghai",
       "hotel": "宁海西子国际大酒店",
       "id": "14221815",
-      "decision": "HOLD",
-      "note": "条件 HOLD｜学校路线及长组赛晨交通；与星悦城重复时以更强参赛价值优先。",
+      "decision": "公开",
+      "note": "外环东路8号，近期家庭入住与叫车条件，城区往返白石头路学校外围。长组提前安排跨区车辆，不承诺校门下车。",
       "reception": "24小时营业",
       "cleanliness": "4.6",
-      "sha256": "cbc52a46ff1b4221f581af73bba3d21afd44f13b0d18dc064fe7549abfb1b2e1"
+      "sha256": "108f23750427fceeef8919e45246ec00d436841f05f000b64a03e0745d562896",
+      "recommendationTitle": "家人同行与完赛后休整",
+      "recommendationReason": "酒店位于宁海城区外环东路，靠近西子国际商圈，适合参加杜鹃15或计划完赛后与家人在城区留宿的跑者。杜鹃15可提前安排车辆前往星海小学周边，云顶40和双龙30则需在赛晨乘车前往双林村。",
+      "evidenceRefs": [
+        "https://hotels.ctrip.com/hotels/14221815.html",
+        "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608",
+        "https://www.51sai.com/454",
+        "https://www.sohu.com/a/997638462_121123874"
+      ],
+      "observedAt": "2026-12-16T02:07:19Z"
     }
   ],
   "attachments": [
@@ -638,6 +739,222 @@
     {
       "file": "wenling/wenling_official_announcement.webp",
       "sha256": "4b9af1c2660e8654c20f5ad5f3837e20ef852b99cfc7ef84b29c53ae26b195dd"
+    },
+    {
+      "file": "gaoligong/evidence/GEP15KM.zip",
+      "sha256": "7514d14aeeb13680cd491317d8f63c11e3337064c88d9fb9f3232f4d2f64cba7"
+    },
+    {
+      "file": "gaoligong/evidence/MGU168KM.zip",
+      "sha256": "8913e4165e7e1e711e796e1777a307e64fce5901b5310d4bf5a0bc2de9c25564"
+    },
+    {
+      "file": "gaoligong/evidence/RCE120KM.zip",
+      "sha256": "26b0842860d2d62f1c601d14bab3788958fd17aaf0dea801294e0ce97eafbd56"
+    },
+    {
+      "file": "gaoligong/evidence/SSR80KM.zip",
+      "sha256": "3dc8a38364777aa66162c3a599f5250e9a91586b9f27fd4e8bcd9a8460307ba5"
+    },
+    {
+      "file": "gaoligong/evidence/TCZ35KM.zip",
+      "sha256": "f28b35c99e81188db2a801d512dcded12702c89f7ec7e1cb552f6557a9574750"
+    },
+    {
+      "file": "gaoligong/evidence/THT55KM.zip",
+      "sha256": "d001f9eb81ed59b62b735d4451b0141035992d819c57d1e9bd6b4a1ea11fe3f2"
+    },
+    {
+      "file": "emeishan/registration-rules.jpg",
+      "sha256": "44c89f62445c02d2c671c5ba42b1de12cdb184b1afb990366e5865f3c6da5134"
+    }
+  ],
+  "reviewedDate": "2026-12-16",
+  "hotelReviewScope": "12月16日复核结论覆盖 R2 住宿候选。未更改原始名单、顺序及 Action。前台时间不代表夜间通行。",
+  "registrationRecheck": [
+    {
+      "editionId": "wuxi-marathon-2027",
+      "registrationStatus": "registration_open",
+      "registrationUrl": "https://wuxi.marathon.org.cn/page/n6MVGlkDo9er0wvZWQB3.html",
+      "note": "无锡官网立即报名页和报名须知。预报名至12/31 17:00，未登录。",
+      "pages": [
+        {
+          "url": "https://wuxi.marathon.org.cn/page/YdXRQ6Vj9MnRj9ApN3b2.html",
+          "observedAt": "2026-12-16T02:05:55Z",
+          "http": 200,
+          "sha256": "fcd96b0b7fe4b367699732f41970ea41e599bc1f50afe5e1c32dd1303901af77"
+        },
+        {
+          "url": "https://wuxi.marathon.org.cn/page/4NeEAkw0R9yGjv9x3WJM.html",
+          "observedAt": "2026-12-16T02:05:55Z",
+          "http": 200,
+          "sha256": "fb0b5333513a254c334f478e428551c3cc9c15eb623a4392d7080b0d660729f6"
+        },
+        {
+          "url": "https://wuxi.marathon.org.cn/page/KeAJ9w3DgOygDqnE1o28.html",
+          "observedAt": "2026-12-16T02:05:55Z",
+          "http": 200,
+          "sha256": "d6f8b4bdabcd0a35dec1d71e4ca761750b331437b871a22c60e03d53196a1322"
+        },
+        {
+          "url": "https://wuxi.marathon.org.cn/page/n6MVGlkDo9er0wvZWQB3.html",
+          "observedAt": "2026-12-16T02:05:55Z",
+          "http": 200,
+          "sha256": "a0738349265d0c8f2928bc08e5d782e6dd6d0b5dc31e8f36413cdc12b5cd13f6"
+        }
+      ]
+    },
+    {
+      "editionId": "tnf100-emeishan-trail-2027",
+      "registrationStatus": "registration_open",
+      "registrationUrl": "https://zuicool.com/news/archives/324235",
+      "note": "当届规程第五节（一）给出12/11–18，平台16:30仅作渠道信息。12/20前补资料，12/25公布抽签。",
+      "pages": [
+        {
+          "url": "https://zuicool.com/event/35028",
+          "observedAt": "2026-12-16T02:05:54Z",
+          "http": 200,
+          "sha256": "032df99451e444f4fc1d46e11af42e81a40839ac80ad3af4df81360716cf1c7a"
+        },
+        {
+          "url": "https://zuicool.com/news/archives/324260",
+          "observedAt": "2026-12-16T02:05:54Z",
+          "http": 200,
+          "sha256": "31d67848e07a4cb62d1cd3d1a7c100d2e7031cee4115fbc35eddde82b97c5ffa"
+        },
+        {
+          "url": "https://zuicool.com/news/archives/324235",
+          "observedAt": "2026-12-16T02:06:02Z",
+          "http": 200,
+          "sha256": "4fbb446acb74d9b7d5cee6687c983de8781367ac6e577dba106224261305f0ae"
+        }
+      ]
+    },
+    {
+      "editionId": "outopia-baofujiao-trail-2027",
+      "registrationStatus": "unknown",
+      "registrationUrl": null,
+      "note": "最酷已截止。未取得全局结束或新交易入口直证，保持 unknown / null。",
+      "pages": [
+        {
+          "url": "https://zuicool.com/event/27784",
+          "observedAt": "2026-12-16T02:06:02Z",
+          "http": 200,
+          "sha256": "5702b407b4b12c4f4ff315f366ea9d721c3320b85a9b927bfb774f569b208198"
+        },
+        {
+          "url": "https://zuicool.com/news/archives/323918",
+          "observedAt": "2026-12-16T02:06:02Z",
+          "http": 200,
+          "sha256": "01b35863c0c4947db2f562b9b6ac15030a20e086b9d7111a573033732835df22"
+        }
+      ]
+    },
+    {
+      "editionId": "wenling-golden-coast-trail-2027",
+      "registrationStatus": "upcoming",
+      "registrationUrl": null,
+      "note": "合作平台显示即将报名，与公告12/17 10:00一致。默认入口空。",
+      "pages": [
+        {
+          "url": "https://zuicool.com/event/79498",
+          "observedAt": "2026-12-16T02:06:02Z",
+          "http": 200,
+          "sha256": "3ef478151ffffaf6b5fa9e4a13ff44baf8e2c5f76046c95097ffaa279420beb2"
+        }
+      ]
+    },
+    {
+      "editionId": "tengchong-gaoligong-ultra-2027",
+      "registrationStatus": "registration_open",
+      "registrationUrl": "https://zuicool.com/news/archives/324405",
+      "note": "预报名至1/3 18:00，抽签及补录分开。",
+      "pages": [
+        {
+          "url": "https://zuicool.com/event/85320",
+          "observedAt": "2026-12-16T02:06:02Z",
+          "http": 200,
+          "sha256": "b7008de58b7697e089244b45785395cf3df4d8b17519f304219f5171a9024a28"
+        },
+        {
+          "url": "https://zuicool.com/news/archives/324405",
+          "observedAt": "2026-12-16T02:06:02Z",
+          "http": 200,
+          "sha256": "eb07a97a01877a2cb430772ad9009b8f3f510a14d9ebad5ac4823c43a820906a"
+        },
+        {
+          "url": "https://zuicool.com/news/archives/324399",
+          "observedAt": "2026-12-16T02:06:06Z",
+          "http": 200,
+          "sha256": "85f3757ade1e8cf6f571df5ade86fca7f06f08e70188fc1c34f67c2df249033b"
+        }
+      ]
+    },
+    {
+      "editionId": "weihai-100-2027",
+      "registrationStatus": "registration_open",
+      "registrationUrl": "https://zuicool.com/news/archives/324509",
+      "note": "首批35日夜和20已到开放时点，60/55为15日12:12，100/45为16日12:12，168测试组为17日12:12。无分组余位承诺。",
+      "pages": [
+        {
+          "url": "https://zuicool.com/event/89565",
+          "observedAt": "2026-12-16T02:06:06Z",
+          "http": 200,
+          "sha256": "e53faffca5707138b88e0a5912f70da88ec260c1a4174dfa1c842bf91952d4e8"
+        },
+        {
+          "url": "https://zuicool.com/news/archives/324509",
+          "observedAt": "2026-12-16T02:06:06Z",
+          "http": 200,
+          "sha256": "6fd0f5141139521e280ab45337cfc293371b21ef8c7cd5a16f85c03681a21346"
+        }
+      ]
+    },
+    {
+      "editionId": "wuhan-marathon-2027",
+      "registrationStatus": "registration_open",
+      "registrationUrl": "https://www.wuhanmarathon.org/",
+      "note": "官网页面可访问，未登录。预报名至12/25 14:00。",
+      "pages": [
+        {
+          "url": "https://zuicool.com/news/archives/324590",
+          "observedAt": "2026-12-16T02:06:06Z",
+          "http": 200,
+          "sha256": "5c5dda7ee4a1f0ff86cf887b2d94ca143acb7c114f67826405371861188c9e92"
+        },
+        {
+          "url": "https://zuicool.com/event/79117",
+          "observedAt": "2026-12-16T02:06:06Z",
+          "http": 200,
+          "sha256": "c625ef69b3acf51ca38d42013cb0bb483db95cd708d18d2e786a7cca3bf46176"
+        },
+        {
+          "url": "https://www.wuhanmarathon.org/",
+          "observedAt": "2026-12-16T02:06:05Z",
+          "http": 200,
+          "sha256": "e9c93f2387e0c1b596298d891b82c5ce035ff1f1d78c0608c2c34920b7d25df4"
+        }
+      ]
+    },
+    {
+      "editionId": "donghai-yunding-trail-race-2027",
+      "registrationStatus": "registration_open",
+      "registrationUrl": "https://zuicool.com/news/archives/324675",
+      "note": "12/15 10:00至12/29 18:00，额满即止，微信内交易待真机。",
+      "pages": [
+        {
+          "url": "https://zuicool.com/event/71104",
+          "observedAt": "2026-12-16T02:06:06Z",
+          "http": 200,
+          "sha256": "d2c0561969787e804b4546b4f764eb77ca0551f71d74e8d3275df9416b236a5d"
+        },
+        {
+          "url": "https://zuicool.com/news/archives/324675",
+          "observedAt": "2026-12-16T02:06:11Z",
+          "http": 200,
+          "sha256": "fad20da85530316e2a813bda8031894b5f89320f3a7a6c67d2789cab920231cb"
+        }
+      ]
     }
   ]
 }

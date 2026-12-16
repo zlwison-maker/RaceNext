@@ -105,10 +105,43 @@ test("eight current editions retain source identity, Fact Gate, nominal lengths 
   equal(groups[2][0].finishLocation, null);
   equal(groups[2][0].elevationGain, null);
   ok(groups[3].every(c => c.cutoffTimeHours === null && c.elevationGain === null));
-  ok(groups[4].every(c => c.startLocation === null && c.finishLocation === null));
+  equal(batch[1].record.edition.registrationCloseDate, "2026-12-18");
+  equal(batch[2].race.registrationStatus, "unknown");
+  equal(batch[2].race.registrationUrl, null);
+  equal(batch[3].race.registrationStatus, "upcoming");
+  equal(batch[3].race.registrationUrl, null);
+  equal(groups[4][5].distanceKm, 15);
   equal(groups[4][4].elevationLoss, null);
   deepEqual(groups[6].map(c => c.finishLocation), ["青山江滩", "书卷路"]);
   deepEqual(groups[7].map(c => c.startLocation), ["双林村", "双林村", "星海小学"]);
+});
+
+test("Gaoligong binds each route to its own 2027 archive and displays both locations", () => {
+  const { id, record, race } = batch[4];
+  const source = registry.editions.find(e => e.editionId === id)!.sources.find(s => s.sourceId === id + "-official-routes")!;
+  equal(source.tier, "primary_official");
+  equal(source.url, "https://mgucn.saihuitong.com/m/text?mid=58941");
+  const vm = createRaceDetailViewModel(race);
+  const bridge = "和顺古镇双虹桥";
+  for (const [i, c] of race.categories.entries()) {
+    const start = i === 5 ? bridge : "砚湖公园";
+    deepEqual([c.startLocation, c.finishLocation], [start, bridge]);
+    const facts = selectRaceCategory(vm, c.categoryId).selectedCategory!.executionFacts;
+    deepEqual(facts.filter(f => ["start", "finish", "startFinish"].includes(f.key)).map(f => [f.key, f.value]),
+      i === 5 ? [["startFinish", bridge]] : [["start", start], ["finish", bridge]]);
+    const g = record.categories[i].governance;
+    const raw = g.sources.find(s => s.sourceRecordId === source.sourceId)!.rawData!;
+    const code = ["MGU168", "RCE120", "SSR80", "THT55", "TCZ35", "GEP15"][i];
+    equal(raw.categoryId, c.categoryId);
+    equal(raw.originalFile, `${input}/gaoligong/evidence/${code}KM.zip`);
+    equal(digest(read(String(raw.originalFile))), raw.sha256);
+    for (const field of ["startLocation", "finishLocation"] as const) {
+      equal(g.fieldSources[field].sourceName, source.sourceId);
+      equal(g.fieldSources[field].sourceType, "official");
+      equal(raw[field], c[field]);
+      ok(!g.missingFields.includes(field));
+    }
+  }
 });
 
 test("all eight Final sections and original research match the public editorial copy", () => {
@@ -182,6 +215,13 @@ test("Weihai route tables retain independent segments, official codes, day offse
 });
 
 test("39 opaque Ctrip actions and only the cleared hotel cards use the original navigation payload", () => {
+  const { hotels }: { hotels: Array<{
+    id: string; decision: string; recommendationTitle?: string; recommendationReason?: string;
+  }> } = JSON.parse(read(`${input}/verification.json`).toString());
+  equal(hotels.filter(h => h.decision === "HOLD").length, 12);
+  deepEqual(batch.map(({ race }) => race.accommodationRecommendations.length), [3, 4, 3, 4, 4, 5, 3, 2]);
+  deepEqual(batch[7].race.accommodationRecommendations.map(h => h.hotelId), ["ctrip-119243016", "ctrip-14221815"]);
+  ok(batch[4].race.accommodationRecommendations[2].recommendationReason.includes("08:00–23:00"));
   const previous = Reflect.get(globalThis, "wx");
   const calls: Array<{ appId: string; path: string; envVersion: string }> = [];
   Reflect.set(globalThis, "wx", { navigateToMiniProgram(options: typeof calls[number] & {success(): void}) {
@@ -193,8 +233,7 @@ test("39 opaque Ctrip actions and only the cleared hotel cards use the original 
     equal(batch20261215Hotels.length, 39);
     equal(candidateRecommendations20261215.length, 39);
     for (const { candidate, race } of batch) {
-      const cleared = candidate.hotels.filter(h => h.gateStatus === "READY_FOR_GATE_REVIEW"
-        && !["5247103", "1003980"].includes(h.hotelId));
+      const cleared = candidate.hotels.filter(h => hotels.find(x => x.id === h.hotelId)!.decision === "公开");
       const cards = race.accommodationRecommendations;
       deepEqual(cards.map(c => c.hotelName), cleared.map(h => h.hotelName));
       for (const h of candidate.hotels) {
@@ -209,16 +248,19 @@ test("39 opaque Ctrip actions and only the cleared hotel cards use the original 
         const action = { type: "mini_program", ...h.action } as const;
         deepEqual(hotel!.actions.wechat, action);
         const rec = candidateRecommendations20261215.find(v => v.hotelId === hotel!.hotelId)!;
-        deepEqual([rec.recommendationTitle, rec.recommendationReason, rec.displayOrder],
-          [h.recommendationTitle, h.reason, h.rankOriginal]);
+        const review = hotels.find(x => x.id === h.hotelId)!;
+        const expected = [review.recommendationTitle ?? h.recommendationTitle, review.recommendationReason ?? h.reason, h.rankOriginal];
+        deepEqual([rec.recommendationTitle, rec.recommendationReason, rec.displayOrder], expected);
         const index = cleared.indexOf(h);
         if (index < 0) continue;
-        deepEqual(cards[index].actions.wechat, action);
+        const card = cards[index];
+        deepEqual([card.recommendationTitle, card.recommendationReason, card.displayOrder], expected);
+        deepEqual(card.actions.wechat, action);
         openHotelMiniProgram(cards[index].actions.wechat!, { success() {}, fail() { throw new Error("navigation failed"); } });
         deepEqual(calls.at(-1), { ...h.action, envVersion: "release" });
       }
     }
-    equal(calls.length, 18);
+    equal(calls.length, 28);
   } finally {
     if (previous === undefined) Reflect.deleteProperty(globalThis, "wx");
     else Reflect.set(globalThis, "wx", previous);

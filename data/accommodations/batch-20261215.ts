@@ -466,10 +466,12 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-23635313",
     "reasonType": "other",
     "recommendationTitle": "全马领物与完赛同片区",
-    "recommendationReason": "酒店邻近太湖国际博览中心，适合希望把领物和全马完赛后的休息安排在同一区域的跑者。选择这里时，需提前安排比赛早晨前往起点的交通。",
+    "recommendationReason": "酒店邻近无锡太湖国际博览中心，适合希望把赛前领物和全马完赛后的休息安排在同一区域的跑者。比赛早晨需提前安排前往起点的交通。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/23635313.html"
+      "https://hotels.ctrip.com/hotels/23635313.html",
+      "https://2027wuxics.ihuipao.com/page/yvkrBMpD549lmWn9281Z.html",
+      "https://wuxi.marathon.org.cn/page/4NeEAkw0R9yGjv9x3WJM.html"
     ],
     "displayOrder": 3
   },
@@ -583,10 +585,11 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-28330359",
     "reasonType": "other",
     "recommendationTitle": "青芝坞山脚民宿",
-    "recommendationReason": "民宿位于青芝坞靠近植物园的一侧，周围是山林与街巷。适合偏好山脚民宿、希望把赛前休息安排在西湖景区周边的跑者。",
+    "recommendationReason": "民宿位于青芝坞靠近杭州植物园的一侧，周围是山林与街巷，适合偏好山脚民宿、希望在植物园周边安排赛前住宿的跑者。赛晨请根据赛事指定的检录入口安排出发路线。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/28330359.html"
+      "https://hotels.ctrip.com/hotels/28330359.html",
+      "https://hznews.hangzhou.com.cn/chengshi/content/2021-02/22/content_7914165_0.html"
     ],
     "displayOrder": 3
   },
@@ -648,10 +651,11 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-112495983",
     "reasonType": "other",
     "recommendationTitle": "石塘镇内的常规酒店选择",
-    "recommendationReason": "酒店位于石塘镇曙光大道，提供大床房、双床房和家庭房。适合不习惯入住渔村民宿、与家人或跑友同行，并希望集中安排赛前住宿的跑者。",
+    "recommendationReason": "酒店位于石塘镇曙光大道，适合希望在石塘镇内住宿、偏好常规酒店的跑者。比赛日需提前安排前往石塘海上公路起跑区域的交通，并为沿途管制和换乘预留时间。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/112495983.html"
+      "https://hotels.ctrip.com/hotels/112495983.html",
+      "https://ditu.city8.com/zjtaizhou/hotel/8dd0fp7669vpb4fdaa"
     ],
     "displayOrder": 3
   },
@@ -661,10 +665,11 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-109629394",
     "reasonType": "other",
     "recommendationTitle": "兼顾完赛休息与海滨旅行",
-    "recommendationReason": "民宿位于金沙滩片区，曾接待黄金海岸跑山赛参赛者。适合已经安排好比赛日交通、计划完赛后继续在石塘休息的跑者。",
+    "recommendationReason": "民宿位于石塘金沙滩片区，曾有黄金海岸跑山赛参赛者在完赛后选择这里住宿。适合已经安排好赛后交通、计划在石塘多住一晚，顺便享受海滨风景的跑者。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/109629394.html"
+      "https://hotels.ctrip.com/hotels/109629394.html",
+      "https://wap.ctrip.com/html5/hotel/hoteldetail/109629394.html"
     ],
     "displayOrder": 4
   },
@@ -686,11 +691,12 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "tengchong-gaoligong-ultra-2027",
     "hotelId": "ctrip-689375",
     "reasonType": "other",
-    "recommendationTitle": "砚湖片区的赛前住宿",
-    "recommendationReason": "酒店位于文星楼和砚湖公园一带，适合从砚湖出发、希望把赛前休息安排在起跑区域的跑者。完赛后如需返回市区，应提前安排从和顺古镇出发的交通。",
+    "recommendationTitle": "砚湖起跑片区住宿",
+    "recommendationReason": "酒店位于文星楼与砚湖广场之间，适合参加168K、120K、80K、55K及35K、希望将赛前住宿安排在起跑区域的跑者。各组均在和顺古镇完赛，需提前安排赛后返回酒店的交通。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/689375.html"
+      "https://hotels.ctrip.com/hotels/689375.html",
+      "https://mgucn.saihuitong.com/m/text?mid=58941"
     ],
     "displayOrder": 1
   },
@@ -699,11 +705,12 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "tengchong-gaoligong-ultra-2027",
     "hotelId": "ctrip-68091564",
     "reasonType": "other",
-    "recommendationTitle": "砚湖片区的连锁备选",
-    "recommendationReason": "酒店位于砚湖社区，适合从砚湖出发、偏好常规连锁酒店的跑者。若计划赛后继续住在市区，可以与文星楼周边的酒店一起比较。",
+    "recommendationTitle": "起跑片区的连锁酒店备选",
+    "recommendationReason": "酒店位于砚湖社区，适合偏好连锁酒店、希望在出发区域安排赛前休息的跑者。比赛当天根据指定检录位置安排到场，完赛后提前规划从和顺古镇返回酒店的交通。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/68091564.html"
+      "https://hotels.ctrip.com/hotels/68091564.html",
+      "https://mgucn.saihuitong.com/m/text?mid=58941"
     ],
     "displayOrder": 2
   },
@@ -712,11 +719,12 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "tengchong-gaoligong-ultra-2027",
     "hotelId": "ctrip-125178143",
     "reasonType": "other",
-    "recommendationTitle": "双虹桥附近的完赛住宿",
-    "recommendationReason": "民宿靠近和顺古镇入口与双虹桥，适合在双虹桥完赛、希望赛后留在古镇休息的跑者。从砚湖出发的组别需提前安排赛晨交通。",
+    "recommendationTitle": "双虹桥附近的古镇住宿",
+    "recommendationReason": "民宿靠近和顺古镇双虹桥，适合参加15K或计划完赛后继续在古镇休息的跑者。前台服务时间为08:00–23:00，参加跨夜组别的跑者，应提前与民宿确认深夜返回及入店安排。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/125178143.html"
+      "https://hotels.ctrip.com/hotels/125178143.html",
+      "https://mgucn.saihuitong.com/m/text?mid=58941"
     ],
     "displayOrder": 3
   },
@@ -725,11 +733,12 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "tengchong-gaoligong-ultra-2027",
     "hotelId": "ctrip-54546415",
     "reasonType": "other",
-    "recommendationTitle": "古镇入口片区的客栈备选",
-    "recommendationReason": "客栈位于和顺古镇山脚片区，靠近双虹桥一带。适合在双虹桥完赛、偏好客栈住宿的跑者，赛前从古镇前往起点的交通需提前安排。",
+    "recommendationTitle": "完赛后留宿和顺古镇",
+    "recommendationReason": "客栈位于和顺古镇内，适合希望完赛后留在古镇休息、减少跨城区返程安排的跑者。参加前五个组别的跑者，需提前安排赛前前往砚湖公园的交通；跨夜组别还应确认返回客栈的路线及出入条件。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/54546415.html"
+      "https://hotels.ctrip.com/hotels/54546415.html",
+      "https://mgucn.saihuitong.com/m/text?mid=58941"
     ],
     "displayOrder": 4
   },
@@ -893,12 +902,14 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "recommendationId": "donghai-yunding-trail-race-2027-ctrip-119243016",
     "editionId": "donghai-yunding-trail-race-2027",
     "hotelId": "ctrip-119243016",
-    "reasonType": "other",
-    "recommendationTitle": "桥头胡片区的酒店备选",
-    "recommendationReason": "酒店位于桥头胡街道九都路，有停车设施与常规酒店房型。适合已经安排车辆前往双林村、希望赛前住在桥头胡片区的40K及30K跑者。",
+    "reasonType": "transport",
+    "recommendationTitle": "桥头胡住宿，赛晨乘车去双林村",
+    "recommendationReason": "酒店位于桥头胡街道九都路，适合已安排赛晨车辆前往双林村的云顶40和双龙30跑者。两组都在城区星海小学完赛，若要回酒店取车或行李，需提前安排返程。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/119243016.html"
+      "https://hotels.ctrip.com/hotels/119243016.html",
+      "https://k.sina.com.cn/article_6161540331_16f41a4eb00100fnfm.html",
+      "https://www.sohu.com/a/997638462_121123874"
     ],
     "displayOrder": 2
   },
@@ -921,10 +932,11 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-1302028",
     "reasonType": "other",
     "recommendationTitle": "桃源中路的城区酒店备选",
-    "recommendationReason": "酒店位于桃源中路，与星海小学公开地址所在道路一致。适合杜鹃15跑者优先比较城区住宿，也可作为已安排赛晨车辆的30K和40K选手的备选。",
+    "recommendationReason": "酒店位于桃源中路161号，星海小学位于白石头路150号。暂未确认这家酒店的独立参赛住宿价值。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/1302028.html"
+      "https://hotels.ctrip.com/hotels/1302028.html",
+      "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608"
     ],
     "displayOrder": 4
   },
@@ -934,37 +946,30 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-14221815",
     "reasonType": "other",
     "recommendationTitle": "家人同行与完赛后休整",
-    "recommendationReason": "酒店位于城区外环东路，靠近西子国际商圈和正学公园。适合与家人同行、计划比赛结束后继续在城区休息的跑者；参加40K或30K需提前安排前往双林村的交通。",
+    "recommendationReason": "酒店位于宁海城区外环东路，靠近西子国际商圈，适合参加杜鹃15或计划完赛后与家人在城区留宿的跑者。杜鹃15可提前安排车辆前往星海小学周边，云顶40和双龙30则需在赛晨乘车前往双林村。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/14221815.html"
+      "https://hotels.ctrip.com/hotels/14221815.html",
+      "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608",
+      "https://www.51sai.com/454",
+      "https://www.sohu.com/a/997638462_121123874"
     ],
     "displayOrder": 5
   }
 ];
 
 const held = new Set([
-  "wuxi-marathon-2027-ctrip-23635313",
   "wuxi-marathon-2027-ctrip-134307259",
   "wuxi-marathon-2027-ctrip-114608594",
   "outopia-baofujiao-trail-2027-ctrip-5247103",
-  "outopia-baofujiao-trail-2027-ctrip-28330359",
   "outopia-baofujiao-trail-2027-ctrip-44743024",
-  "wenling-golden-coast-trail-2027-ctrip-112495983",
-  "wenling-golden-coast-trail-2027-ctrip-109629394",
   "wenling-golden-coast-trail-2027-ctrip-63057850",
-  "tengchong-gaoligong-ultra-2027-ctrip-689375",
-  "tengchong-gaoligong-ultra-2027-ctrip-68091564",
-  "tengchong-gaoligong-ultra-2027-ctrip-125178143",
-  "tengchong-gaoligong-ultra-2027-ctrip-54546415",
   "tengchong-gaoligong-ultra-2027-ctrip-117037026",
   "wuhan-marathon-2027-ctrip-36184407",
   "wuhan-marathon-2027-ctrip-124565185",
   "donghai-yunding-trail-race-2027-ctrip-1003980",
-  "donghai-yunding-trail-race-2027-ctrip-119243016",
   "donghai-yunding-trail-race-2027-ctrip-56449298",
-  "donghai-yunding-trail-race-2027-ctrip-1302028",
-  "donghai-yunding-trail-race-2027-ctrip-14221815"
+  "donghai-yunding-trail-race-2027-ctrip-1302028"
 ]);
 
 export const batch20261215Recommendations = candidateRecommendations20261215.filter(

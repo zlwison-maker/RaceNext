@@ -14851,7 +14851,7 @@
           "lastUpdatedAt": "2026-12-15T09:21:17Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
-          "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+          "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
           "internalFlags": []
         }
       },
@@ -14875,7 +14875,7 @@
         "timezone": "Asia/Shanghai",
         "registrationStatus": "registration_open",
         "registrationOpenDate": "2026-12-11T10:00:00+08:00",
-        "registrationCloseDate": null,
+        "registrationCloseDate": "2026-12-18",
         "registrationUrl": "https://zuicool.com/news/archives/324235",
         "officialWebsite": null,
         "rulebookUrl": "https://zuicool.com/news/archives/324260",
@@ -14891,7 +14891,7 @@
           102
         ],
         "createdAt": "2026-12-15T09:21:17Z",
-        "updatedAt": "2026-12-15T09:21:17Z",
+        "updatedAt": "2026-12-16T02:34:22Z",
         "governance": {
           "sources": [
             {
@@ -14936,10 +14936,12 @@
               "rawData": {
                 "editionYear": 2027,
                 "fetchedAt": "2026-12-15T09:10:12Z",
-                "evidenceLocator": "平台刊登当届规程原图，首张赛事数据与巅峰周日程",
+                "evidenceLocator": "平台刊登当届规程原图，首张赛事数据与巅峰周日程，第五节（一）报名流程及时间安排表。12月18日为日期，平台时分不推及全场。",
                 "sha256": "28bd53908d3d0d7aaf7114c6ef60a45e23b13b2b908955be5db03382bc2c5554",
                 "rulesImage": "https://zc3wp-uploads.bkt.zuicool.com/2026/12/ab043ce54d4882e4bd8d7caa4235b8fd4eb7b04e.jpeg?imageView2/2/w/1024",
-                "rulesImageSha256": "44c89f62445c02d2c671c5ba42b1de12cdb184b1afb990366e5865f3c6da5134"
+                "rulesImageSha256": "44c89f62445c02d2c671c5ba42b1de12cdb184b1afb990366e5865f3c6da5134",
+                "originalFile": "docs/project/inputs/eight-races-20261215/emeishan/registration-rules.jpg",
+                "registrationCloseDate": "2026-12-18"
               }
             },
             {
@@ -15014,6 +15016,13 @@
               "sourceName": "tnf100-emeishan-trail-2027-notice",
               "confidence": 0.92,
               "updatedAt": "2026-12-15T09:21:17Z"
+            },
+            "registrationCloseDate": {
+              "field": "registrationCloseDate",
+              "sourceType": "registration_platform",
+              "sourceName": "tnf100-emeishan-trail-2027-reference",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-16T02:34:22Z"
             }
           },
           "sourcePriority": {
@@ -15023,15 +15032,13 @@
           "confidence": 0.92,
           "verified": true,
           "verificationStatus": "verified",
-          "verifiedAt": "2026-12-15T09:21:17Z",
-          "missingFields": [
-            "registrationCloseDate"
-          ],
-          "lastCrawledAt": "2026-12-15T09:10:12Z",
-          "lastUpdatedAt": "2026-12-15T09:21:17Z",
+          "verifiedAt": "2026-12-16T02:34:22Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-16T02:08:58Z",
+          "lastUpdatedAt": "2026-12-16T02:34:22Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
-          "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+          "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
           "internalFlags": [],
           "publicationGate": {
             "requestedEditionYear": 2027,
@@ -15177,7 +15184,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         },
@@ -15308,7 +15315,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         },
@@ -15439,7 +15446,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         },
@@ -15570,7 +15577,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         },
@@ -15703,7 +15710,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         },
@@ -15834,7 +15841,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         },
@@ -15953,7 +15960,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         },
@@ -16082,7 +16089,7 @@
             "lastUpdatedAt": "2026-12-15T09:21:17Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名抽签。仅4月10–11、17–18日比赛。两项102K均只列09:40–10:00开幕及发枪，精确时刻待核。50K 17日晚检录、18日两枪。平台截止不升级为全场。",
+            "reviewNotes": "预报名抽签。规程报名表截至12月18日，平台16:30仅作渠道信息。50K 17日晚检录、18日两枪。102K两项另见规程接力条款，本轮不改发枪字段。",
             "internalFlags": []
           }
         }
@@ -17059,7 +17066,7 @@
           "lastUpdatedAt": "2026-12-15T09:21:17Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
-          "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+          "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
           "internalFlags": []
         }
       },
@@ -17232,7 +17239,7 @@
           "lastUpdatedAt": "2026-12-15T09:21:17Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
-          "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+          "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
           "internalFlags": [],
           "publicationGate": {
             "requestedEditionYear": 2027,
@@ -17265,8 +17272,8 @@
           "startTimes": [
             "2027-03-19T20:00:00+08:00"
           ],
-          "startLocation": null,
-          "finishLocation": null,
+          "startLocation": "砚湖公园",
+          "finishLocation": "和顺古镇双虹桥",
           "registrationUrl": null,
           "itraPoints": null,
           "minAge": null,
@@ -17275,7 +17282,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T02:34:22Z",
           "governance": {
             "sources": [
               {
@@ -17302,6 +17309,33 @@
                     "2027-03-19T20:00:00+08:00"
                   ]
                 }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "sourceUrl": "https://mgucn.saihuitong.com/m/text?mid=58941",
+                "sourceRecordId": "tengchong-gaoligong-ultra-2027-official-routes",
+                "crawledAt": "2026-12-16T02:06:17Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-16T02:06:17Z",
+                  "categoryId": "tengchong-gaoligong-ultra-2027-168k",
+                  "evidenceLocator": "官网赛道信息 → 附件下载 → MGU168KM.zip",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/gaoligong/evidence/MGU168KM.zip",
+                  "attachmentUrl": "https://file.saihuitong.com/3757/attachment/10284493/lmwZ2T9Q2VXavL_wLp9d5jtFmtBq.zip?attname=MGU168KM.zip",
+                  "sha256": "8913e4165e7e1e711e796e1777a307e64fce5901b5310d4bf5a0bc2de9c25564",
+                  "memberSha256": {
+                    "MGU168KM/1_2027MGU路线文件168.gpx": "35000ff27fa19e78e68ff3421e5205413b7e21ff053f267c2957ef8368c70804",
+                    "MGU168KM/MGU168KM.jpg": "6a75e2ee60af5caa12534d40baafcd786016250cb6088c6507b202683dee92ca"
+                  },
+                  "fieldEvidence": {
+                    "startLocation": "MGU168KM/MGU168KM.jpg / 海拔图 0KM 起点",
+                    "finishLocation": "MGU168KM/1_2027MGU路线文件168.gpx / wpt / Finish-和顺古镇双虹桥"
+                  },
+                  "startLocation": "砚湖公园",
+                  "finishLocation": "和顺古镇双虹桥"
+                }
               }
             ],
             "fieldSources": {
@@ -17353,6 +17387,20 @@
                 "sourceName": "tengchong-gaoligong-ultra-2027-facts",
                 "confidence": 0.92,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
               }
             },
             "sourcePriority": {
@@ -17360,18 +17408,15 @@
               "registration_platform": 85
             },
             "confidence": 0.92,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
-            "missingFields": [
-              "startLocation",
-              "finishLocation"
-            ],
-            "lastCrawledAt": "2026-12-15T09:10:33Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-16T02:34:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T02:06:17Z",
+            "lastUpdatedAt": "2026-12-16T02:34:22Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+            "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
             "internalFlags": []
           }
         },
@@ -17389,8 +17434,8 @@
           "startTimes": [
             "2027-03-20T06:00:00+08:00"
           ],
-          "startLocation": null,
-          "finishLocation": null,
+          "startLocation": "砚湖公园",
+          "finishLocation": "和顺古镇双虹桥",
           "registrationUrl": null,
           "itraPoints": null,
           "minAge": null,
@@ -17399,7 +17444,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T02:34:22Z",
           "governance": {
             "sources": [
               {
@@ -17426,6 +17471,33 @@
                     "2027-03-20T06:00:00+08:00"
                   ]
                 }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "sourceUrl": "https://mgucn.saihuitong.com/m/text?mid=58941",
+                "sourceRecordId": "tengchong-gaoligong-ultra-2027-official-routes",
+                "crawledAt": "2026-12-16T02:06:17Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-16T02:06:17Z",
+                  "categoryId": "tengchong-gaoligong-ultra-2027-120k",
+                  "evidenceLocator": "官网赛道信息 → 附件下载 → RCE120KM.zip",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/gaoligong/evidence/RCE120KM.zip",
+                  "attachmentUrl": "https://file.saihuitong.com/3757/attachment/10284493/losLPeevzuufOm3L7mpO7FbXrpbW.zip?attname=RCE120KM.zip",
+                  "sha256": "26b0842860d2d62f1c601d14bab3788958fd17aaf0dea801294e0ce97eafbd56",
+                  "memberSha256": {
+                    "RCE120KM/2_2027RCE路线文件120.gpx": "fbdf2f1cd2585f66d75877f78927ebf1188e588dc1a1c0cdbad92fae3b6554d1",
+                    "RCE120KM/RCE120KM.jpg": "204d5592f18725e43e42e2eb4d4bbc28b34d56b5689b63ff325101e179c74d6b"
+                  },
+                  "fieldEvidence": {
+                    "startLocation": "RCE120KM/RCE120KM.jpg / 海拔图 0KM 起点",
+                    "finishLocation": "RCE120KM/2_2027RCE路线文件120.gpx / wpt / Finish-和顺古镇双虹桥"
+                  },
+                  "startLocation": "砚湖公园",
+                  "finishLocation": "和顺古镇双虹桥"
+                }
               }
             ],
             "fieldSources": {
@@ -17477,6 +17549,20 @@
                 "sourceName": "tengchong-gaoligong-ultra-2027-facts",
                 "confidence": 0.92,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
               }
             },
             "sourcePriority": {
@@ -17484,18 +17570,15 @@
               "registration_platform": 85
             },
             "confidence": 0.92,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
-            "missingFields": [
-              "startLocation",
-              "finishLocation"
-            ],
-            "lastCrawledAt": "2026-12-15T09:10:33Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-16T02:34:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T02:06:17Z",
+            "lastUpdatedAt": "2026-12-16T02:34:22Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+            "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
             "internalFlags": []
           }
         },
@@ -17513,8 +17596,8 @@
           "startTimes": [
             "2027-03-20T07:00:00+08:00"
           ],
-          "startLocation": null,
-          "finishLocation": null,
+          "startLocation": "砚湖公园",
+          "finishLocation": "和顺古镇双虹桥",
           "registrationUrl": null,
           "itraPoints": null,
           "minAge": null,
@@ -17523,7 +17606,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T02:34:22Z",
           "governance": {
             "sources": [
               {
@@ -17550,6 +17633,33 @@
                     "2027-03-20T07:00:00+08:00"
                   ]
                 }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "sourceUrl": "https://mgucn.saihuitong.com/m/text?mid=58941",
+                "sourceRecordId": "tengchong-gaoligong-ultra-2027-official-routes",
+                "crawledAt": "2026-12-16T02:06:17Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-16T02:06:17Z",
+                  "categoryId": "tengchong-gaoligong-ultra-2027-80k",
+                  "evidenceLocator": "官网赛道信息 → 附件下载 → SSR80KM.zip",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/gaoligong/evidence/SSR80KM.zip",
+                  "attachmentUrl": "https://file.saihuitong.com/3757/attachment/10284493/lpdmN2Wr2RvC1efQNTjeZuoncyxT.zip?attname=SSR80KM.zip",
+                  "sha256": "3dc8a38364777aa66162c3a599f5250e9a91586b9f27fd4e8bcd9a8460307ba5",
+                  "memberSha256": {
+                    "SSR80KM/3_2027SSR路线文件80.gpx": "3d3dfbce9250be0f302da768310b9b9ba8b191d47538b8a28becfc8ab94a1862",
+                    "SSR80KM/SSR80KM.jpg": "998aaba1c5bfff5546c11d3a1073813ff3ac303a12e918595b26315306f2b92b"
+                  },
+                  "fieldEvidence": {
+                    "startLocation": "SSR80KM/SSR80KM.jpg / 海拔图 0KM 起点",
+                    "finishLocation": "SSR80KM/3_2027SSR路线文件80.gpx / wpt / Finish-和顺古镇双虹桥"
+                  },
+                  "startLocation": "砚湖公园",
+                  "finishLocation": "和顺古镇双虹桥"
+                }
               }
             ],
             "fieldSources": {
@@ -17601,6 +17711,20 @@
                 "sourceName": "tengchong-gaoligong-ultra-2027-facts",
                 "confidence": 0.92,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
               }
             },
             "sourcePriority": {
@@ -17608,18 +17732,15 @@
               "registration_platform": 85
             },
             "confidence": 0.92,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
-            "missingFields": [
-              "startLocation",
-              "finishLocation"
-            ],
-            "lastCrawledAt": "2026-12-15T09:10:33Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-16T02:34:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T02:06:17Z",
+            "lastUpdatedAt": "2026-12-16T02:34:22Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+            "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
             "internalFlags": []
           }
         },
@@ -17638,8 +17759,8 @@
             "2027-03-21T06:00:00+08:00",
             "2027-03-21T06:30:00+08:00"
           ],
-          "startLocation": null,
-          "finishLocation": null,
+          "startLocation": "砚湖公园",
+          "finishLocation": "和顺古镇双虹桥",
           "registrationUrl": null,
           "itraPoints": null,
           "minAge": null,
@@ -17648,7 +17769,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T02:34:22Z",
           "governance": {
             "sources": [
               {
@@ -17675,6 +17796,33 @@
                     "2027-03-21T06:30:00+08:00"
                   ]
                 }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "sourceUrl": "https://mgucn.saihuitong.com/m/text?mid=58941",
+                "sourceRecordId": "tengchong-gaoligong-ultra-2027-official-routes",
+                "crawledAt": "2026-12-16T02:06:17Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-16T02:06:17Z",
+                  "categoryId": "tengchong-gaoligong-ultra-2027-55k",
+                  "evidenceLocator": "官网赛道信息 → 附件下载 → THT55KM.zip",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/gaoligong/evidence/THT55KM.zip",
+                  "attachmentUrl": "https://file.saihuitong.com/3757/attachment/10284493/luHsTze_m_QpepPsdH-ZIz6bEyEl.zip?attname=THT55KM.zip",
+                  "sha256": "d001f9eb81ed59b62b735d4451b0141035992d819c57d1e9bd6b4a1ea11fe3f2",
+                  "memberSha256": {
+                    "THT55KM/4_2027THT路线文件55.gpx": "95a5f9f2b6fb6fcea23de7c21450910d39c11c61a8808d683e5c9ef17f685854",
+                    "THT55KM/THT55KM.jpg": "d870544d7fe0eb3fc565aaf5703ac4d333e69a552d80763a6f6eaa2f0b46250e"
+                  },
+                  "fieldEvidence": {
+                    "startLocation": "THT55KM/THT55KM.jpg / 海拔图 0KM 起点",
+                    "finishLocation": "THT55KM/4_2027THT路线文件55.gpx / wpt / Finish-和顺古镇双虹桥"
+                  },
+                  "startLocation": "砚湖公园",
+                  "finishLocation": "和顺古镇双虹桥"
+                }
               }
             ],
             "fieldSources": {
@@ -17719,6 +17867,20 @@
                 "sourceName": "tengchong-gaoligong-ultra-2027-facts",
                 "confidence": 0.92,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
               }
             },
             "sourcePriority": {
@@ -17726,18 +17888,15 @@
               "registration_platform": 85
             },
             "confidence": 0.92,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
-            "missingFields": [
-              "startLocation",
-              "finishLocation"
-            ],
-            "lastCrawledAt": "2026-12-15T09:10:33Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-16T02:34:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T02:06:17Z",
+            "lastUpdatedAt": "2026-12-16T02:34:22Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+            "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
             "internalFlags": []
           }
         },
@@ -17756,8 +17915,8 @@
             "2027-03-21T07:30:00+08:00",
             "2027-03-21T08:00:00+08:00"
           ],
-          "startLocation": null,
-          "finishLocation": null,
+          "startLocation": "砚湖公园",
+          "finishLocation": "和顺古镇双虹桥",
           "registrationUrl": null,
           "itraPoints": null,
           "minAge": null,
@@ -17766,7 +17925,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T02:34:22Z",
           "governance": {
             "sources": [
               {
@@ -17791,6 +17950,33 @@
                     "2027-03-21T07:30:00+08:00",
                     "2027-03-21T08:00:00+08:00"
                   ]
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "sourceUrl": "https://mgucn.saihuitong.com/m/text?mid=58941",
+                "sourceRecordId": "tengchong-gaoligong-ultra-2027-official-routes",
+                "crawledAt": "2026-12-16T02:06:17Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-16T02:06:17Z",
+                  "categoryId": "tengchong-gaoligong-ultra-2027-35k",
+                  "evidenceLocator": "官网赛道信息 → 附件下载 → TCZ35KM.zip",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/gaoligong/evidence/TCZ35KM.zip",
+                  "attachmentUrl": "https://file.saihuitong.com/3757/attachment/10284493/lhxNaz1ItuhTpU0N3c_YqmjBhICQ.zip?attname=TCZ35KM.zip",
+                  "sha256": "f28b35c99e81188db2a801d512dcded12702c89f7ec7e1cb552f6557a9574750",
+                  "memberSha256": {
+                    "TCZ35KM/5_2027TCZ路线文件35.gpx": "87a109422664d73722da82c6906510199339279311208a2a8a009f76d1db3f41",
+                    "TCZ35KM/TCZ35KM.jpg": "66cac9b872649914fc0e7a95e047bca2f77d8bdf3d6bd34e62b4c59219033672"
+                  },
+                  "fieldEvidence": {
+                    "startLocation": "TCZ35KM/TCZ35KM.jpg / 海拔图 0KM 起点",
+                    "finishLocation": "TCZ35KM/5_2027TCZ路线文件35.gpx / wpt / Finish-和顺古镇双虹桥"
+                  },
+                  "startLocation": "砚湖公园",
+                  "finishLocation": "和顺古镇双虹桥"
                 }
               }
             ],
@@ -17829,6 +18015,20 @@
                 "sourceName": "tengchong-gaoligong-ultra-2027-facts",
                 "confidence": 0.92,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
               }
             },
             "sourcePriority": {
@@ -17836,18 +18036,15 @@
               "registration_platform": 85
             },
             "confidence": 0.92,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
-            "missingFields": [
-              "startLocation",
-              "finishLocation"
-            ],
-            "lastCrawledAt": "2026-12-15T09:10:33Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-16T02:34:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T02:06:17Z",
+            "lastUpdatedAt": "2026-12-16T02:34:22Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+            "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
             "internalFlags": []
           }
         },
@@ -17865,8 +18062,8 @@
           "startTimes": [
             "2027-03-20T09:00:00+08:00"
           ],
-          "startLocation": null,
-          "finishLocation": null,
+          "startLocation": "和顺古镇双虹桥",
+          "finishLocation": "和顺古镇双虹桥",
           "registrationUrl": null,
           "itraPoints": null,
           "minAge": null,
@@ -17875,7 +18072,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T02:34:22Z",
           "governance": {
             "sources": [
               {
@@ -17901,6 +18098,33 @@
                   "startTimes": [
                     "2027-03-20T09:00:00+08:00"
                   ]
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "sourceUrl": "https://mgucn.saihuitong.com/m/text?mid=58941",
+                "sourceRecordId": "tengchong-gaoligong-ultra-2027-official-routes",
+                "crawledAt": "2026-12-16T02:06:18Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-16T02:06:18Z",
+                  "categoryId": "tengchong-gaoligong-ultra-2027-15k",
+                  "evidenceLocator": "官网赛道信息 → 附件下载 → GEP15KM.zip",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/gaoligong/evidence/GEP15KM.zip",
+                  "attachmentUrl": "https://file.saihuitong.com/3757/attachment/10284493/lie_ZTgZBr9oEpZDZThlhxxY9aVy.zip?attname=GEP15KM.zip",
+                  "sha256": "7514d14aeeb13680cd491317d8f63c11e3337064c88d9fb9f3232f4d2f64cba7",
+                  "memberSha256": {
+                    "GEP15KM/6_2027GEP路线文件15 .gpx": "fd9976db7414d240ee05e944ec65529fb1bb738df156651ef325822f73066244",
+                    "GEP15KM/GEP15KM.jpg": "a670cfce9f2bf3f6cc6cf7991db0cb4335eb55c053db3f0ef174fad26ad10d95"
+                  },
+                  "fieldEvidence": {
+                    "startLocation": "GEP15KM/6_2027GEP路线文件15 .gpx / wpt / 起终点-和顺古镇双虹桥",
+                    "finishLocation": "GEP15KM/6_2027GEP路线文件15 .gpx / wpt / 起终点-和顺古镇双虹桥"
+                  },
+                  "startLocation": "和顺古镇双虹桥",
+                  "finishLocation": "和顺古镇双虹桥"
                 }
               }
             ],
@@ -17953,6 +18177,20 @@
                 "sourceName": "tengchong-gaoligong-ultra-2027-facts",
                 "confidence": 0.92,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "tengchong-gaoligong-ultra-2027-official-routes",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T02:34:22Z"
               }
             },
             "sourcePriority": {
@@ -17960,18 +18198,15 @@
               "registration_platform": 85
             },
             "confidence": 0.92,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
-            "missingFields": [
-              "startLocation",
-              "finishLocation"
-            ],
-            "lastCrawledAt": "2026-12-15T09:10:33Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-16T02:34:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T02:06:18Z",
+            "lastUpdatedAt": "2026-12-16T02:34:22Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "预报名，超额抽签。补录有条件。地点待当届分组规程，TCZ下降有分歧不录。",
+            "reviewNotes": "预报名，超额抽签。补录有条件。按官网 2027 分组附件核实起终点。砚湖不细化广场。TCZ 下降及 GEP 实测里程有分歧，保留标称距离。",
             "internalFlags": []
           }
         }
