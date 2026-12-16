@@ -26,6 +26,7 @@ const after = buildCanonicalReleaseManifest(
 const previous = JSON.parse(
   execFileSync("git", ["show", `${base}:data/canonical/race-graph-v1.json`], {
     encoding: "utf8",
+    maxBuffer: 32 * 1024 * 1024,
   }),
 );
 const before = buildCanonicalReleaseManifest(previous, registry, base);
