@@ -14304,7 +14304,7 @@
         "raceDate": "2027-03-14",
         "endDate": null,
         "coverImage": "/races/wuxi-marathon/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/wuxi-marathon/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/wuxi-marathon/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "wuxi-marathon-2027-marathon",
         "primaryCategoryName": "马拉松",
         "country": "中国",
@@ -14863,7 +14863,7 @@
         "raceDate": "2027-04-10",
         "endDate": "2027-04-18",
         "coverImage": "/races/tnf100-emeishan-trail/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/tnf100-emeishan-trail/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/tnf100-emeishan-trail/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "tnf100-emeishan-trail-2027-6k",
         "primaryCategoryName": "问道6K",
         "country": "中国",
@@ -16188,7 +16188,7 @@
         "raceDate": "2027-04-11",
         "endDate": null,
         "coverImage": "/races/outopia-baofujiao-trail/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/outopia-baofujiao-trail/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/outopia-baofujiao-trail/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "outopia-baofujiao-trail-2027-20k",
         "primaryCategoryName": "20K",
         "country": "中国",
@@ -16528,7 +16528,7 @@
           "lastUpdatedAt": "2026-12-15T09:21:17Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
-          "reviewNotes": "官方海报明确60/40/25，覆盖转载42。石塘海上公路是共同起终点，集散中心为主会场。分日、枪次、爬升、限时及交易入口待公告。",
+          "reviewNotes": "以当届官方项目表和赛道图为准，60/40/25 为标称距离。各组分枪，海上公路为起终点。下降为各自线路分段 D- 之和。交易入口待核。",
           "internalFlags": []
         }
       },
@@ -16540,7 +16540,7 @@
         "raceDate": "2027-03-20",
         "endDate": "2027-03-21",
         "coverImage": "/races/wenling-golden-coast-trail/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/wenling-golden-coast-trail/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/wenling-golden-coast-trail/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "wenling-golden-coast-trail-2027-60k",
         "primaryCategoryName": "60KM",
         "country": "中国",
@@ -16680,7 +16680,7 @@
           "lastUpdatedAt": "2026-12-15T09:21:17Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
-          "reviewNotes": "官方海报明确60/40/25，覆盖转载42。石塘海上公路是共同起终点，集散中心为主会场。分日、枪次、爬升、限时及交易入口待公告。",
+          "reviewNotes": "以当届官方项目表和赛道图为准，60/40/25 为标称距离。各组分枪，海上公路为起终点。下降为各自线路分段 D- 之和。交易入口待核。",
           "internalFlags": [],
           "publicationGate": {
             "requestedEditionYear": 2027,
@@ -16706,11 +16706,14 @@
           "shortName": "60KM",
           "displayOrder": 1,
           "distanceKm": 60,
-          "elevationGain": null,
-          "elevationLoss": null,
-          "cutoffTimeHours": null,
+          "elevationGain": 3330,
+          "elevationLoss": 3330,
+          "cutoffTimeHours": 15,
           "startAt": null,
-          "startTimes": null,
+          "startTimes": [
+            "2027-03-20T05:00:00+08:00",
+            "2027-03-20T05:30:00+08:00"
+          ],
           "startLocation": "温岭石塘海上公路",
           "finishLocation": "温岭石塘海上公路",
           "registrationUrl": null,
@@ -16721,7 +16724,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T03:15:06Z",
           "governance": {
             "sources": [
               {
@@ -16741,6 +16744,67 @@
                   "startLocation": "温岭石塘海上公路",
                   "finishLocation": "温岭石塘海上公路"
                 }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "sourceRecordId": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "crawledAt": "2026-12-16T03:15:06Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "evidenceLocator": "四、赛事项目 / 60KM 行，按 A 至 D 实际列出的枪次取值",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/evidence/2027-schedule.webp",
+                  "sha256": "8fcbf42a4a25dcfcf7ab8649ef7b30da69fadb1a8146fd454f04510c85d5cf8b",
+                  "categoryId": "wenling-golden-coast-trail-2027-60k",
+                  "startTimes": [
+                    "2027-03-20T05:00:00+08:00",
+                    "2027-03-20T05:30:00+08:00"
+                  ],
+                  "cutoffTimeHours": 15
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-60k-organizer-course",
+                "sourceRecordId": "wenling-golden-coast-trail-2027-60k-organizer-course",
+                "crawledAt": "2026-12-16T03:15:06Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "evidenceLocator": "组别赛道简况及底部纵剖面，从起点至终点依序逐段读取。爬升取官方总数，下降为分段 D- 求和，非公告单列总值。",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/evidence/2027-60k.webp",
+                  "sha256": "c2dda473000a76c34df58d3a6f0f6385fa4e40dd0ab55fad7ee35fb90739bea7",
+                  "categoryId": "wenling-golden-coast-trail-2027-60k",
+                  "routeDistanceKm": 62,
+                  "segmentGainM": [
+                    495,
+                    392,
+                    574,
+                    497,
+                    596,
+                    278,
+                    286,
+                    212
+                  ],
+                  "segmentLossM": [
+                    387,
+                    468,
+                    450,
+                    508,
+                    639,
+                    374,
+                    287,
+                    217
+                  ],
+                  "elevationGain": 3330,
+                  "elevationLoss": 3330,
+                  "startTimes": [
+                    "2027-03-20T05:00:00+08:00",
+                    "2027-03-20T05:30:00+08:00"
+                  ],
+                  "cutoffTimeHours": 15
+                }
               }
             ],
             "fieldSources": {
@@ -16771,6 +16835,34 @@
                 "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
                 "confidence": 0.98,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-60k-organizer-course",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "elevationLoss": {
+                "field": "elevationLoss",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-60k-organizer-course",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
               }
             },
             "sourcePriority": {
@@ -16780,17 +16872,13 @@
             "confidence": 0.98,
             "verified": true,
             "verificationStatus": "verified",
-            "verifiedAt": "2026-12-15T09:21:17Z",
-            "missingFields": [
-              "startTimes",
-              "cutoffTimeHours",
-              "elevationGain"
-            ],
-            "lastCrawledAt": "2026-12-15T09:21:17Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verifiedAt": "2026-12-16T03:15:06Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T03:15:06Z",
+            "lastUpdatedAt": "2026-12-16T03:15:06Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "官方海报明确60/40/25，覆盖转载42。石塘海上公路是共同起终点，集散中心为主会场。分日、枪次、爬升、限时及交易入口待公告。",
+            "reviewNotes": "以当届官方项目表和赛道图为准，60/40/25 为标称距离。各组分枪，海上公路为起终点。下降为各自线路分段 D- 之和。交易入口待核。",
             "internalFlags": []
           }
         },
@@ -16801,11 +16889,15 @@
           "shortName": "40KM",
           "displayOrder": 2,
           "distanceKm": 40,
-          "elevationGain": null,
-          "elevationLoss": null,
-          "cutoffTimeHours": null,
+          "elevationGain": 1683,
+          "elevationLoss": 1683,
+          "cutoffTimeHours": 10,
           "startAt": null,
-          "startTimes": null,
+          "startTimes": [
+            "2027-03-21T06:00:00+08:00",
+            "2027-03-21T06:30:00+08:00",
+            "2027-03-21T07:00:00+08:00"
+          ],
           "startLocation": "温岭石塘海上公路",
           "finishLocation": "温岭石塘海上公路",
           "registrationUrl": null,
@@ -16816,7 +16908,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T03:15:06Z",
           "governance": {
             "sources": [
               {
@@ -16836,100 +16928,62 @@
                   "startLocation": "温岭石塘海上公路",
                   "finishLocation": "温岭石塘海上公路"
                 }
-              }
-            ],
-            "fieldSources": {
-              "categoryName": {
-                "field": "categoryName",
-                "sourceType": "official",
-                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
-                "confidence": 0.98,
-                "updatedAt": "2026-12-15T09:21:17Z"
               },
-              "distanceKm": {
-                "field": "distanceKm",
-                "sourceType": "official",
-                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
-                "confidence": 0.98,
-                "updatedAt": "2026-12-15T09:21:17Z"
-              },
-              "startLocation": {
-                "field": "startLocation",
-                "sourceType": "official",
-                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
-                "confidence": 0.98,
-                "updatedAt": "2026-12-15T09:21:17Z"
-              },
-              "finishLocation": {
-                "field": "finishLocation",
-                "sourceType": "official",
-                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
-                "confidence": 0.98,
-                "updatedAt": "2026-12-15T09:21:17Z"
-              }
-            },
-            "sourcePriority": {
-              "official": 100,
-              "registration_platform": 85
-            },
-            "confidence": 0.98,
-            "verified": true,
-            "verificationStatus": "verified",
-            "verifiedAt": "2026-12-15T09:21:17Z",
-            "missingFields": [
-              "startTimes",
-              "cutoffTimeHours",
-              "elevationGain"
-            ],
-            "lastCrawledAt": "2026-12-15T09:21:17Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
-            "schemaVersion": "race-graph-v1",
-            "dataQualityLevel": "B",
-            "reviewNotes": "官方海报明确60/40/25，覆盖转载42。石塘海上公路是共同起终点，集散中心为主会场。分日、枪次、爬升、限时及交易入口待公告。",
-            "internalFlags": []
-          }
-        },
-        {
-          "categoryId": "wenling-golden-coast-trail-2027-25k",
-          "editionId": "wenling-golden-coast-trail-2027",
-          "categoryName": "25KM",
-          "shortName": "25KM",
-          "displayOrder": 3,
-          "distanceKm": 25,
-          "elevationGain": null,
-          "elevationLoss": null,
-          "cutoffTimeHours": null,
-          "startAt": null,
-          "startTimes": null,
-          "startLocation": "温岭石塘海上公路",
-          "finishLocation": "温岭石塘海上公路",
-          "registrationUrl": null,
-          "itraPoints": null,
-          "minAge": null,
-          "qualificationRequired": null,
-          "qualificationRules": null,
-          "coursePoints": null,
-          "coursePointDataStatus": "unknown",
-          "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
-          "governance": {
-            "sources": [
               {
                 "sourceType": "official",
-                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
-                "sourceRecordId": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
-                "crawledAt": "2026-12-15T09:21:17Z",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "sourceRecordId": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "crawledAt": "2026-12-16T03:15:06Z",
                 "confidence": 0.98,
                 "rawData": {
                   "editionYear": 2027,
-                  "evidenceLocator": "温岭黄金海岸跑山赛官方海报，赛事共同起终点及规模，非单组检录口",
-                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/wenling_official_announcement.webp",
-                  "sha256": "4b9af1c2660e8654c20f5ad5f3837e20ef852b99cfc7ef84b29c53ae26b195dd",
-                  "categoryId": "wenling-golden-coast-trail-2027-25k",
-                  "categoryName": "25KM",
-                  "distanceKm": 25,
-                  "startLocation": "温岭石塘海上公路",
-                  "finishLocation": "温岭石塘海上公路"
+                  "evidenceLocator": "四、赛事项目 / 40KM 行，按 A 至 D 实际列出的枪次取值",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/evidence/2027-schedule.webp",
+                  "sha256": "8fcbf42a4a25dcfcf7ab8649ef7b30da69fadb1a8146fd454f04510c85d5cf8b",
+                  "categoryId": "wenling-golden-coast-trail-2027-40k",
+                  "startTimes": [
+                    "2027-03-21T06:00:00+08:00",
+                    "2027-03-21T06:30:00+08:00",
+                    "2027-03-21T07:00:00+08:00"
+                  ],
+                  "cutoffTimeHours": 10
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-40k-organizer-course",
+                "sourceRecordId": "wenling-golden-coast-trail-2027-40k-organizer-course",
+                "crawledAt": "2026-12-16T03:15:06Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "evidenceLocator": "组别赛道简况及底部纵剖面，从起点至终点依序逐段读取。爬升取官方总数，下降为分段 D- 求和，非公告单列总值。",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/evidence/2027-40k.webp",
+                  "sha256": "a426de8d89e5a46baeabd4fb22cd2b401e41ce1d3a179e88317d0f644aadf6cf",
+                  "categoryId": "wenling-golden-coast-trail-2027-40k",
+                  "routeDistanceKm": 40.5,
+                  "segmentGainM": [
+                    352,
+                    476,
+                    392,
+                    251,
+                    212
+                  ],
+                  "segmentLossM": [
+                    345,
+                    374,
+                    468,
+                    279,
+                    217
+                  ],
+                  "elevationGain": 1683,
+                  "elevationLoss": 1683,
+                  "startTimes": [
+                    "2027-03-21T06:00:00+08:00",
+                    "2027-03-21T06:30:00+08:00",
+                    "2027-03-21T07:00:00+08:00"
+                  ],
+                  "cutoffTimeHours": 10
                 }
               }
             ],
@@ -16961,6 +17015,34 @@
                 "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
                 "confidence": 0.98,
                 "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-40k-organizer-course",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "elevationLoss": {
+                "field": "elevationLoss",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-40k-organizer-course",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
               }
             },
             "sourcePriority": {
@@ -16970,17 +17052,192 @@
             "confidence": 0.98,
             "verified": true,
             "verificationStatus": "verified",
-            "verifiedAt": "2026-12-15T09:21:17Z",
-            "missingFields": [
-              "startTimes",
-              "cutoffTimeHours",
-              "elevationGain"
-            ],
-            "lastCrawledAt": "2026-12-15T09:21:17Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "verifiedAt": "2026-12-16T03:15:06Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T03:15:06Z",
+            "lastUpdatedAt": "2026-12-16T03:15:06Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "官方海报明确60/40/25，覆盖转载42。石塘海上公路是共同起终点，集散中心为主会场。分日、枪次、爬升、限时及交易入口待公告。",
+            "reviewNotes": "以当届官方项目表和赛道图为准，60/40/25 为标称距离。各组分枪，海上公路为起终点。下降为各自线路分段 D- 之和。交易入口待核。",
+            "internalFlags": []
+          }
+        },
+        {
+          "categoryId": "wenling-golden-coast-trail-2027-25k",
+          "editionId": "wenling-golden-coast-trail-2027",
+          "categoryName": "25KM",
+          "shortName": "25KM",
+          "displayOrder": 3,
+          "distanceKm": 25,
+          "elevationGain": 1026,
+          "elevationLoss": 1026,
+          "cutoffTimeHours": 6,
+          "startAt": null,
+          "startTimes": [
+            "2027-03-20T06:30:00+08:00",
+            "2027-03-20T07:00:00+08:00",
+            "2027-03-20T07:30:00+08:00",
+            "2027-03-20T08:00:00+08:00"
+          ],
+          "startLocation": "温岭石塘海上公路",
+          "finishLocation": "温岭石塘海上公路",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": null,
+          "qualificationRequired": null,
+          "qualificationRules": null,
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T03:15:06Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
+                "sourceRecordId": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
+                "crawledAt": "2026-12-15T09:21:17Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "evidenceLocator": "温岭黄金海岸跑山赛官方海报，赛事共同起终点及规模，非单组检录口",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/wenling_official_announcement.webp",
+                  "sha256": "4b9af1c2660e8654c20f5ad5f3837e20ef852b99cfc7ef84b29c53ae26b195dd",
+                  "categoryId": "wenling-golden-coast-trail-2027-25k",
+                  "categoryName": "25KM",
+                  "distanceKm": 25,
+                  "startLocation": "温岭石塘海上公路",
+                  "finishLocation": "温岭石塘海上公路"
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "sourceRecordId": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "crawledAt": "2026-12-16T03:15:06Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "evidenceLocator": "四、赛事项目 / 25KM 行，按 A 至 D 实际列出的枪次取值",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/evidence/2027-schedule.webp",
+                  "sha256": "8fcbf42a4a25dcfcf7ab8649ef7b30da69fadb1a8146fd454f04510c85d5cf8b",
+                  "categoryId": "wenling-golden-coast-trail-2027-25k",
+                  "startTimes": [
+                    "2027-03-20T06:30:00+08:00",
+                    "2027-03-20T07:00:00+08:00",
+                    "2027-03-20T07:30:00+08:00",
+                    "2027-03-20T08:00:00+08:00"
+                  ],
+                  "cutoffTimeHours": 6
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-25k-organizer-course",
+                "sourceRecordId": "wenling-golden-coast-trail-2027-25k-organizer-course",
+                "crawledAt": "2026-12-16T03:15:06Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionYear": 2027,
+                  "evidenceLocator": "组别赛道简况及底部纵剖面，从起点至终点依序逐段读取。爬升取官方总数，下降为分段 D- 求和，非公告单列总值。",
+                  "originalFile": "docs/project/inputs/eight-races-20261215/wenling/evidence/2027-25k.webp",
+                  "sha256": "0ac13d23bbb3eba8dbc751e8e6286ceee92a2100b723ceeb1958aca883410fa4",
+                  "categoryId": "wenling-golden-coast-trail-2027-25k",
+                  "routeDistanceKm": 25.5,
+                  "segmentGainM": [
+                    352,
+                    476,
+                    198
+                  ],
+                  "segmentLossM": [
+                    345,
+                    374,
+                    307
+                  ],
+                  "elevationGain": 1026,
+                  "elevationLoss": 1026,
+                  "startTimes": [
+                    "2027-03-20T06:30:00+08:00",
+                    "2027-03-20T07:00:00+08:00",
+                    "2027-03-20T07:30:00+08:00",
+                    "2027-03-20T08:00:00+08:00"
+                  ],
+                  "cutoffTimeHours": 6
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-wenling_official_announcement",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-15T09:21:17Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-organizer-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-25k-organizer-course",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              },
+              "elevationLoss": {
+                "field": "elevationLoss",
+                "sourceType": "official",
+                "sourceName": "wenling-golden-coast-trail-2027-25k-organizer-course",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.98,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-16T03:15:06Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-16T03:15:06Z",
+            "lastUpdatedAt": "2026-12-16T03:15:06Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "以当届官方项目表和赛道图为准，60/40/25 为标称距离。各组分枪，海上公路为起终点。下降为各自线路分段 D- 之和。交易入口待核。",
             "internalFlags": []
           }
         }
@@ -17078,7 +17335,7 @@
         "raceDate": "2027-03-19",
         "endDate": "2027-03-21",
         "coverImage": "/races/tengchong-gaoligong-ultra/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/tengchong-gaoligong-ultra/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/tengchong-gaoligong-ultra/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "tengchong-gaoligong-ultra-2027-168k",
         "primaryCategoryName": "MGU168 高黎贡超级山径",
         "country": "中国",
@@ -18304,9 +18561,9 @@
         "raceDate": "2027-04-23",
         "endDate": "2027-04-25",
         "coverImage": "/races/weihai-100/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/weihai-100/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/weihai-100/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "weihai-100-2027-168k",
-        "primaryCategoryName": "鲲·168K（测试组）",
+        "primaryCategoryName": "鲲·168K",
         "country": "中国",
         "province": "山东省",
         "city": "威海市",
@@ -18332,7 +18589,7 @@
           168
         ],
         "createdAt": "2026-12-15T09:21:17Z",
-        "updatedAt": "2026-12-15T09:21:17Z",
+        "updatedAt": "2026-12-16T03:15:06Z",
         "governance": {
           "sources": [
             {
@@ -18483,7 +18740,7 @@
           "verifiedAt": "2026-12-15T09:21:17Z",
           "missingFields": [],
           "lastCrawledAt": "2026-12-15T09:21:17Z",
-          "lastUpdatedAt": "2026-12-15T09:21:17Z",
+          "lastUpdatedAt": "2026-12-16T03:15:06Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
           "reviewNotes": "已分批开放，非全部可报。35日夜/20、60/55、100/45、168测试分别12月14/15/16/17日开。原图分段累加，斜杠留空，下降不作为官方总值。",
@@ -18508,8 +18765,8 @@
         {
           "categoryId": "weihai-100-2027-168k",
           "editionId": "weihai-100-2027",
-          "categoryName": "鲲·168K（测试组）",
-          "shortName": "鲲·168K（测试组）",
+          "categoryName": "鲲·168K",
+          "shortName": "鲲·168K",
           "displayOrder": 1,
           "distanceKm": 168,
           "elevationGain": 6126,
@@ -18723,7 +18980,7 @@
           ],
           "coursePointDataStatus": "partial",
           "createdAt": "2026-12-15T09:21:17Z",
-          "updatedAt": "2026-12-15T09:21:17Z",
+          "updatedAt": "2026-12-16T03:15:06Z",
           "governance": {
             "sources": [
               {
@@ -18959,17 +19216,19 @@
                       "cutoffAt": "2027-04-25T14:00:00+08:00",
                       "services": null
                     }
-                  ]
+                  ],
+                  "categoryName": "鲲·168K",
+                  "categoryNameEvidence": "路线图标题“鲲·168k”，单位统一大写。IMG_2901 公告说明该组别为增设测试组，限报 600 人。"
                 }
               }
             ],
             "fieldSources": {
               "categoryName": {
                 "field": "categoryName",
-                "sourceType": "registration_platform",
-                "sourceName": "weihai-100-2027-facts",
-                "confidence": 0.92,
-                "updatedAt": "2026-12-15T09:21:17Z"
+                "sourceType": "official",
+                "sourceName": "weihai-100-2027-organizer-image-2",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-16T03:15:06Z"
               },
               "distanceKm": {
                 "field": "distanceKm",
@@ -19035,10 +19294,10 @@
             "confidence": 0.92,
             "verified": true,
             "verificationStatus": "verified",
-            "verifiedAt": "2026-12-15T09:21:17Z",
+            "verifiedAt": "2026-12-16T03:15:06Z",
             "missingFields": [],
             "lastCrawledAt": "2026-12-15T09:21:17Z",
-            "lastUpdatedAt": "2026-12-15T09:21:17Z",
+            "lastUpdatedAt": "2026-12-16T03:15:06Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
             "reviewNotes": "已分批开放，非全部可报。35日夜/20、60/55、100/45、168测试分别12月14/15/16/17日开。原图分段累加，斜杠留空，下降不作为官方总值。",
@@ -21139,7 +21398,7 @@
         "raceDate": "2027-03-21",
         "endDate": null,
         "coverImage": "/races/wuhan-marathon/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/wuhan-marathon/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/wuhan-marathon/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "wuhan-marathon-2027-marathon",
         "primaryCategoryName": "马拉松",
         "country": "中国",
@@ -21638,7 +21897,7 @@
         "raceDate": "2027-03-20",
         "endDate": "2027-03-21",
         "coverImage": "/races/donghai-yunding-trail-race/2027/cover-display-20261215.jpg",
-        "heroImage": "/races/donghai-yunding-trail-race/2027/hero-display-20261215.jpg",
+        "heroImage": "/races/donghai-yunding-trail-race/2027/hero-display-20261216.jpg",
         "primaryCategoryId": "donghai-yunding-trail-race-2027-40k",
         "primaryCategoryName": "云顶40",
         "country": "中国",

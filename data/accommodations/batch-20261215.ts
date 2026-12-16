@@ -571,8 +571,8 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "outopia-baofujiao-trail-2027",
     "hotelId": "ctrip-5247103",
     "reasonType": "other",
-    "recommendationTitle": "植物园周边的小型民宿",
-    "recommendationReason": "民宿位于青芝坞，靠近杭州植物园及玉泉校区。适合偏好小型民宿、希望在比赛前一晚住在山脚街区的跑者。",
+    "recommendationTitle": "跑完留宿青芝坞",
+    "recommendationReason": "适合跑完后想在植物园附近住一晚、第二天再逛西湖的跑者。民宿在青芝坞，14:00 后入住，前台服务时间为 08:00–22:00。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
       "https://hotels.ctrip.com/hotels/5247103.html"
@@ -612,7 +612,7 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-44743024",
     "reasonType": "other",
     "recommendationTitle": "结伴参赛的山脚住宿备选",
-    "recommendationReason": "民宿位于青芝坞植物园周边，兼顾山脚街区和西湖游览。适合结伴跑山、计划比赛前后在杭州多留一些时间的跑者。",
+    "recommendationReason": "民宿位于杭州植物园旁的青芝坞，适合结伴跑山、希望赛前一晚住在山脚街区的跑者。比赛早晨按指定检录入口安排出发路线。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
       "https://hotels.ctrip.com/hotels/44743024.html"
@@ -747,8 +747,8 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "tengchong-gaoligong-ultra-2027",
     "hotelId": "ctrip-117037026",
     "reasonType": "other",
-    "recommendationTitle": "古镇延住的小型民宿",
-    "recommendationReason": "民宿位于和顺古镇双虹桥与图书馆周边，适合计划比赛结束后在古镇多留一晚、偏好小型民宿的跑者。",
+    "recommendationTitle": "完赛后留在古镇洗衣休整",
+    "recommendationReason": "民宿位于和顺古镇，设有洗衣房和干衣机，适合完赛后多住一晚、清洗跑步衣物再返程的跑者。深夜抵达请提前与店家约好入店时间。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
       "https://hotels.ctrip.com/hotels/117037026.html"
@@ -865,7 +865,7 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-36184407",
     "reasonType": "other",
     "recommendationTitle": "全马完赛后的青山住宿",
-    "recommendationReason": "酒店位于建设三路与抚顺街交会处，靠近青山江滩所在区域。适合希望全马完赛后在青山休息、已安排好赛晨跨江交通的跑者。",
+    "recommendationReason": "酒店位于建设三路，靠近全马终点所在的青山江滩片区，适合完赛后想留在青山休息的跑者。若赛前也住这里，需提前安排跨江前往汉口起点的交通。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
       "https://hotels.ctrip.com/hotels/36184407.html"
@@ -878,7 +878,7 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "hotelId": "ctrip-124565185",
     "reasonType": "other",
     "recommendationTitle": "武昌住宿与赛后游览",
-    "recommendationReason": "酒店与街道口地铁站相连，2026年曾接待汉马跑者。适合已经安排好跨江到场交通、计划赛后在武昌继续游览的跑者。",
+    "recommendationReason": "酒店与街道口地铁站相连，适合半马完赛后从书卷路转往街道口、继续在武昌游览的跑者。若赛前入住，需提前安排跨江前往汉口起点的交通。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
       "https://hotels.ctrip.com/hotels/124565185.html"
@@ -918,11 +918,13 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "donghai-yunding-trail-race-2027",
     "hotelId": "ctrip-56449298",
     "reasonType": "other",
-    "recommendationTitle": "城区商圈的住宿选择",
-    "recommendationReason": "酒店靠近西子国际商圈，周边餐饮选择较多。适合杜鹃15选手在城区住宿，或已经安排好前往双林村交通、计划完赛后回城区休息的长距离跑者。",
+    "recommendationTitle": "15K 赛前在商圈用餐",
+    "recommendationReason": "酒店靠近西子国际商圈，适合想在住处周边解决赛前晚餐的杜鹃15跑者。比赛早晨需安排车辆前往星海小学外围。对烟味敏感的跑者，建议优先考虑其他住宿。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
-      "https://hotels.ctrip.com/hotels/56449298.html"
+      "https://hotels.ctrip.com/hotels/56449298.html",
+      "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608",
+      "https://k.sina.com.cn/article_6161540331_16f41a4eb00100fnfm.html"
     ],
     "displayOrder": 3
   },
@@ -931,12 +933,13 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
     "editionId": "donghai-yunding-trail-race-2027",
     "hotelId": "ctrip-1302028",
     "reasonType": "other",
-    "recommendationTitle": "桃源中路的城区酒店备选",
-    "recommendationReason": "酒店位于桃源中路161号，星海小学位于白石头路150号。暂未确认这家酒店的独立参赛住宿价值。",
+    "recommendationTitle": "长距离组的城区取车点",
+    "recommendationReason": "酒店位于桃源中路，设有停车场和充电车位。适合自驾参加40K或双人30K、计划把车留在城区的跑者。赛晨需预约车辆前往双林村，完赛后从星海小学返回酒店取车。预订前请确认停车时段。",
     "evidenceBasis": "mixed",
     "evidenceRefs": [
       "https://hotels.ctrip.com/hotels/1302028.html",
-      "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608"
+      "https://zhaobiao.ltd/client/index_announcementInfo.html?announcement.id=8608",
+      "https://k.sina.com.cn/article_6161540331_16f41a4eb00100fnfm.html"
     ],
     "displayOrder": 4
   },
@@ -959,17 +962,8 @@ export const candidateRecommendations20261215: RaceAccommodationRecommendation[]
 ];
 
 const held = new Set([
-  "wuxi-marathon-2027-ctrip-134307259",
-  "wuxi-marathon-2027-ctrip-114608594",
-  "outopia-baofujiao-trail-2027-ctrip-5247103",
-  "outopia-baofujiao-trail-2027-ctrip-44743024",
   "wenling-golden-coast-trail-2027-ctrip-63057850",
-  "tengchong-gaoligong-ultra-2027-ctrip-117037026",
-  "wuhan-marathon-2027-ctrip-36184407",
-  "wuhan-marathon-2027-ctrip-124565185",
-  "donghai-yunding-trail-race-2027-ctrip-1003980",
-  "donghai-yunding-trail-race-2027-ctrip-56449298",
-  "donghai-yunding-trail-race-2027-ctrip-1302028"
+  "donghai-yunding-trail-race-2027-ctrip-1003980"
 ]);
 
 export const batch20261215Recommendations = candidateRecommendations20261215.filter(

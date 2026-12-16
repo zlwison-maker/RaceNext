@@ -94,7 +94,7 @@ test("eight current editions retain source identity, Fact Gate, nominal lengths 
   deepEqual(clocks, [
     ["07:00/07:20/07:40", "07:20/07:40"],
     ["10:00/10:30", "09:00/09:30", "08:00/08:30", "06:30/07:00", "06:00/07:00/07:30", "00:00/00:30", null, null],
-    ["07:00"], [null, null, null],
+    ["07:00"], ["05:00/05:30", "06:00/06:30/07:00", "06:30/07:00/07:30/08:00"],
     ["20:00", "06:00", "07:00", "06:00/06:30", "07:30/08:00", "09:00"],
     ["20:00", "21:00", "06:00", "21:00", "05:00", "00:00", "06:00", "05:00"],
     ["07:30/07:40", "08:00"], ["07:00/07:10", "08:00", "08:00"],
@@ -104,7 +104,26 @@ test("eight current editions retain source identity, Fact Gate, nominal lengths 
   equal(groups[1][7].elevationLoss, null);
   equal(groups[2][0].finishLocation, null);
   equal(groups[2][0].elevationGain, null);
-  ok(groups[3].every(c => c.cutoffTimeHours === null && c.elevationGain === null));
+  deepEqual(groups[3].map(c => [c.distanceKm, c.startTimes?.[0].slice(0, 10), c.elevationGain, c.elevationLoss, c.cutoffTimeHours]), [
+    [60, "2027-03-20", 3330, 3330, 15],
+    [40, "2027-03-21", 1683, 1683, 10],
+    [25, "2027-03-20", 1026, 1026, 6],
+  ]);
+  const wenling = createRaceDetailViewModel(batch[3].race);
+  for (const [i, c] of groups[3].entries()) {
+    const data = batch[3].record.categories[i].governance.sources.find(s => s.rawData?.segmentLossM)?.rawData;
+    equal(data?.routeDistanceKm, [62, 40.5, 25.5][i]);
+    for (const [key, expected] of [["segmentGainM", c.elevationGain], ["segmentLossM", c.elevationLoss]] as const) {
+      const segments: unknown = data?.[key];
+      ok(Array.isArray(segments));
+      equal(segments.length, [8, 5, 3][i]);
+      equal(segments.reduce((sum, m) => sum + m, 0), expected);
+    }
+    const selected = selectRaceCategory(wenling, c.categoryId).selectedCategory!;
+    deepEqual(selected.coreFacts.map(f => f.label), ["距离", "爬升", "下降", "关门时间"]);
+  }
+  equal(groups[5][0].name, "鲲·168K");
+  equal(batch[5].record.edition.primaryCategoryName, groups[5][0].name);
   equal(batch[1].record.edition.registrationCloseDate, "2026-12-18");
   equal(batch[2].race.registrationStatus, "unknown");
   equal(batch[2].race.registrationUrl, null);
@@ -218,9 +237,9 @@ test("39 opaque Ctrip actions and only the cleared hotel cards use the original 
   const { hotels }: { hotels: Array<{
     id: string; decision: string; recommendationTitle?: string; recommendationReason?: string;
   }> } = JSON.parse(read(`${input}/verification.json`).toString());
-  equal(hotels.filter(h => h.decision === "HOLD").length, 12);
-  deepEqual(batch.map(({ race }) => race.accommodationRecommendations.length), [3, 4, 3, 4, 4, 5, 3, 2]);
-  deepEqual(batch[7].race.accommodationRecommendations.map(h => h.hotelId), ["ctrip-119243016", "ctrip-14221815"]);
+  equal(hotels.filter(h => h.decision === "HOLD").length, 3);
+  deepEqual(batch.map(({ race }) => race.accommodationRecommendations.length), [5, 4, 5, 4, 5, 5, 5, 4]);
+  deepEqual(batch[7].race.accommodationRecommendations.map(h => h.hotelId), ["ctrip-119243016", "ctrip-56449298", "ctrip-1302028", "ctrip-14221815"]);
   ok(batch[4].race.accommodationRecommendations[2].recommendationReason.includes("08:00–23:00"));
   const previous = Reflect.get(globalThis, "wx");
   const calls: Array<{ appId: string; path: string; envVersion: string }> = [];
@@ -260,7 +279,7 @@ test("39 opaque Ctrip actions and only the cleared hotel cards use the original 
         deepEqual(calls.at(-1), { ...h.action, envVersion: "release" });
       }
     }
-    equal(calls.length, 28);
+    equal(calls.length, 37);
   } finally {
     if (previous === undefined) Reflect.deleteProperty(globalThis, "wx");
     else Reflect.set(globalThis, "wx", previous);
@@ -276,7 +295,7 @@ test("asset originals match the Manifest and compiled view models use the three 
     deepEqual([source.width, source.height], [approved.image.width, approved.image.height]);
     const view = createRaceDetailViewModel(race);
     equal(view.coverImage, `${prefix}/cover-display-20261215.jpg`);
-    equal(view.heroImage, `${prefix}/hero-display-20261215.jpg`);
+    equal(view.heroImage, `${prefix}/hero-display-20261216.jpg`);
     equal(view.heroMode, "aspectFill");
     const share = createRaceShareConfig(view);
     const derivatives = await Promise.all([
@@ -285,6 +304,7 @@ test("asset originals match the Manifest and compiled view models use the three 
     const [cover, hero, shareImage] = derivatives;
     equal(cover.width * 9, cover.height * 16);
     equal(hero.width, hero.height * 2);
+    equal(hero.isProgressive, false);
     deepEqual([shareImage.width, shareImage.height], [750, 600]);
     ok(derivatives.every(({ format }) => format === "jpeg"));
     equal(share.timeline.imageUrl, share.appMessage.imageUrl);
