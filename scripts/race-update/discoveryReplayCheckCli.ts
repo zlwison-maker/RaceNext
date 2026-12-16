@@ -26,7 +26,7 @@ const protectedPaths = [
 for (const path of protectedPaths)
   assert.deepEqual(
     await readFile(path),
-    execFileSync("git", ["show", `HEAD:${path}`]),
+    execFileSync("git", ["show", `HEAD:${path}`], { maxBuffer: 32 * 1024 * 1024 }),
   );
 console.log(
   `REAL_DISCOVERY_REPLAY=PASS repeated_source_tasks=0 new_sources=${second.summary.newSources} protected_stores=unchanged`,
