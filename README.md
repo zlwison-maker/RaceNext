@@ -4,7 +4,7 @@
 
 ## Current Status
 
-截至 2026-11-24，生产 Public API 公开 **25 场赛事**。PR #60 新增眉山仁寿半马和大连100，服务端部署、公网验收及发布前真机验收均已通过。Human 已确认微信线上正式版验收通过，PR #60 发布验收已结项。[发布归档](docs/project/PR60_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) · [生产赛事列表](https://racenext.run/api/races)
+2026-12-16，PR #64 已发布到生产服务端。[公网 API](https://racenext.run/api/races) 现有 **33 场赛事、95 个组别**，本批新增 8 场、33 组和 37 家公开酒店。发布前真机验收及公网验收通过。微信正式版仍为 1.0.1，等待 Human 完成线上真机复验。[发布记录](docs/project/PR64_PRODUCTION_RELEASE_CLOSEOUT_20261216.md) · [自动维护连续性](docs/project/PR64_MONITORING_CONTINUITY_20261216.md)
 
 Current Phase:
 
