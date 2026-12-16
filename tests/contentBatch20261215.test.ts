@@ -301,3 +301,28 @@ test("only Baofujiao's unresolved status is omitted, without a trailing separato
   equal(createRaceDetailViewModel({ ...race, registrationStatus: "registration_closed" }).registrationDisplay, "报名已结束");
   equal(createRaceDetailViewModel({ ...batch[0].race, registrationStatus: "unknown" }).registrationDisplay, "报名信息待确认");
 });
+
+test("detail image errors use the same edition Cover once, keeping share assets and older races intact", async () => {
+  const previous = Reflect.get(globalThis, "Page");
+  let handleError!: () => void;
+  Reflect.set(globalThis, "Page", (page: { handleHeroImageError(): void }) => { handleError = page.handleHeroImageError; });
+  try {
+    const detailPage = "../miniprogram/pages/races/detail/index.ts";
+    await import(detailPage);
+    for (const { edition } of graph.records) {
+      const detail = createRaceDetailViewModel(getRace(edition.editionId));
+      const share = createRaceShareConfig(detail);
+      const data = { detail, heroImageFailed: false, heroCoverFallback: null as string | null };
+      const page = { data, setData(patch: Partial<typeof data>) { Object.assign(data, patch); } };
+      handleError.call(page);
+      equal(data.heroImageFailed, true);
+      equal(data.heroCoverFallback, batch.some(b => b.id === edition.editionId) ? detail.coverImage : null);
+      handleError.call(page);
+      equal(data.heroCoverFallback, null);
+      deepEqual(createRaceShareConfig(data.detail), share);
+    }
+  } finally {
+    if (previous === undefined) Reflect.deleteProperty(globalThis, "Page");
+    else Reflect.set(globalThis, "Page", previous);
+  }
+});
