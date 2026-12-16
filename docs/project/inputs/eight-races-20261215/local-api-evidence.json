@@ -599,9 +599,9 @@
       "editionId": "wuxi-marathon-2027",
       "detail": 200,
       "old": false,
-      "digest": "51687db614d9c26f749cea4bffe62ec7e1c6227419f4f0bb1c34a7164155f2a9",
+      "digest": "e849d9567d6cbd93042ea1eba6fe239112067d07415e5c750470bfb6c30682ac",
       "groups": 2,
-      "hotels": 3,
+      "hotels": 5,
       "coursePoints": 0,
       "assets": [
         {
@@ -612,11 +612,11 @@
           "sha256": "c0e7fef665ee27ab6102a4cf395b49371241fcaec5eddb390de72896560bbb9d"
         },
         {
-          "path": "/races/wuxi-marathon/2027/hero-display-20261215.jpg",
+          "path": "/races/wuxi-marathon/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 175571,
-          "sha256": "3d594d31df7427b9c2d563f26808d97a1ca869c74eeff41076ee2428a079def6"
+          "bytes": 129461,
+          "sha256": "e413a0ab693e2d844d5b4676c9708efb56616a424591f8f2e67538a23838db4a"
         },
         {
           "path": "/races/wuxi-marathon/2027/share-cover-5x4.jpg",
@@ -645,9 +645,9 @@
       "editionId": "tengchong-gaoligong-ultra-2027",
       "detail": 200,
       "old": false,
-      "digest": "f14e905477ee3889d9880418d0c73ef590d4cb82e6d5aecf953db94b69e4a666",
+      "digest": "4e538672b48bc8a683999154b48cfd2cc2c5561f0e4f5a3f509ca1d096d8f44d",
       "groups": 6,
-      "hotels": 4,
+      "hotels": 5,
       "coursePoints": 0,
       "assets": [
         {
@@ -658,11 +658,11 @@
           "sha256": "d717fd8d7d2027d80803967f6112393de0fbbc39006b94c4c12719a3978b7e6d"
         },
         {
-          "path": "/races/tengchong-gaoligong-ultra/2027/hero-display-20261215.jpg",
+          "path": "/races/tengchong-gaoligong-ultra/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 222221,
-          "sha256": "afb3030237ba0b4e8435654738a194602db7d6773d113164e4019ce14bb7b031"
+          "bytes": 227033,
+          "sha256": "939125399e4a2b31f028c2b8e8f0b7b273e86bb23eaa8020ac3cd66c8ff7615e"
         },
         {
           "path": "/races/tengchong-gaoligong-ultra/2027/share-cover-5x4.jpg",
@@ -691,9 +691,9 @@
       "editionId": "donghai-yunding-trail-race-2027",
       "detail": 200,
       "old": false,
-      "digest": "5121d62f3d81cf74c9e0a965df106701c1dd32a1c3be392a7d460cb003fed3fc",
+      "digest": "47dcd3dd944019477fb92fc3eef3784d8ef948e21e0361dbc58f4e718185135d",
       "groups": 3,
-      "hotels": 2,
+      "hotels": 4,
       "coursePoints": 0,
       "assets": [
         {
@@ -704,11 +704,11 @@
           "sha256": "c53f642a79c6e82660abd178e3a68029dae1ec474e475deff0908700c9f77ddf"
         },
         {
-          "path": "/races/donghai-yunding-trail-race/2027/hero-display-20261215.jpg",
+          "path": "/races/donghai-yunding-trail-race/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 238079,
-          "sha256": "0e2e5aa034ab29abde69dd49bfc6ce418bc4cc841d9b72d976011b878ba10b75"
+          "bytes": 200122,
+          "sha256": "e0a1609f47c647d7cb5c016bbdf9798344342922812510611123044e0aa4787e"
         },
         {
           "path": "/races/donghai-yunding-trail-race/2027/share-cover-5x4.jpg",
@@ -737,7 +737,7 @@
       "editionId": "wenling-golden-coast-trail-2027",
       "detail": 200,
       "old": false,
-      "digest": "f1c3f7391d0931e9749595e0c42dc9ec3226e37c3e983b336af3464ba8f00244",
+      "digest": "e7d33769e65e043c9e16a1490f3a20447fbf9957a12eea2af75995d510e9c302",
       "groups": 3,
       "hotels": 4,
       "coursePoints": 0,
@@ -750,11 +750,11 @@
           "sha256": "0f18029eef87b2466b06674d2217d471caf5e2b884cc8ecf2323810f11900816"
         },
         {
-          "path": "/races/wenling-golden-coast-trail/2027/hero-display-20261215.jpg",
+          "path": "/races/wenling-golden-coast-trail/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 137170,
-          "sha256": "2e905fe68b1294d1b3776ead9b82f4fdd1d6a0beab6f0cd14ee1b203368bf22d"
+          "bytes": 115463,
+          "sha256": "ee80a6a1510f4ef937805b34ed476aec880b031fea6db594f656241e27a74596"
         },
         {
           "path": "/races/wenling-golden-coast-trail/2027/share-cover-5x4.jpg",
@@ -783,9 +783,9 @@
       "editionId": "wuhan-marathon-2027",
       "detail": 200,
       "old": false,
-      "digest": "ab62da2c5f731b3ec5c22f8c104683420ed3dce52597b44880a4b361bfabd683",
+      "digest": "52e6ce31e9b58f963e4f5edb60f990c600d6fc7fd21fa7bcda65e22a2a38d9ce",
       "groups": 2,
-      "hotels": 3,
+      "hotels": 5,
       "coursePoints": 0,
       "assets": [
         {
@@ -796,11 +796,11 @@
           "sha256": "4070a8a0d4a7f55bcd92131cf4d5877c488ea99346e0bcbc1a32e01ea086aadc"
         },
         {
-          "path": "/races/wuhan-marathon/2027/hero-display-20261215.jpg",
+          "path": "/races/wuhan-marathon/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 320215,
-          "sha256": "7f5e1b6a58b63c55daacd66a60b623c5e3cd350223b9d0b79c9aa9ec02922f28"
+          "bytes": 266099,
+          "sha256": "e1665fe1ebb02535fbd1871229a3dc51c3dddcad68ccc7af3795dd334bd3520f"
         },
         {
           "path": "/races/wuhan-marathon/2027/share-cover-5x4.jpg",
@@ -904,7 +904,7 @@
       "editionId": "tnf100-emeishan-trail-2027",
       "detail": 200,
       "old": false,
-      "digest": "39fca6ff0173b716cef3d2833c6b7535b0ba360d7dea4ce102a0eb1891b57041",
+      "digest": "ce3385dbe8a04fed5a92c253702e590df6fbda86abe2dea8bd049116e1515345",
       "groups": 8,
       "hotels": 4,
       "coursePoints": 0,
@@ -917,11 +917,11 @@
           "sha256": "bcee55f095b368568453b40e4da1abc6ce261cdfb1a0701577c7d6141b036fc3"
         },
         {
-          "path": "/races/tnf100-emeishan-trail/2027/hero-display-20261215.jpg",
+          "path": "/races/tnf100-emeishan-trail/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 216829,
-          "sha256": "8cb78df2c4e1109a4780ac5b7fa96da10be50de8893d031ad22a4a5448b2133b"
+          "bytes": 198488,
+          "sha256": "c8938667c20f756329387e83baf5312e3c2bd5a0c96d9194d3685180e6bedf12"
         },
         {
           "path": "/races/tnf100-emeishan-trail/2027/share-cover-5x4.jpg",
@@ -950,9 +950,9 @@
       "editionId": "outopia-baofujiao-trail-2027",
       "detail": 200,
       "old": false,
-      "digest": "30398444c60c7f1544e203cfc33a184c134321b58098facc10d092008e088f66",
+      "digest": "c8fa87e288897bef5f3a1f3d6a3e1259dae049543e59b394b38837586ae6ca09",
       "groups": 1,
-      "hotels": 3,
+      "hotels": 5,
       "coursePoints": 0,
       "assets": [
         {
@@ -963,11 +963,11 @@
           "sha256": "263568ac6b6e674abf3c567edcea44bc2d45c2e30fce8a76163a5b1de4437209"
         },
         {
-          "path": "/races/outopia-baofujiao-trail/2027/hero-display-20261215.jpg",
+          "path": "/races/outopia-baofujiao-trail/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 98221,
-          "sha256": "9671d5540bf137c4cbd09a215ddfccdf63df59ec0b3444f9801630c212a568e1"
+          "bytes": 85178,
+          "sha256": "9ffa1865712703a47cffe7e04032f5dcebef855d472f50d7749b9d9cd5eb9ac3"
         },
         {
           "path": "/races/outopia-baofujiao-trail/2027/share-cover-5x4.jpg",
@@ -1021,7 +1021,7 @@
       "editionId": "weihai-100-2027",
       "detail": 200,
       "old": false,
-      "digest": "19fbbe69d2fb18970a90be24b0930e3445b894b889e5253852a0493e6ff3b08c",
+      "digest": "c79c473cedade38d8bde85a2a637fc1bf299d6405ccf642b2639359ba709b50e",
       "groups": 8,
       "hotels": 5,
       "coursePoints": 72,
@@ -1034,11 +1034,11 @@
           "sha256": "24b33a38e2d87fc4713ed4a2820d055bda6b3db0648e95e2a1b26c4cdf6c45e5"
         },
         {
-          "path": "/races/weihai-100/2027/hero-display-20261215.jpg",
+          "path": "/races/weihai-100/2027/hero-display-20261216.jpg",
           "status": 200,
           "mime": "image/jpeg",
-          "bytes": 50689,
-          "sha256": "6a55ea22da561aa525cc10653223811c9fa0cb26f20751f2968371eb11153a3c"
+          "bytes": 46628,
+          "sha256": "bc092d3236a2cdfe01b6e23fb50222a489ab8209b7915cf72afd58dbc907c38b"
         },
         {
           "path": "/races/weihai-100/2027/share-cover-5x4.jpg",
