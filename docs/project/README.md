@@ -1,8 +1,10 @@
 # RaceNext Project Context
 
-截至 2026-11-24，RaceNext 生产 Public API 已公开 **25 场赛事**。PR #60 合并并部署 `339f6f6a9d11c7b222632c6f3af6800939d0dc8d`，新增眉山仁寿半程马拉松和大连100。发布前 Human Final Device QA 及生产公网验收已通过，Human 于 2026-11-24 确认微信线上正式版验收通过，PR #60 发布验收已结项。[PR #60 Production Release Closeout](PR60_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) · [生产赛事列表](https://racenext.run/api/races)
+2026-12-16，PR #64 合并并部署 `b6f49755f223f322869df2bd88e8efabb4d3cbac`，生产公开 **33 场赛事、95 个组别**。新增 8 场、33 组及 37 家公开酒店。发布前 Human 真机 QA 和生产 API 验收通过。微信正式版保持 1.0.1，客户端修正尚未发版，线上真机 Smoke QA 待 Human 确认。[发布记录](PR64_PRODUCTION_RELEASE_CLOSEOUT_20261216.md) · [公网证据](inputs/eight-races-20261215/production-evidence.json) · [数据维护记录](PR64_MONITORING_CONTINUITY_20261216.md)
 
-上一生产基线（2026-11-24）公开 **23 场赛事**。PR #58 合并并部署 `70d57b14ba3d58191b1ea108921c966a7343633b`，包含 Outopia 莫干山和黄山徽州古城。发布前 Human Final Device QA PASS，Human 于 2026-11-24 确认线上正式版真机 Smoke QA PASS，PR #58 发布验收已结项。[PR #58 Production Release Closeout](PR58_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) · [生产赛事列表](https://racenext.run/api/races)
+上一生产基线（2026-11-24），RaceNext 生产 Public API 已公开 **25 场赛事**。PR #60 合并并部署 `339f6f6a9d11c7b222632c6f3af6800939d0dc8d`，新增眉山仁寿半程马拉松和大连100。发布前 Human Final Device QA 及生产公网验收已通过，Human 于 2026-11-24 确认微信线上正式版验收通过，PR #60 发布验收已结项。[PR #60 Production Release Closeout](PR60_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) · [生产赛事列表](https://racenext.run/api/races)
+
+历史生产基线（2026-11-24）公开 **23 场赛事**。PR #58 合并并部署 `70d57b14ba3d58191b1ea108921c966a7343633b`，包含 Outopia 莫干山和黄山徽州古城。发布前 Human Final Device QA PASS，Human 于 2026-11-24 确认线上正式版真机 Smoke QA PASS，PR #58 发布验收已结项。[PR #58 Production Release Closeout](PR58_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) · [生产赛事列表](https://racenext.run/api/races)
 
 历史基线（2026-11-20）为生产 Public API 公开 **21 场赛事**。[PR #56 安全修复](https://github.com/zlwison-maker/RaceNext/pull/56)和 [PR #55 两场赛事接入](https://github.com/zlwison-maker/RaceNext/pull/55)均已合并并完成生产发布，微信正式版真机验收 PASS。详见 [PR #55 Production Release Closeout](TWO_RACE_INTEGRATION_20261119.md#production-release-closeout2026-11-20)。
 
@@ -50,10 +52,11 @@
 15. [PR #55 Production Release Closeout（含 PR #56 安全发布）](TWO_RACE_INTEGRATION_20261119.md#production-release-closeout2026-11-20) — **`RELEASE_PASS` / `SECURITY_PRODUCTION_PASS` / HUMAN DEVICE QA PASS，2026-11-20**
 16. [PR #58 Production Release Closeout](PR58_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) — **RELEASE CLOSED / PRODUCTION API PASS / HUMAN ONLINE DEVICE SMOKE PASS，2026-11-24**
 17. [PR #60 Production Release Closeout](PR60_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) — **RELEASE CLOSED / PRODUCTION API PASS / HUMAN ONLINE DEVICE SMOKE PASS，2026-11-24**
+18. [PR #64 Production Release Closeout](PR64_PRODUCTION_RELEASE_CLOSEOUT_20261216.md) — **生产服务端验收通过，线上正式版真机验收待确认**
 
 ### P1｜战略背景
 
-18. RaceNext Investor BP 202608 (`reference/RaceNext_Investor_BP_202608.pdf`) — **REFERENCE / 2026.08 / Not Found**
+19. RaceNext Investor BP 202608 (`reference/RaceNext_Investor_BP_202608.pdf`) — **REFERENCE / 2026.08 / Not Found**
 
 Investor BP 用于理解战略与商业背景，不是代码实现约束，也不能自动生成开发需求。
 
