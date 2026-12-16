@@ -115,7 +115,10 @@ export function createRaceDetailViewModel(race: RaceDetailPresentationInput): Ra
   const dateDisplay = formatRaceDate(race.raceDate, race.endDate);
   const locationDisplay = formatRaceLocation(race, true);
   const headerLocationDisplay = formatRaceLocation(race);
-  const registrationDisplay = formatRegistrationStatus(race.registrationStatus);
+  // The platform has closed, but the organizer has not confirmed a race-wide cutoff.
+  const registrationDisplay = race.editionId === "outopia-baofujiao-trail-2027" && race.registrationStatus === "unknown"
+    ? null
+    : formatRegistrationStatus(race.registrationStatus);
   const headerMetaDisplay = [dateDisplay, headerLocationDisplay, registrationDisplay]
     .filter((value): value is string => Boolean(value))
     .join(" · ");

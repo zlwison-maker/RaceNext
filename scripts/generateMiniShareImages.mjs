@@ -8,10 +8,18 @@ const projectRoot = join(import.meta.dirname, "..");
 const graphPath = join(projectRoot, "data/canonical/race-graph-v1.json");
 const graph = JSON.parse(readFileSync(graphPath, "utf8"));
 const checkOnly = process.argv.includes("--check");
-// These editions keep their device-reviewed share composition from the first cover.
+// These editions keep their independent share composition.
 const shareSources = new Map([
   ["meishan-renshou-half-marathon-2027", "/races/meishan-renshou-half-marathon/2027/cover-display.jpg"],
   ["dalian-100-2027", "/races/dalian-100/2027/cover-display.jpg"],
+  ["wuxi-marathon-2027", "/races/wuxi-marathon/2027/share-source-20261215.jpg"],
+  ["tnf100-emeishan-trail-2027", "/races/tnf100-emeishan-trail/2027/share-source-20261215.jpg"],
+  ["outopia-baofujiao-trail-2027", "/races/outopia-baofujiao-trail/2027/share-source-20261215.jpg"],
+  ["wenling-golden-coast-trail-2027", "/races/wenling-golden-coast-trail/2027/share-source-20261215.jpg"],
+  ["tengchong-gaoligong-ultra-2027", "/races/tengchong-gaoligong-ultra/2027/share-source-20261215.jpg"],
+  ["weihai-100-2027", "/races/weihai-100/2027/share-source-20261215.jpg"],
+  ["wuhan-marathon-2027", "/races/wuhan-marathon/2027/share-source-20261215.jpg"],
+  ["donghai-yunding-trail-race-2027", "/races/donghai-yunding-trail-race/2027/share-source-20261215.jpg"],
 ]);
 
 const outputs = [];

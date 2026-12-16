@@ -1,0 +1,111 @@
+{
+  "slug": "gaoligong",
+  "raceName": "腾冲高黎贡超级山径赛",
+  "finalDocument": "gaoligong/FINAL_GAOLIGONG_2027_20261215.md",
+  "researchDocument": "gaoligong/RaceNext_2027_Gaoligong_Research_V1_20261213.md",
+  "nominalDistancesKm": [
+    168,
+    120,
+    80,
+    55,
+    35,
+    15
+  ],
+  "categoryTargetCount": 6,
+  "factsGateNotes": "六组168/120/80/55/35/15；55K、35K保留各自两枪。实际线路距离不覆盖标称；TCZ35下降1494/1488、体检有效期及MGU转组CP编号冲突保持HOLD。前五组砚湖→双虹桥及GEP15双虹桥环线目前仅二级来源候选，取得当届逐组直接证据前地点留null，住宿独立HOLD。",
+  "guideSha256": "5002d8c0af7c85d4e188c299be3a7f8544fbb62f5e4dab5443ceab812b8b674d",
+  "image": {
+    "file": "gaoligong/original.webp",
+    "originalFilename": "2027 安踏冠军腾冲高黎贡超级山径赛 cover&hero.webp",
+    "width": 1352,
+    "height": 640,
+    "bytes": 157918,
+    "sha256": "1820a5f4b9b0d7e936028b3230c1aeb4a3feaa588573ea442cb5b977dbf0c99e",
+    "visibleEditionYear": null,
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "居中英文标识；保持原纹理，核来源与届次。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "腾冲美尔翡翠皇冠建国酒店（文星楼砚湖公园店）",
+      "hotelId": "689375",
+      "recommendationTitle": "砚湖片区的赛前住宿",
+      "reason": "酒店位于文星楼和砚湖公园一带，适合从砚湖出发、希望把赛前休息安排在起跑区域的跑者。完赛后如需返回市区，应提前安排从和顺古镇出发的交通。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜待核当届对应组别砚湖起点；历史合作线索不作当前承诺。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=689375&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797320851200&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/689375.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "维也纳国际酒店（腾冲砚湖公园店）",
+      "hotelId": "68091564",
+      "recommendationTitle": "砚湖片区的连锁备选",
+      "reason": "酒店位于砚湖社区，适合从砚湖出发、偏好常规连锁酒店的跑者。若计划赛后继续住在市区，可以与文星楼周边的酒店一起比较。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜起点事实及近期住宿品质，完赛返程；不承诺早早餐。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=68091564&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797320873689&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/68091564.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "云景溪畔·全景温泉民宿（和顺古镇店）",
+      "hotelId": "125178143",
+      "recommendationTitle": "双虹桥附近的完赛住宿",
+      "reason": "民宿靠近和顺古镇入口与双虹桥，适合在双虹桥完赛、希望赛后留在古镇休息的跑者。从砚湖出发的组别需提前安排赛晨交通。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜双虹桥当届组别终点及夜间出入；不承诺温泉恢复功效。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=125178143&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797320916716&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/125178143.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "腾冲熠熠生辉·河畔客栈（和顺古镇景区店）",
+      "hotelId": "54546415",
+      "recommendationTitle": "古镇入口片区的客栈备选",
+      "reason": "客栈位于和顺古镇山脚片区，靠近双虹桥一带。适合在双虹桥完赛、偏好客栈住宿的跑者，赛前从古镇前往起点的交通需提前安排。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜当届终点、夜间实际可入店与道路；删除未证“减少爬坡”/深夜直达。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=54546415&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797320940348&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/54546415.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "腾冲翠翠家观景民宿（和顺古镇店）",
+      "hotelId": "117037026",
+      "recommendationTitle": "古镇延住的小型民宿",
+      "reason": "民宿位于和顺古镇双虹桥与图书馆周边，适合计划比赛结束后在古镇多留一晚、偏好小型民宿的跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜终点/入店路线及独立价值；如和前两家重复可减至四家。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=117037026&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797320964805&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/117037026.html"
+    }
+  ]
+}

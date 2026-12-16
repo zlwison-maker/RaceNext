@@ -1,3 +1,4 @@
+import { batch20261215RaceGuides } from "./batch-20261215.ts";
 import { batch20261124RaceGuides } from "./batch-20261124.ts";
 import { batch20261123RaceGuides } from "./batch-20261123.ts";
 import { batch20261119RaceGuides } from "./batch-20261119.ts";
@@ -22,6 +23,7 @@ const raceGuidesByEventId = {
   ...batch20261119RaceGuides,
   ...batch20261123RaceGuides,
   ...batch20261124RaceGuides,
+  ...batch20261215RaceGuides,
   "beijing-marathon": beijingMarathonRaceGuide,
   "chengdu-marathon": chengduMarathonRaceGuide,
   "chongqing-marathon": chongqingMarathonRaceGuide,

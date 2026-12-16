@@ -91,6 +91,16 @@ Human 提供可靠来源 URL 后，Codex 按 [Human Curated Source Update Workfl
 
 每日 Workflow 负责持续监测、Evidence / Identity / Semantic Validation、Pending / Alert 与单一 Data PR 延续。所有事实候选继续 Human Review，`Auto Apply = OFF`；工程运行成功不代表数据质量、变化发现率或维护成本已达标。
 
+### 发布收尾：Data PR 基线同步
+
+任何修改 Canonical（`data/canonical/race-graph-v1.json`）或 Source Registry（`data/sources/race-source-registry.json`）的正式 PR 合并到 `main` 后，Codex 必须主动检查现有自动维护 Data PR。这是发布收尾职责，由本次发布执行者负责，无需 Human 另行提醒。
+
+1. 核对最新 `main`、唯一开放 Data PR 的 Head 和在途监测。在独立工作区按照已验证的方式预演 `main → Data PR`，保留现有安全 Gate。
+2. 仅在无并发监测或远端 Head 变化、历史 Pending（含 Change ID、Evidence 与审核记录）和 State 完整、Canonical / Registry 与 `main` 一致、PR 差异仅含允许的 Pending / State，且现有 `prepare` 安全检查通过时，普通推送到原 Data PR 分支。遇到冲突或不满足条件，停止写入并在发布交接中明确阻塞。
+3. 在本次发布 Handoff 记录 `main` SHA、Data PR 同步前后 Head、Pending / State 历史完整性、Canonical / Registry 一致性和 `prepare` 结果。以这些记录作为衔接完成的依据，继续保持 Auto Apply OFF。
+
+[数据自动维护连续性标准](RACE_DATA_AUTOMATION_STANDARD_V1.md#8-monitoring-continuity) · [11-27 基线故障恢复验收](RACE_DATA_PENDING_COLLISION_FIX_20261029.md#2026-11-30-生产监测基线故障结项)
+
 ## 6. Key Product Principles
 
 - 用户价值优先

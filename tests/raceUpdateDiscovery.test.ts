@@ -108,7 +108,7 @@ test("generic discovery records direct entry evidence and identity; duplicates n
   equal(first.report.factPendingWrites, 0);
   equal(first.report.registryWrites, 0);
   equal(first.report.modelCalls, 0);
-  const targets = buildRaceDailyCheckTargets(f.snapshot, f.registry);
+  const targets = buildRaceDailyCheckTargets(f.snapshot, f.registry, f.checkedAt);
   deepEqual(targets[0].sourceIds, ["approved-entry"]);
   const approved = structuredClone(f.registry);
   approved.editions[0].sources.push({
@@ -118,7 +118,7 @@ test("generic discovery records direct entry evidence and identity; duplicates n
     sourceType: "registration_notice",
     isPrimary: false,
   });
-  deepEqual(buildRaceDailyCheckTargets(f.snapshot, approved)[0].sourceIds, [
+  deepEqual(buildRaceDailyCheckTargets(f.snapshot, approved, f.checkedAt)[0].sourceIds, [
     "approved-entry",
     "human-approved-notice",
   ]);

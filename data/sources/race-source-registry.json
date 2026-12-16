@@ -1285,6 +1285,256 @@
           "notes": "主办方当届指定组别直达报名。按页面自身按钮留该渠道状态，不代表其他渠道。"
         }
       ]
+    },
+    {
+      "editionId": "wuxi-marathon-2027",
+      "sources": [
+        {
+          "sourceId": "wuxi-marathon-2027-facts",
+          "url": "https://wuxi.marathon.org.cn/page/YdXRQ6Vj9MnRj9ApN3b2.html",
+          "domain": "wuxi.marathon.org.cn",
+          "tier": "primary_official",
+          "sourceType": "regulations",
+          "status": "active",
+          "isPrimary": true,
+          "notes": "官网竞赛规程，三枪与自然关门表"
+        },
+        {
+          "sourceId": "wuxi-marathon-2027-reference",
+          "url": "https://wuxi.marathon.org.cn/page/4NeEAkw0R9yGjv9x3WJM.html",
+          "domain": "wuxi.marathon.org.cn",
+          "tier": "primary_official",
+          "sourceType": "category_page",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "官网当届赛道起终点"
+        },
+        {
+          "sourceId": "wuxi-marathon-2027-notice",
+          "url": "https://wuxi.marathon.org.cn/page/KeAJ9w3DgOygDqnE1o28.html",
+          "domain": "wuxi.marathon.org.cn",
+          "tier": "primary_official",
+          "sourceType": "registration_notice",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "官网预报名须知"
+        },
+        {
+          "sourceId": "wuxi-marathon-2027-entry",
+          "url": "https://wuxi.marathon.org.cn/page/n6MVGlkDo9er0wvZWQB3.html",
+          "domain": "wuxi.marathon.org.cn",
+          "tier": "primary_official",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "官网立即报名二维码"
+        }
+      ]
+    },
+    {
+      "editionId": "tnf100-emeishan-trail-2027",
+      "sources": [
+        {
+          "sourceId": "tnf100-emeishan-trail-2027-facts",
+          "url": "https://zuicool.com/event/35028",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "两周逐组参数与平台报名按钮"
+        },
+        {
+          "sourceId": "tnf100-emeishan-trail-2027-reference",
+          "url": "https://zuicool.com/news/archives/324260",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "平台刊登当届规程原图，首张赛事数据与巅峰周日程"
+        },
+        {
+          "sourceId": "tnf100-emeishan-trail-2027-notice",
+          "url": "https://zuicool.com/news/archives/324235",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "预报名公告与公众号二维码"
+        }
+      ]
+    },
+    {
+      "editionId": "outopia-baofujiao-trail-2027",
+      "sources": [
+        {
+          "sourceId": "outopia-baofujiao-trail-2027-facts",
+          "url": "https://zuicool.com/event/27784",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "赛事详情及本场截止按钮"
+        },
+        {
+          "sourceId": "outopia-baofujiao-trail-2027-reference",
+          "url": "https://zuicool.com/news/archives/323918",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "规程图比赛时间、比赛项目和领物地点"
+        }
+      ]
+    },
+    {
+      "editionId": "wenling-golden-coast-trail-2027",
+      "sources": [
+        {
+          "sourceId": "wenling-golden-coast-trail-2027-facts",
+          "url": "https://zuicool.com/event/79498",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "仅核日期、会场和即将报名，组别以主办方海报为准，排除转载42KM"
+        }
+      ]
+    },
+    {
+      "editionId": "tengchong-gaoligong-ultra-2027",
+      "sources": [
+        {
+          "sourceId": "tengchong-gaoligong-ultra-2027-facts",
+          "url": "https://zuicool.com/event/85320",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "六组当届分枪参数和报名按钮"
+        },
+        {
+          "sourceId": "tengchong-gaoligong-ultra-2027-reference",
+          "url": "https://zuicool.com/news/archives/324405",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "预报名、抽签及条件补录公告"
+        },
+        {
+          "sourceId": "tengchong-gaoligong-ultra-2027-notice",
+          "url": "https://zuicool.com/news/archives/324399",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "平台登载的报名须知图片"
+        },
+        {
+          "sourceId": "tengchong-gaoligong-ultra-2027-official-routes",
+          "url": "https://mgucn.saihuitong.com/m/text?mid=58941",
+          "domain": "mgucn.saihuitong.com",
+          "tier": "primary_official",
+          "sourceType": "category_page",
+          "status": "active",
+          "isPrimary": true,
+          "notes": "官方赛道信息页底部六份 2027 分组附件。按组核对 JPG 起点与 GPX 终点，15K 用 GPX 起终点。仅作地点证据。"
+        }
+      ]
+    },
+    {
+      "editionId": "weihai-100-2027",
+      "sources": [
+        {
+          "sourceId": "weihai-100-2027-facts",
+          "url": "https://zuicool.com/event/89565",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "赛事页八组参数、分批安排及报名按钮"
+        },
+        {
+          "sourceId": "weihai-100-2027-reference",
+          "url": "https://zuicool.com/news/archives/324509",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "分批报名及落基体育、微步计时渠道"
+        }
+      ]
+    },
+    {
+      "editionId": "wuhan-marathon-2027",
+      "sources": [
+        {
+          "sourceId": "wuhan-marathon-2027-facts",
+          "url": "https://zuicool.com/news/archives/324590",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "当届规程正文，起终点、分枪及关门表"
+        },
+        {
+          "sourceId": "wuhan-marathon-2027-reference",
+          "url": "https://zuicool.com/event/79117",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "当届预报名起止与官方渠道"
+        },
+        {
+          "sourceId": "wuhan-marathon-2027-notice",
+          "url": "https://www.wuhanmarathon.org/",
+          "domain": "www.wuhanmarathon.org",
+          "tier": "primary_official",
+          "sourceType": "event_home",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "武汉马拉松官网，仅确认可达，未登录"
+        }
+      ]
+    },
+    {
+      "editionId": "donghai-yunding-trail-race-2027",
+      "sources": [
+        {
+          "sourceId": "donghai-yunding-trail-race-2027-facts",
+          "url": "https://zuicool.com/event/71104",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "组别、起终点、双枪和平台报名按钮"
+        },
+        {
+          "sourceId": "donghai-yunding-trail-race-2027-reference",
+          "url": "https://zuicool.com/news/archives/324675",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "公告与官方小程序入口说明"
+        }
+      ]
     }
   ]
 }

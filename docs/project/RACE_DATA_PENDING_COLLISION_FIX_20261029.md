@@ -256,3 +256,18 @@ Prompt `v1.4 → v1.5`、Processing `v4 → v5` 沿用现有版本合同，使�
 - [PR #46](https://github.com/zlwison-maker/RaceNext/pull/46) 仍为 Open，Head `5e81744eb521cb8159b8021aebbed354f04937bf`；当前 47 条累计记录为 35 rejected / 8 applied / 4 pending，State 82。11-16 的 commit `5e81744` 已正式写入 21 条 Human Reject，不得继续描述为仅有审核建议。
 - [Draft PR #53](https://github.com/zlwison-maker/RaceNext/pull/53) 承载上海马 2026、厦门马 2027 两条已批准起点及对应治理 / 测试修改，仍为 Open Draft，尚未合并、部署或迁回 PR #46。不得把隔离预演的 35 rejected / 10 applied / 2 pending 记为当前正式账本。
 - `Auto Apply = OFF`；PR #46 审核 / 合并、PR #53 发布、数据质量、变化发现能力、人工维护成本及自动部署继续分别验收。本节只同步状态，不执行任何审核、Apply、Merge、Workflow 或部署操作。
+
+## 2026-11-30 生产监测基线故障结项
+
+**Human Review PASS，工程运行与历史数据连续性恢复。** 11-21 至 11-26 六轮定时监测均在 `Prepare continuous monitoring baseline` 被 `MAIN_BASELINE_CONFLICT` 拦截。PR #55（`75fc754`）首次更新 Canonical 与 Source Registry，PR #58（`70d57b1`）和 #60（`339f6f6`）继续更新两份基线。发布记录确认了账本完整与 PR #46 开放状态，发布收尾未执行 Data PR 基线同步。安全检查在来源发现与事实监测前拦截了这六轮。[首个失败](https://github.com/zlwison-maker/RaceNext/actions/runs/44880213909) · [最近失败](https://github.com/zlwison-maker/RaceNext/actions/runs/45784817317)
+
+11-27 在独立工作区将 `main` `b1adf18a658c0e53cac299f87bf6abc16fafb0aa` 普通合并到 PR #46 原分支，Head 从 `c243b49d3a290415adf349de34d087fd5d0a6fb7` 推进到 `2c48648f6fe55a09a345486525733c1b193dde06`。同步时 48 条 Pending 和 83 条 Source State 逐字节一致，Canonical 和 Registry 与 main 逐字节一致，PR 差异仅 Pending / State。隔离预演通过现有 `prepare`、`finish`、Data-only、Secret Scan 和 61 项定向测试。[同步提交](https://github.com/zlwison-maker/RaceNext/commit/2c48648f6fe55a09a345486525733c1b193dde06) · [PR #46](https://github.com/zlwison-maker/RaceNext/pull/46)
+
+| 北京时间 | 运行 | 新增候选 | 脱敏报告和字段 Evidence | PR #46 推进至 |
+| --- | --- | ---: | --- | --- |
+| 11-27 14:18 | [手动 45951036896](https://github.com/zlwison-maker/RaceNext/actions/runs/45951036896) | 8 | [Artifact](https://github.com/zlwison-maker/RaceNext/actions/runs/45951036896/artifacts/15177081561) | `295bdbf` |
+| 11-27 16:48 | [定时 45968590489](https://github.com/zlwison-maker/RaceNext/actions/runs/45968590489) | 0 | [Artifact](https://github.com/zlwison-maker/RaceNext/actions/runs/45968590489/artifacts/15184350866) | `f044559` |
+| 11-28 16:06 | [定时 46124220741](https://github.com/zlwison-maker/RaceNext/actions/runs/46124220741) | 0 | [Artifact](https://github.com/zlwison-maker/RaceNext/actions/runs/46124220741/artifacts/15254988380) | `688316f` |
+| 11-29 15:43 | [定时 46239274034](https://github.com/zlwison-maker/RaceNext/actions/runs/46239274034) | 0 | [Artifact](https://github.com/zlwison-maker/RaceNext/actions/runs/46239274034/artifacts/15301023158) | `bf770d4` |
+
+四轮均以 `b1adf18` 通过 `prepare`，完成来源发现、生产监测、数据范围及脱敏检查、报告上传和原 PR 连续更新。Auto Apply OFF，Canonical 自动写入均为 0。按四轮真实提交核对，手动轮完整继承 48 条历史记录并新增 8 条，三轮定时检查逐条保留全部 56 条及其 Evidence、审核状态。Source State 的来源 ID 由 83 增至 115，逐轮保留旧 ID。同一轮的来源可访问性仍有波动，本结项仅覆盖工程运行和账本连续性。事实准确率、来源覆盖率及人工维护成本仍待验收。[发布收尾检查](README.md#发布收尾data-pr-基线同步)

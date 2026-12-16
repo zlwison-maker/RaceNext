@@ -34,6 +34,14 @@
         binderror="handleHeroImageError"
         aria-label="{{detail.name}}赛事图片"
       />
+      <image
+        wx:elif="{{heroImageFailed && heroCoverFallback}}"
+        class="hero-image"
+        src="{{heroCoverFallback}}"
+        mode="aspectFit"
+        binderror="handleHeroImageError"
+        aria-label="{{detail.name}}赛事图片"
+      />
       <view wx:else class="hero-fallback">
         <image
           class="fallback-logo"
