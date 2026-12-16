@@ -292,3 +292,12 @@ test("asset originals match the Manifest and compiled view models use the three 
     equal(share.timeline.query, `editionId=${race.editionId}&source=share`);
   }
 });
+
+test("only Baofujiao's unresolved status is omitted, without a trailing separator", () => {
+  const { race } = batch[2];
+  const vm = createRaceDetailViewModel(race);
+  equal(vm.registrationDisplay, null);
+  equal(vm.headerMetaDisplay, [vm.dateDisplay, vm.headerLocationDisplay].join(" · "));
+  equal(createRaceDetailViewModel({ ...race, registrationStatus: "registration_closed" }).registrationDisplay, "报名已结束");
+  equal(createRaceDetailViewModel({ ...batch[0].race, registrationStatus: "unknown" }).registrationDisplay, "报名信息待确认");
+});
