@@ -1,0 +1,107 @@
+{
+  "slug": "wuhan",
+  "raceName": "武汉马拉松",
+  "finalDocument": "wuhan/FINAL_WUHAN_2027_20261215.md",
+  "researchDocument": "wuhan/RaceNext_2027_Wuhan_Marathon_Research_V1_20261215.md",
+  "nominalDistancesKm": [
+    42.195,
+    21.0975
+  ],
+  "categoryTargetCount": 2,
+  "factsGateNotes": "全马42.195两枪07:30/07:40；半马21.0975 08:00；三阳路口起点、青山江滩/书卷路终点。关门6h/3h目前待当届原文，不能继承2026或把取衣时间当关门。报名/抽签/缴费语义分开。",
+  "guideSha256": "8836b0f1e1dd065284a270fa942ac446eb31996eaae941c612d8c46633559d0c",
+  "image": {
+    "file": "wuhan/original.webp",
+    "originalFilename": "2027 武汉马拉松 cover&hero.webp",
+    "width": 2048,
+    "height": 1024,
+    "bytes": 385636,
+    "sha256": "8a803135111b301fcaa153ff4b25a26414b230f0988b2b101f3862ce87d7299a",
+    "visibleEditionYear": "2027",
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "左侧标题日期与右侧跨江跑者均需保留；2:1 Hero可直接适配。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "武汉汉口江滩福朋喜来登酒店",
+      "hotelId": "131943141",
+      "recommendationTitle": "三阳路起跑片区住宿",
+      "reason": "酒店位于三阳路地铁站附近，与汉马起跑区域处在同一片区，2026年也实际接待过汉马跑者。适合希望比赛前一晚住在汉口、减少清晨跨江赶路的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜2026赛事接待报道；不继承礼包/早餐/接驳。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=131943141&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315397597&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/131943141.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "武汉汉口江滩丹枫白露酒店",
+      "hotelId": "534059",
+      "recommendationTitle": "家人同行的起跑片区住宿",
+      "reason": "酒店位于三阳路，部分套房设有独立客厅，便于同行家人和跑者安排休息、整理装备。适合希望在汉口起跑片区住宿的家庭参赛者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜部分套房，不承诺全房型；原研究有老旧/烟味/噪声反馈，预订房型需要关注。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=534059&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315420559&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/534059.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "武汉福顺宾馆（三阳路地铁站店）",
+      "hotelId": "2306875",
+      "recommendationTitle": "三阳路片区的简洁住宿",
+      "reason": "宾馆靠近三阳路地铁站，曾有武汉马拉松参赛住客提到出行便利。适合独自参赛、希望将住宿安排在起跑片区的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜历史评论日期未单独确认；基础隔音和卫生需复核，若质量不达标单项HOLD。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=2306875&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315452908&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/2306875.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "华美达酒店（武汉青山江滩店）",
+      "hotelId": "36184407",
+      "recommendationTitle": "全马完赛后的青山住宿",
+      "reason": "酒店位于建设三路与抚顺街交会处，靠近青山江滩所在区域。适合希望全马完赛后在青山休息、已安排好赛晨跨江交通的跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜赛晨跨江到场可行性，不能用终点近覆盖。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=36184407&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315477544&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/36184407.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "武汉大学街道口桔子水晶酒店",
+      "hotelId": "124565185",
+      "recommendationTitle": "武昌住宿与赛后游览",
+      "reason": "酒店与街道口地铁站相连，2026年曾接待汉马跑者。适合已经安排好跨江到场交通、计划赛后在武昌继续游览的跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜不是书卷路终点步行酒店；赛晨跨江交通待核。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=124565185&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315523011&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/124565185.html"
+    }
+  ]
+}

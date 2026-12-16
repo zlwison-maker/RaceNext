@@ -1,0 +1,108 @@
+{
+  "slug": "wenling",
+  "raceName": "温岭黄金海岸跑山赛",
+  "finalDocument": "wenling/FINAL_WENLING_2027_20261215.md",
+  "researchDocument": "wenling/RaceNext_2027_Wenling_Research_V2_20261213.md",
+  "nominalDistancesKm": [
+    60,
+    40,
+    25
+  ],
+  "categoryTargetCount": 3,
+  "factsGateNotes": "Human 12-13 官方海报 E10 优先：60/40/25，1000/2000/3000；禁止80/42/25与60/42/25旧口径。海上公路为赛事级起终点、集散中心为主会场，不自动等于领物地点或逐组检录口。2026-12-17 10:00开启大众报名，按实测时点核验。爬升、枪次、限时等缺失如现有Gate阻断则保持HOLD；不得降低Gate。相宜情怀套餐单项HOLD，见03。",
+  "guideSha256": "a972f668363e1b87d2c7e01c6da200a6fa28cb8672ee2abf22f7770ae1899975",
+  "image": {
+    "file": "wenling/original.webp",
+    "originalFilename": "“丰扬杯”2027 温岭黄金海岸跑山赛 cover&hero.webp",
+    "width": 1370,
+    "height": 624,
+    "bytes": 51182,
+    "sha256": "901af76c50d33cae2428f84e04782db4e9a1bdc5125e227160f9bbf7a0893a23",
+    "visibleEditionYear": null,
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "居中标题、英文名称及主视觉；无印刷年份，核来源。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "温岭憩园乡梦（石塘半岛旅游度假区店）",
+      "hotelId": "112763034",
+      "recommendationTitle": "有往届参赛入住经验的民宿",
+      "reason": "民宿位于石塘金星村钓箬路，曾有黄金海岸跑山赛选手入住，对住宿环境和服务给予正面评价。适合希望在石塘镇内安排赛前休息的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "优先候选｜2025-03-23/26参赛评论；不继承早餐、接驳及店主接送。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=112763034&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797324088476&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/112763034.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "海边的家（温岭石塘半岛旅游度假区店）",
+      "hotelId": "123389687",
+      "recommendationTitle": "海上公路片区的小型民宿",
+      "reason": "民宿位于石塘镇箬山渔丰路、休闲码头附近，酒店资料明确提及黄金海岸跑山赛的海上公路。适合希望把住宿安排在比赛所在区域、偏好小型民宿的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "优先候选｜酒店自述近海上公路，非独立实走。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=123389687&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797324112999&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/123389687.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "温岭石塘开元名庭酒店",
+      "hotelId": "112495983",
+      "recommendationTitle": "石塘镇内的常规酒店选择",
+      "reason": "酒店位于石塘镇曙光大道，提供大床房、双床房和家庭房。适合不习惯入住渔村民宿、与家人或跑友同行，并希望集中安排赛前住宿的跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜比赛日到场路线待核。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=112495983&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797324136799&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/112495983.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "温岭相宜情怀·超一线日出海景度假别院（石塘半岛景区金沙滩店）",
+      "hotelId": "109629394",
+      "recommendationTitle": "兼顾完赛休息与海滨旅行",
+      "reason": "民宿位于金沙滩片区，曾接待黄金海岸跑山赛参赛者。适合已经安排好比赛日交通、计划完赛后继续在石塘休息的跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜历史参赛反馈存在，但当届交通未证。Human已补充普通酒店详情Action（ID 109629394），原预售套餐入口不再使用；套餐专项阻断解除，仍需独立住宿交通Gate及真机落地验收。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=109629394&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797325243306&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/109629394.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "琳朵艺术空间·海景美宿（石塘七彩小岛店）",
+      "hotelId": "63057850",
+      "recommendationTitle": "参赛之外，多留一天感受渔村",
+      "reason": "民宿位于七彩小箬村，2025年赛事期间曾有当地媒体报道其住宿需求。适合把跑山赛与渔村旅行结合的跑者，但民宿需要走台阶，更适合不介意步行的同行者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜台阶/疲劳返程与赛日通路；若不能成立优先移出。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=63057850&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797324211225&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/63057850.html"
+    }
+  ]
+}

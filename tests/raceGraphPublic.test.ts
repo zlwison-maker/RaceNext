@@ -47,10 +47,18 @@ test("public list returns only publishable canonical editions", () => {
     "standard-chartered-hong-kong-marathon-2027",
     "hk100-2027",
     "meishan-renshou-half-marathon-2027",
+    "wuxi-marathon-2027",
+    "tengchong-gaoligong-ultra-2027",
+    "donghai-yunding-trail-race-2027",
+    "wenling-golden-coast-trail-2027",
+    "wuhan-marathon-2027",
     "panda-shudao-shan-2027",
     "huangshan-huizhou-ancient-city-trail-2027",
     "outopia-mogan-cloud-flower-trail-2027",
+    "tnf100-emeishan-trail-2027",
+    "outopia-baofujiao-trail-2027",
     "ultra-trail-mogan-by-utmb-2027",
+    "weihai-100-2027",
     "dalian-100-2027",
   ]);
   equal(result.body.races.length, expectedPublicEditionIds.length);

@@ -23,10 +23,23 @@ import {
   getShareActionVisibilityUpdate,
 } from "../../../utils/raceShare";
 
+// Only these editions have a reviewed Cover derived from the same artwork as the Hero.
+const coverFallbackEditions = new Set([
+  "wuxi-marathon-2027",
+  "tnf100-emeishan-trail-2027",
+  "outopia-baofujiao-trail-2027",
+  "wenling-golden-coast-trail-2027",
+  "tengchong-gaoligong-ultra-2027",
+  "weihai-100-2027",
+  "wuhan-marathon-2027",
+  "donghai-yunding-trail-race-2027",
+]);
+
 type DetailPageData = {
   loadState: "loading" | "success" | "error";
   detail: RaceDetailViewModel | null;
   heroImageFailed: boolean;
+  heroCoverFallback: string | null;
   activeGuideTab: "race" | "accommodation";
   shareActionVisible: boolean;
 };
@@ -86,6 +99,7 @@ Page<DetailPageData, DetailPageCustom>({
     loadState: "loading",
     detail: null,
     heroImageFailed: false,
+    heroCoverFallback: null,
     activeGuideTab: "race",
     shareActionVisible: true,
   },
@@ -175,6 +189,7 @@ Page<DetailPageData, DetailPageCustom>({
           heroImage: resolveAssetUrl(detail.heroImage),
         },
         heroImageFailed: false,
+        heroCoverFallback: null,
       }, () => {
         this.trackRaceDetailView();
         this.setupRaceGuideImpressionObserver();
@@ -193,7 +208,11 @@ Page<DetailPageData, DetailPageCustom>({
   },
 
   handleHeroImageError() {
-    this.setData({ heroImageFailed: true });
+    const { detail, heroImageFailed } = this.data;
+    // A failed Cover must end at the existing placeholder, never retry in a loop.
+    const useCover = !heroImageFailed && detail && coverFallbackEditions.has(detail.editionId)
+      && detail.coverImage !== detail.heroImage;
+    this.setData({ heroImageFailed: true, heroCoverFallback: useCover ? detail.coverImage : null });
   },
 
   updateShareActionVisibility(visible: boolean) {

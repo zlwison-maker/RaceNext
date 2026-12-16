@@ -40,6 +40,15 @@ const snapshot = snapshotWithNinghaiLocations(null);
 // Keep this all-source fixture before the confirmed Gongga end day; lifecycle exclusion is tested separately.
 const FIXTURE_START = "2026-09-24T10:00:00+08:00";
 const registry = await loadRaceSourceRegistry();
+// Explicit trusted-only coverage. A partner page is never a primary official feed.
+const trustedOnlyCounts = new Map([
+  [huangshanEditionId, 1],
+  ["tnf100-emeishan-trail-2027", 3],
+  ["outopia-baofujiao-trail-2027", 2],
+  ["wenling-golden-coast-trail-2027", 1],
+  ["weihai-100-2027", 2],
+  ["donghai-yunding-trail-race-2027", 2],
+]);
 const emptyState = (): OfficialSourceIngestionState => ({ schemaVersion: "official-source-ingestion-state-v1", sources: [] });
 const emptyPending = (): PendingChangeStore => ({ schemaVersion: "race-update-pending-v1", changes: [] });
 
@@ -175,11 +184,15 @@ test("Phase 4A checks all eligible model/JSON sources and unchanged hashes produ
   equal(providerCalls.length, modelRequiredCount);
   deepEqual([...providerCalls].sort(), modelSources.map(({ editionId, source }) => sourceKey({ editionId, sourceId: source.sourceId })).sort());
   for (const coverage of first.report.editions) {
-    const trustedOnly = coverage.editionId === huangshanEditionId;
+    const trustedOnly = trustedOnlyCounts.has(coverage.editionId);
     equal(coverage.health, trustedOnly ? "PARTIAL" : "HEALTHY");
+    if (coverage.editionId === "tengchong-gaoligong-ultra-2027") {
+      equal(coverage.officialSourcesSuccessful, 1);
+      equal(coverage.trustedSourcesSuccessful, 3);
+    }
     if (trustedOnly) {
       equal(coverage.officialSourcesSuccessful, 0);
-      equal(coverage.trustedSourcesSuccessful, 1);
+      equal(coverage.trustedSourcesSuccessful, trustedOnlyCounts.get(coverage.editionId));
       equal(coverage.failedSources, 0);
     }
   }
@@ -271,7 +284,7 @@ test("Phase 4A isolates one source failure and marks only its Edition PARTIAL", 
   });
   equal(result.report.editions.find(({ editionId }) => editionId === failedEditionId)?.health, "PARTIAL");
   for (const coverage of result.report.editions.filter(({ editionId }) => editionId !== failedEditionId)) {
-    equal(coverage.health, coverage.editionId === huangshanEditionId ? "PARTIAL" : "HEALTHY");
+    equal(coverage.health, trustedOnlyCounts.has(coverage.editionId) ? "PARTIAL" : "HEALTHY");
   }
   equal(result.report.sourceFailures.length, 1);
   deepEqual(result.report.sourceFailures[0], {
@@ -439,7 +452,7 @@ test("Shenzhen remains PARTIAL and passes minimum health when the legacy TLS sou
   equal(coverage.health, "PARTIAL");
   deepEqual(coverage.sourceGap, []);
   ok(result.report.editions.filter(({ editionId: candidate }) => candidate !== editionId)
-    .every(({ editionId: candidate, health }) => health === (candidate === huangshanEditionId ? "PARTIAL" : "HEALTHY")));
+    .every(({ editionId: candidate, health }) => health === (trustedOnlyCounts.has(candidate) ? "PARTIAL" : "HEALTHY")));
   deepEqual(result.report.sourceFailures.filter(({ editionId: candidate }) => candidate === editionId), [{
     editionId,
     sourceId: failedSourceId,

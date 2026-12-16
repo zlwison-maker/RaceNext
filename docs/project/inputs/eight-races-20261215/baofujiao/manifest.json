@@ -1,0 +1,106 @@
+{
+  "slug": "baofujiao",
+  "raceName": "Outopia 抱福脚跑山赛",
+  "finalDocument": "baofujiao/FINAL_BAOFUJIAO_2027_20261215.md",
+  "researchDocument": "baofujiao/RaceNext_2027_Outopia_Baofujiao_Research_V2_20261213.md",
+  "nominalDistancesKm": [
+    20
+  ],
+  "categoryTargetCount": 1,
+  "factsGateNotes": "Human选图明确写“抱福脚”、2027.04.11、20KM/800M+，作为名称/日期/距离和爬升下限的补证；保留“抱佛脚”别名证据，不建重复Event。20K单组；800m+不可伪作精确800m；终点、名次及积分政策未证继续HOLD。",
+  "guideSha256": "6104658ef1a9426f0acc8a4761addf1cd36f839a8ee818b3d7acf8d1a533883f",
+  "image": {
+    "file": "baofujiao/original.webp",
+    "originalFilename": "2027 Outopia 抱福脚跑山赛 cover&hero.webp",
+    "width": 2048,
+    "height": 808,
+    "bytes": 63460,
+    "sha256": "94b3495169a7d0fd2a521f9e40c5d392679f05192ffb4e3640332408e0fbb7da",
+    "visibleEditionYear": "2027",
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "保留抱福脚正式字样、2027.04.11、20KM/800M+及右侧图形。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "桔子酒店（杭州西湖浙大玉泉校区店）",
+      "hotelId": "134658470",
+      "recommendationTitle": "玉泉片区的常规酒店",
+      "reason": "酒店位于浙大玉泉校区对面，靠近杭州植物园与青芝坞餐饮片区。适合希望把赛前用餐和住宿安排在起跑区域附近的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜区域优势，不承诺步行直达检录。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=134658470&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321135524&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/134658470.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "清欢民宿（西湖青芝坞店）",
+      "hotelId": "5247103",
+      "recommendationTitle": "植物园周边的小型民宿",
+      "reason": "民宿位于青芝坞，靠近杭州植物园及玉泉校区。适合偏好小型民宿、希望在比赛前一晚住在山脚街区的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜区域价值；不使用未证门区或终点。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=5247103&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321162077&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/5247103.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "杭州青隐·坞月听溪民宿（西湖灵隐景区青芝坞店）",
+      "hotelId": "28330359",
+      "recommendationTitle": "青芝坞山脚民宿",
+      "reason": "民宿位于青芝坞靠近植物园的一侧，周围是山林与街巷。适合偏好山脚民宿、希望把赛前休息安排在西湖景区周边的跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜靠近青芝坞门不代表清晨检录通行；需核可行替代路线。删除“安静”保证。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=28330359&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321192414&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/28330359.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "全季酒店（杭州黄龙店）",
+      "hotelId": "975704",
+      "recommendationTitle": "玉泉片区的连锁备选",
+      "reason": "酒店靠近浙大玉泉校区，周边有日常餐饮与城市交通选择。适合不希望入住景区民宿、习惯选择常规连锁酒店的跑者。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜仅片区价值，非赛日门到门距离。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=975704&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321225678&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/975704.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "海棠艺墅民宿（西湖风景区青芝坞店）",
+      "hotelId": "44743024",
+      "recommendationTitle": "结伴参赛的山脚住宿备选",
+      "reason": "民宿位于青芝坞植物园周边，兼顾山脚街区和西湖游览。适合结伴跑山、计划比赛前后在杭州多留一些时间的跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜与清欢同场景；需证明独立价值及替代到场路线，若不足优先删减。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=44743024&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797321246815&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/44743024.html"
+    }
+  ]
+}

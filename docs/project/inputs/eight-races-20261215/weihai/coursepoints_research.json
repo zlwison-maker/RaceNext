@@ -1,0 +1,869 @@
+{
+  "note": "研究转录，不是生产schema；对照17张原图，核每组分段与关门，累计值为计算。",
+  "groups": [
+    {
+      "groupLabelAndEvidence": "鲲·168K（测试组）｜F4/F5",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP1",
+          "nameOriginal": "祥云公园",
+          "segmentKm": 11.7,
+          "cumulativeKmCalculated": 11.7,
+          "segmentGainM": 386,
+          "segmentLossM": 304,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP2",
+          "nameOriginal": "太极八卦塔",
+          "segmentKm": 8.5,
+          "cumulativeKmCalculated": 20.2,
+          "segmentGainM": 315,
+          "segmentLossM": 321,
+          "cutoffOriginal": "01:00(+1)",
+          "cutoffLocal2027": "2027-04-24T01:00:00+08:00"
+        },
+        {
+          "stationCode": "CP3",
+          "nameOriginal": "喂海公园",
+          "segmentKm": 9.0,
+          "cumulativeKmCalculated": 29.2,
+          "segmentGainM": 415,
+          "segmentLossM": 435,
+          "cutoffOriginal": "03:30(+1)",
+          "cutoffLocal2027": "2027-04-24T03:30:00+08:00"
+        },
+        {
+          "stationCode": "W1",
+          "nameOriginal": "山海间",
+          "segmentKm": 3.4,
+          "cumulativeKmCalculated": 32.6,
+          "segmentGainM": 96,
+          "segmentLossM": 105,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP4",
+          "nameOriginal": "猫头山",
+          "segmentKm": 4.1,
+          "cumulativeKmCalculated": 36.7,
+          "segmentGainM": 75,
+          "segmentLossM": 78,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP5",
+          "nameOriginal": "合庆",
+          "segmentKm": 8.8,
+          "cumulativeKmCalculated": 45.5,
+          "segmentGainM": 172,
+          "segmentLossM": 208,
+          "cutoffOriginal": "07:00(+1)",
+          "cutoffLocal2027": "2027-04-24T07:00:00+08:00"
+        },
+        {
+          "stationCode": "W2",
+          "nameOriginal": "环海路观景台",
+          "segmentKm": 4.8,
+          "cumulativeKmCalculated": 50.3,
+          "segmentGainM": 125,
+          "segmentLossM": 101,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP6",
+          "nameOriginal": "海韵艺术长廊（换装）",
+          "segmentKm": 8.4,
+          "cumulativeKmCalculated": 58.7,
+          "segmentGainM": 106,
+          "segmentLossM": 138,
+          "cutoffOriginal": "10:00(+1)",
+          "cutoffLocal2027": "2027-04-24T10:00:00+08:00"
+        },
+        {
+          "stationCode": "CP7",
+          "nameOriginal": "抱山泉",
+          "segmentKm": 8.3,
+          "cumulativeKmCalculated": 67.0,
+          "segmentGainM": 356,
+          "segmentLossM": 240,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP8",
+          "nameOriginal": "仙姑顶景区",
+          "segmentKm": 10.4,
+          "cumulativeKmCalculated": 77.4,
+          "segmentGainM": 646,
+          "segmentLossM": 647,
+          "cutoffOriginal": "15:00(+1)",
+          "cutoffLocal2027": "2027-04-24T15:00:00+08:00"
+        },
+        {
+          "stationCode": "CP9",
+          "nameOriginal": "天之谷",
+          "segmentKm": 7.2,
+          "cumulativeKmCalculated": 84.6,
+          "segmentGainM": 437,
+          "segmentLossM": 486,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP10",
+          "nameOriginal": "贝草夼（换装）",
+          "segmentKm": 9.2,
+          "cumulativeKmCalculated": 93.8,
+          "segmentGainM": 252,
+          "segmentLossM": 273,
+          "cutoffOriginal": "19:00(+1)",
+          "cutoffLocal2027": "2027-04-24T19:00:00+08:00"
+        },
+        {
+          "stationCode": "W3",
+          "nameOriginal": "远夼",
+          "segmentKm": 9.9,
+          "cumulativeKmCalculated": 103.7,
+          "segmentGainM": 598,
+          "segmentLossM": 512,
+          "cutoffOriginal": "22:00(+1)",
+          "cutoffLocal2027": "2027-04-24T22:00:00+08:00"
+        },
+        {
+          "stationCode": "CP11",
+          "nameOriginal": "北观",
+          "segmentKm": 6.4,
+          "cumulativeKmCalculated": 110.1,
+          "segmentGainM": 260,
+          "segmentLossM": 320,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP12",
+          "nameOriginal": "北上夼",
+          "segmentKm": 5.5,
+          "cumulativeKmCalculated": 115.6,
+          "segmentGainM": 105,
+          "segmentLossM": 120,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP13",
+          "nameOriginal": "老房子铁锅炖",
+          "segmentKm": 10.6,
+          "cumulativeKmCalculated": 126.2,
+          "segmentGainM": 308,
+          "segmentLossM": 311,
+          "cutoffOriginal": "03:00(+2)",
+          "cutoffLocal2027": "2027-04-25T03:00:00+08:00"
+        },
+        {
+          "stationCode": "CP14",
+          "nameOriginal": "乡村会客厅",
+          "segmentKm": 7.6,
+          "cumulativeKmCalculated": 133.8,
+          "segmentGainM": 486,
+          "segmentLossM": 502,
+          "cutoffOriginal": "06:30(+2)",
+          "cutoffLocal2027": "2027-04-25T06:30:00+08:00"
+        },
+        {
+          "stationCode": "CP15",
+          "nameOriginal": "华田体育公园",
+          "segmentKm": 8.1,
+          "cumulativeKmCalculated": 141.9,
+          "segmentGainM": 316,
+          "segmentLossM": 295,
+          "cutoffOriginal": "09:00(+2)",
+          "cutoffLocal2027": "2027-04-25T09:00:00+08:00"
+        },
+        {
+          "stationCode": "W4",
+          "nameOriginal": "佛顶",
+          "segmentKm": 5.0,
+          "cumulativeKmCalculated": 146.9,
+          "segmentGainM": 484,
+          "segmentLossM": 193,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "W5",
+          "nameOriginal": "同德路",
+          "segmentKm": 4.4,
+          "cumulativeKmCalculated": 151.3,
+          "segmentGainM": 127,
+          "segmentLossM": 425,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 4.9,
+          "cumulativeKmCalculated": 156.2,
+          "segmentGainM": 61,
+          "segmentLossM": 112,
+          "cutoffOriginal": "14:00(+2)",
+          "cutoffLocal2027": "2027-04-25T14:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 156.2,
+      "totalGainM": 6126,
+      "totalLossMCalculated": 6126
+    },
+    {
+      "groupLabelAndEvidence": "蓝鲸·100K｜F6/F7",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP7",
+          "nameOriginal": "抱山泉",
+          "segmentKm": 9.4,
+          "cumulativeKmCalculated": 9.4,
+          "segmentGainM": 356,
+          "segmentLossM": 240,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP8",
+          "nameOriginal": "仙姑顶景区",
+          "segmentKm": 10.4,
+          "cumulativeKmCalculated": 19.8,
+          "segmentGainM": 646,
+          "segmentLossM": 647,
+          "cutoffOriginal": "02:00(+1)",
+          "cutoffLocal2027": "2027-04-24T02:00:00+08:00"
+        },
+        {
+          "stationCode": "CP9",
+          "nameOriginal": "天之谷",
+          "segmentKm": 7.2,
+          "cumulativeKmCalculated": 27.0,
+          "segmentGainM": 437,
+          "segmentLossM": 486,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP10",
+          "nameOriginal": "贝草夼（换装）",
+          "segmentKm": 9.2,
+          "cumulativeKmCalculated": 36.2,
+          "segmentGainM": 252,
+          "segmentLossM": 273,
+          "cutoffOriginal": "06:00(+1)",
+          "cutoffLocal2027": "2027-04-24T06:00:00+08:00"
+        },
+        {
+          "stationCode": "W3",
+          "nameOriginal": "远夼",
+          "segmentKm": 9.9,
+          "cumulativeKmCalculated": 46.1,
+          "segmentGainM": 598,
+          "segmentLossM": 512,
+          "cutoffOriginal": "08:30(+1)",
+          "cutoffLocal2027": "2027-04-24T08:30:00+08:00"
+        },
+        {
+          "stationCode": "CP11",
+          "nameOriginal": "北观",
+          "segmentKm": 6.4,
+          "cumulativeKmCalculated": 52.5,
+          "segmentGainM": 260,
+          "segmentLossM": 320,
+          "cutoffOriginal": "10:00(+1)",
+          "cutoffLocal2027": "2027-04-24T10:00:00+08:00"
+        },
+        {
+          "stationCode": "CP12",
+          "nameOriginal": "北上夼",
+          "segmentKm": 5.5,
+          "cumulativeKmCalculated": 58.0,
+          "segmentGainM": 105,
+          "segmentLossM": 120,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP13",
+          "nameOriginal": "老房子铁锅炖",
+          "segmentKm": 10.6,
+          "cumulativeKmCalculated": 68.6,
+          "segmentGainM": 308,
+          "segmentLossM": 311,
+          "cutoffOriginal": "13:30(+1)",
+          "cutoffLocal2027": "2027-04-24T13:30:00+08:00"
+        },
+        {
+          "stationCode": "CP14",
+          "nameOriginal": "乡村会客厅",
+          "segmentKm": 7.6,
+          "cumulativeKmCalculated": 76.2,
+          "segmentGainM": 486,
+          "segmentLossM": 502,
+          "cutoffOriginal": "16:30(+1)",
+          "cutoffLocal2027": "2027-04-24T16:30:00+08:00"
+        },
+        {
+          "stationCode": "CP15",
+          "nameOriginal": "华田体育公园",
+          "segmentKm": 8.1,
+          "cumulativeKmCalculated": 84.3,
+          "segmentGainM": 316,
+          "segmentLossM": 295,
+          "cutoffOriginal": "19:00(+1)",
+          "cutoffLocal2027": "2027-04-24T19:00:00+08:00"
+        },
+        {
+          "stationCode": "W4",
+          "nameOriginal": "佛顶",
+          "segmentKm": 5.0,
+          "cumulativeKmCalculated": 89.3,
+          "segmentGainM": 484,
+          "segmentLossM": 193,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "W5",
+          "nameOriginal": "同德路",
+          "segmentKm": 4.4,
+          "cumulativeKmCalculated": 93.7,
+          "segmentGainM": 127,
+          "segmentLossM": 425,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 4.9,
+          "cumulativeKmCalculated": 98.6,
+          "segmentGainM": 61,
+          "segmentLossM": 112,
+          "cutoffOriginal": "24:00(+1)",
+          "cutoffLocal2027": "2027-04-25T00:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 98.6,
+      "totalGainM": 4436,
+      "totalLossMCalculated": 4436
+    },
+    {
+      "groupLabelAndEvidence": "抹香鲸·60K｜F8/F9",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP1",
+          "nameOriginal": "祥云公园",
+          "segmentKm": 11.7,
+          "cumulativeKmCalculated": 11.7,
+          "segmentGainM": 386,
+          "segmentLossM": 304,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP2",
+          "nameOriginal": "太极八卦塔",
+          "segmentKm": 8.5,
+          "cumulativeKmCalculated": 20.2,
+          "segmentGainM": 315,
+          "segmentLossM": 321,
+          "cutoffOriginal": "11:00",
+          "cutoffLocal2027": "2027-04-24T11:00:00+08:00"
+        },
+        {
+          "stationCode": "CP3",
+          "nameOriginal": "喂海公园",
+          "segmentKm": 9.0,
+          "cumulativeKmCalculated": 29.2,
+          "segmentGainM": 415,
+          "segmentLossM": 435,
+          "cutoffOriginal": "13:30",
+          "cutoffLocal2027": "2027-04-24T13:30:00+08:00"
+        },
+        {
+          "stationCode": "W1",
+          "nameOriginal": "山海间",
+          "segmentKm": 3.4,
+          "cumulativeKmCalculated": 32.6,
+          "segmentGainM": 96,
+          "segmentLossM": 105,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP4",
+          "nameOriginal": "猫头山",
+          "segmentKm": 4.1,
+          "cumulativeKmCalculated": 36.7,
+          "segmentGainM": 75,
+          "segmentLossM": 78,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP5",
+          "nameOriginal": "合庆",
+          "segmentKm": 8.8,
+          "cumulativeKmCalculated": 45.5,
+          "segmentGainM": 172,
+          "segmentLossM": 208,
+          "cutoffOriginal": "17:00",
+          "cutoffLocal2027": "2027-04-24T17:00:00+08:00"
+        },
+        {
+          "stationCode": "W2",
+          "nameOriginal": "环海路观景台",
+          "segmentKm": 4.8,
+          "cumulativeKmCalculated": 50.3,
+          "segmentGainM": 125,
+          "segmentLossM": 101,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 8.2,
+          "cumulativeKmCalculated": 58.5,
+          "segmentGainM": 106,
+          "segmentLossM": 138,
+          "cutoffOriginal": "20:00",
+          "cutoffLocal2027": "2027-04-24T20:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 58.5,
+      "totalGainM": 1690,
+      "totalLossMCalculated": 1690
+    },
+    {
+      "groupLabelAndEvidence": "灰鲸·55K｜F10/F11",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP7",
+          "nameOriginal": "抱山泉",
+          "segmentKm": 9.4,
+          "cumulativeKmCalculated": 9.4,
+          "segmentGainM": 356,
+          "segmentLossM": 240,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP8",
+          "nameOriginal": "仙姑顶景区",
+          "segmentKm": 10.4,
+          "cumulativeKmCalculated": 19.8,
+          "segmentGainM": 646,
+          "segmentLossM": 647,
+          "cutoffOriginal": "02:00(+1)",
+          "cutoffLocal2027": "2027-04-25T02:00:00+08:00"
+        },
+        {
+          "stationCode": "CP9",
+          "nameOriginal": "天之谷",
+          "segmentKm": 7.2,
+          "cumulativeKmCalculated": 27.0,
+          "segmentGainM": 437,
+          "segmentLossM": 486,
+          "cutoffOriginal": "04:00(+1)",
+          "cutoffLocal2027": "2027-04-25T04:00:00+08:00"
+        },
+        {
+          "stationCode": "CP14",
+          "nameOriginal": "乡村会客厅",
+          "segmentKm": 6.9,
+          "cumulativeKmCalculated": 33.9,
+          "segmentGainM": 474,
+          "segmentLossM": 502,
+          "cutoffOriginal": "07:00(+1)",
+          "cutoffLocal2027": "2027-04-25T07:00:00+08:00"
+        },
+        {
+          "stationCode": "CP15",
+          "nameOriginal": "华田体育公园",
+          "segmentKm": 8.1,
+          "cumulativeKmCalculated": 42.0,
+          "segmentGainM": 316,
+          "segmentLossM": 295,
+          "cutoffOriginal": "09:00(+1)",
+          "cutoffLocal2027": "2027-04-25T09:00:00+08:00"
+        },
+        {
+          "stationCode": "W4",
+          "nameOriginal": "佛顶",
+          "segmentKm": 5.0,
+          "cumulativeKmCalculated": 47.0,
+          "segmentGainM": 484,
+          "segmentLossM": 193,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "W5",
+          "nameOriginal": "同德路",
+          "segmentKm": 4.4,
+          "cumulativeKmCalculated": 51.4,
+          "segmentGainM": 127,
+          "segmentLossM": 425,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 4.9,
+          "cumulativeKmCalculated": 56.3,
+          "segmentGainM": 61,
+          "segmentLossM": 112,
+          "cutoffOriginal": "13:00(+1)",
+          "cutoffLocal2027": "2027-04-25T13:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 56.3,
+      "totalGainM": 2901,
+      "totalLossMCalculated": 2900
+    },
+    {
+      "groupLabelAndEvidence": "领航鲸·45K｜F12/F13",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP2",
+          "nameOriginal": "太极八卦塔",
+          "segmentKm": 7.3,
+          "cumulativeKmCalculated": 7.3,
+          "segmentGainM": 259,
+          "segmentLossM": 183,
+          "cutoffOriginal": "6:30",
+          "cutoffLocal2027": "2027-04-24T06:30:00+08:00"
+        },
+        {
+          "stationCode": "CP3",
+          "nameOriginal": "喂海公园",
+          "segmentKm": 9.0,
+          "cumulativeKmCalculated": 16.3,
+          "segmentGainM": 415,
+          "segmentLossM": 435,
+          "cutoffOriginal": "9:00",
+          "cutoffLocal2027": "2027-04-24T09:00:00+08:00"
+        },
+        {
+          "stationCode": "W1",
+          "nameOriginal": "山海间",
+          "segmentKm": 3.4,
+          "cumulativeKmCalculated": 19.7,
+          "segmentGainM": 96,
+          "segmentLossM": 105,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP4",
+          "nameOriginal": "猫头山",
+          "segmentKm": 4.1,
+          "cumulativeKmCalculated": 23.8,
+          "segmentGainM": 75,
+          "segmentLossM": 78,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP5",
+          "nameOriginal": "合庆",
+          "segmentKm": 8.8,
+          "cumulativeKmCalculated": 32.6,
+          "segmentGainM": 172,
+          "segmentLossM": 208,
+          "cutoffOriginal": "12:00",
+          "cutoffLocal2027": "2027-04-24T12:00:00+08:00"
+        },
+        {
+          "stationCode": "W2",
+          "nameOriginal": "环海路观景台",
+          "segmentKm": 4.8,
+          "cumulativeKmCalculated": 37.4,
+          "segmentGainM": 125,
+          "segmentLossM": 101,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 8.2,
+          "cumulativeKmCalculated": 45.6,
+          "segmentGainM": 106,
+          "segmentLossM": 138,
+          "cutoffOriginal": "15:00",
+          "cutoffLocal2027": "2027-04-24T15:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 45.6,
+      "totalGainM": 1248,
+      "totalLossMCalculated": 1248
+    },
+    {
+      "groupLabelAndEvidence": "虎鲸·35K夜｜F14/F16",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP7",
+          "nameOriginal": "抱山泉",
+          "segmentKm": 9.4,
+          "cumulativeKmCalculated": 9.4,
+          "segmentGainM": 356,
+          "segmentLossM": 240,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP14",
+          "nameOriginal": "乡村会客厅",
+          "segmentKm": 3.7,
+          "cumulativeKmCalculated": 13.1,
+          "segmentGainM": 173,
+          "segmentLossM": 251,
+          "cutoffOriginal": "3:00",
+          "cutoffLocal2027": "2027-04-25T03:00:00+08:00"
+        },
+        {
+          "stationCode": "CP15",
+          "nameOriginal": "华田体育公园",
+          "segmentKm": 8.1,
+          "cumulativeKmCalculated": 21.2,
+          "segmentGainM": 316,
+          "segmentLossM": 295,
+          "cutoffOriginal": "5:00",
+          "cutoffLocal2027": "2027-04-25T05:00:00+08:00"
+        },
+        {
+          "stationCode": "W4",
+          "nameOriginal": "佛顶",
+          "segmentKm": 5.0,
+          "cumulativeKmCalculated": 26.2,
+          "segmentGainM": 484,
+          "segmentLossM": 193,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "W5",
+          "nameOriginal": "同德路",
+          "segmentKm": 4.4,
+          "cumulativeKmCalculated": 30.6,
+          "segmentGainM": 127,
+          "segmentLossM": 425,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 4.9,
+          "cumulativeKmCalculated": 35.5,
+          "segmentGainM": 61,
+          "segmentLossM": 112,
+          "cutoffOriginal": "9:00",
+          "cutoffLocal2027": "2027-04-25T09:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 35.5,
+      "totalGainM": 1517,
+      "totalLossMCalculated": 1516
+    },
+    {
+      "groupLabelAndEvidence": "虎鲸·35K日｜F14/F15",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP7",
+          "nameOriginal": "抱山泉",
+          "segmentKm": 9.4,
+          "cumulativeKmCalculated": 9.4,
+          "segmentGainM": 356,
+          "segmentLossM": 240,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP14",
+          "nameOriginal": "乡村会客厅",
+          "segmentKm": 3.7,
+          "cumulativeKmCalculated": 13.1,
+          "segmentGainM": 173,
+          "segmentLossM": 251,
+          "cutoffOriginal": "9:00",
+          "cutoffLocal2027": "2027-04-25T09:00:00+08:00"
+        },
+        {
+          "stationCode": "CP15",
+          "nameOriginal": "华田体育公园",
+          "segmentKm": 8.1,
+          "cumulativeKmCalculated": 21.2,
+          "segmentGainM": 316,
+          "segmentLossM": 295,
+          "cutoffOriginal": "11:00",
+          "cutoffLocal2027": "2027-04-25T11:00:00+08:00"
+        },
+        {
+          "stationCode": "W4",
+          "nameOriginal": "佛顶",
+          "segmentKm": 5.0,
+          "cumulativeKmCalculated": 26.2,
+          "segmentGainM": 484,
+          "segmentLossM": 193,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "W5",
+          "nameOriginal": "同德路",
+          "segmentKm": 4.4,
+          "cumulativeKmCalculated": 30.6,
+          "segmentGainM": 127,
+          "segmentLossM": 425,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 4.9,
+          "cumulativeKmCalculated": 35.5,
+          "segmentGainM": 61,
+          "segmentLossM": 112,
+          "cutoffOriginal": "15:00",
+          "cutoffLocal2027": "2027-04-25T15:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 35.5,
+      "totalGainM": 1517,
+      "totalLossMCalculated": 1516
+    },
+    {
+      "groupLabelAndEvidence": "白鲸·20K｜F17/F18",
+      "points": [
+        {
+          "stationCode": "START",
+          "nameOriginal": "起点（至海港湾）",
+          "segmentKm": 0.0,
+          "cumulativeKmCalculated": 0.0,
+          "segmentGainM": 0,
+          "segmentLossM": 0,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "CP7",
+          "nameOriginal": "抱山泉",
+          "segmentKm": 9.4,
+          "cumulativeKmCalculated": 9.4,
+          "segmentGainM": 356,
+          "segmentLossM": 240,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "W5",
+          "nameOriginal": "同德路",
+          "segmentKm": 5.2,
+          "cumulativeKmCalculated": 14.6,
+          "segmentGainM": 338,
+          "segmentLossM": 402,
+          "cutoffOriginal": "/",
+          "cutoffLocal2027": null
+        },
+        {
+          "stationCode": "FINISH",
+          "nameOriginal": "终点（至海港湾）",
+          "segmentKm": 4.9,
+          "cumulativeKmCalculated": 19.5,
+          "segmentGainM": 61,
+          "segmentLossM": 112,
+          "cutoffOriginal": "11:00",
+          "cutoffLocal2027": "2027-04-25T11:00:00+08:00"
+        }
+      ],
+      "totalSegmentKm": 19.5,
+      "totalGainM": 755,
+      "totalLossMCalculated": 754
+    }
+  ]
+}

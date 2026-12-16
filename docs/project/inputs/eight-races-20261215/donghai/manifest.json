@@ -1,0 +1,108 @@
+{
+  "slug": "donghai",
+  "raceName": "可隆东海云顶跑山赛",
+  "finalDocument": "donghai/FINAL_DONGHAI_2027_20261215.md",
+  "researchDocument": "donghai/RaceNext_2027_Donghai_Yunding_Research_V1_20261215.md",
+  "nominalDistancesKm": [
+    40,
+    30,
+    15
+  ],
+  "categoryTargetCount": 3,
+  "factsGateNotes": "40/30双人/15，不用32；40K两枪07:00/07:10、统一17:10关门不能推出首枪个人10h10min。450组=900人，不重复建性别组。40/30双林村至星海小学，15星海小学环线。直通/优先抽签不是免费或保证中签，按官方规则核验；不改秋季宁海旧Edition。2027新KV替换旧2026图。",
+  "guideSha256": "daedd29dc3b602b3bd0ba08bfa22db11620854e96ac21a3ed07bced669f1e948",
+  "image": {
+    "file": "donghai/original.webp",
+    "originalFilename": "2027 可隆东海云顶跑山赛 cover&hero(1).webp",
+    "width": 2048,
+    "height": 1143,
+    "bytes": 193356,
+    "sha256": "aee335a0603c3a058f6e82eca6ab6570f4e8f1c3d754bab012eb03260fcabebc",
+    "visibleEditionYear": "2027",
+    "sourceType": "human_provided",
+    "sourcePageUrl": null,
+    "usageRightsStatus": "unverified",
+    "selectedRole": [
+      "cover",
+      "hero"
+    ],
+    "risk": "新图明确2027和03/20–21，接近16:9；右上标题、左侧日期、插画；旧2026图禁止使用。"
+  },
+  "hotels": [
+    {
+      "rankOriginal": 1,
+      "hotelName": "宁海双林3号农家乐",
+      "hotelId": "1003980",
+      "recommendationTitle": "住在40K与30K起跑村",
+      "reason": "农家乐位于双林村，与云顶40、双龙30的起跑区域在同一个村。适合希望赛前住在出发地附近、结伴参赛的跑者，完赛后需安排从城区返回村里的交通。",
+      "gateStatus": "READY_FOR_GATE_REVIEW",
+      "reviewNote": "保留｜同村；历史参赛评论未能确认就是东海云顶，删除同赛暗示；小体量/经营及返程须注意。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=1003980&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315208008&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/1003980.html"
+    },
+    {
+      "rankOriginal": 2,
+      "hotelName": "EZ逸宿酒店（宁海桥头胡市场店）",
+      "hotelId": "119243016",
+      "recommendationTitle": "桥头胡片区的酒店备选",
+      "reason": "酒店位于桥头胡街道九都路，有停车设施与常规酒店房型。适合已经安排车辆前往双林村、希望赛前住在桥头胡片区的40K及30K跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜同街道非步行可达，须核车辆路线及早枪到场。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=119243016&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315262950&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/119243016.html"
+    },
+    {
+      "rankOriginal": 3,
+      "hotelName": "宁海星悦城酒店",
+      "hotelId": "56449298",
+      "recommendationTitle": "城区商圈的住宿选择",
+      "reason": "酒店靠近西子国际商圈，周边餐饮选择较多。适合杜鹃15选手在城区住宿，或已经安排好前往双林村交通、计划完赛后回城区休息的长距离跑者。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜星海小学具体路线未核；参赛点评未指明本场，删除引用。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=56449298&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315281500&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/56449298.html"
+    },
+    {
+      "rankOriginal": 4,
+      "hotelName": "宁海世贸中心大酒店",
+      "hotelId": "1302028",
+      "recommendationTitle": "桃源中路的城区酒店备选",
+      "reason": "酒店位于桃源中路，与星海小学公开地址所在道路一致。适合杜鹃15跑者优先比较城区住宿，也可作为已安排赛晨车辆的30K和40K选手的备选。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件审核｜学校采购公告地址桃源中路218号，酒店161号；不等同实际赛日入口，优先补证15K路径，长组另核赛晨。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=1302028&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315316437&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/1302028.html"
+    },
+    {
+      "rankOriginal": 5,
+      "hotelName": "宁海西子国际大酒店",
+      "hotelId": "14221815",
+      "recommendationTitle": "家人同行与完赛后休整",
+      "reason": "酒店位于城区外环东路，靠近西子国际商圈和正学公园。适合与家人同行、计划比赛结束后继续在城区休息的跑者；参加40K或30K需提前安排前往双林村的交通。",
+      "gateStatus": "HOLD_CONDITIONAL",
+      "reviewNote": "条件 HOLD｜学校路线及长组赛晨交通；与星悦城重复时以更强参赛价值优先。",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=14221815&inday=2026-12-17&outday=2026-12-18&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1797315344727&sct=open_platform"
+      },
+      "actionKind": "hotel_detail",
+      "hotelEvidenceUrl": "https://hotels.ctrip.com/hotels/14221815.html"
+    }
+  ]
+}

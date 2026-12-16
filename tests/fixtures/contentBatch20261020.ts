@@ -10,5 +10,15 @@ export const outopiaEditionId = "outopia-mogan-cloud-flower-trail-2027";
 export const huangshanEditionId = "huangshan-huizhou-ancient-city-trail-2027";
 export const renshouEditionId = "meishan-renshou-half-marathon-2027";
 export const dalianEditionId = "dalian-100-2027";
-export const expectedPublicEditionIds = [...existingTwelveEditionIds, ...newPublicEditionIds, ...november2027EditionIds, outopiaEditionId, huangshanEditionId, renshouEditionId, dalianEditionId];
+export const decemberEditionIds = [
+  "wuxi-marathon-2027",
+  "tnf100-emeishan-trail-2027",
+  "outopia-baofujiao-trail-2027",
+  "wenling-golden-coast-trail-2027",
+  "tengchong-gaoligong-ultra-2027",
+  "weihai-100-2027",
+  "wuhan-marathon-2027",
+  "donghai-yunding-trail-race-2027"
+];
+export const expectedPublicEditionIds = [...existingTwelveEditionIds, ...newPublicEditionIds, ...november2027EditionIds, outopiaEditionId, huangshanEditionId, renshouEditionId, dalianEditionId, ...decemberEditionIds];
 export const expectedCanonicalEditionIds = expectedPublicEditionIds;
