@@ -18,10 +18,13 @@ const pending = JSON.parse(
   await readFile("data/pending/race-update-pending.json", "utf8"),
 );
 assertPendingChangeStore(pending);
+// Compare both revisions at one instant, even across a registration boundary.
+const now = Date.now();
 const after = buildCanonicalReleaseManifest(
   JSON.parse(await readFile("data/canonical/race-graph-v1.json", "utf8")),
   registry,
   head,
+  now,
 );
 const previous = JSON.parse(
   execFileSync("git", ["show", `${base}:data/canonical/race-graph-v1.json`], {
@@ -29,7 +32,7 @@ const previous = JSON.parse(
     maxBuffer: 32 * 1024 * 1024,
   }),
 );
-const before = buildCanonicalReleaseManifest(previous, registry, base);
+const before = buildCanonicalReleaseManifest(previous, registry, base, now);
 const changed = after.publicHash !== before.publicHash;
 await mkdir("artifacts/release", { recursive: true });
 await writeFile(
