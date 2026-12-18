@@ -499,3 +499,17 @@ function categoryStart(detail: ReturnType<typeof createRaceDetailViewModel>, cat
   const category = detail.categories.find((item) => item.categoryId === categoryId);
   return category?.executionFacts.find(({ key }) => key === "startAt" || key === "startTimes")?.value ?? null;
 }
+
+test("home and detail render the same server plan without overriding special facts", async () => {
+  const { formatRaceRegistration } = await import("../miniprogram/utils/racePresentation.ts");
+  for (const [registrationPlan, label] of [
+    ["window", "计划报名期内"], ["closed", "计划报名已截止"],
+    ["pre_window", "预报名期内"], ["pre_closed", "预报名期已过"],
+  ] as const) {
+    const race = { ...hk100, registrationStatus: "unknown" as const, registrationPlan };
+    equal(formatRaceRegistration(race), label);
+    equal(createRaceDetailViewModel(race).registrationDisplay, label);
+    equal(formatRaceRegistration({ ...race, registrationStatus: "lottery" }), "抽签中");
+    equal(createRaceDetailViewModel({ ...race, registrationStatus: "waiting_list" }).registrationDisplay, "候补中");
+  }
+});

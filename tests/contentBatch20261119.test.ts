@@ -201,13 +201,14 @@ test("Human-adjudicated rulebook facts publish six stable Categories while prese
   deepEqual(held.body.race.categories.map(c => c.name), ["DMG 100K", "CMG 65K", "MMG 50K"]);
 });
 
-test("current domestic registration maps to open while lottery eligibility and unknown fallback remain distinct", () => {
+test("domestic opening remains evidence, not perpetual event-wide availability", () => {
   const response = createPublicRaceDetailResult(graph, records[1].edition.editionId);
   equal(response.status, 200); if (response.status !== 200) return;
-  equal(response.body.race.registrationStatus, "registration_open");
+  equal(records[1].edition.registrationStatus, "registration_open");
+  equal(response.body.race.registrationStatus, "unknown");
   equal(response.body.race.registrationUrl, null);
   const view = createRaceDetailViewModel(response.body.race);
-  equal(view.registrationDisplay, "报名中"); ok(view.headerMetaDisplay.includes("报名中"));
+  equal(view.registrationDisplay, "报名信息待确认"); ok(!view.headerMetaDisplay.includes("报名中"));
   const entry = records[1].edition.governance.sources.at(-1)!;
   equal(entry.rawData?.registrationStatus, "registration_open");
   equal(entry.rawData?.observedDomesticStatus, "APPLYING");

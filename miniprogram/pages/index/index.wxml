@@ -59,7 +59,10 @@
         <view class="race-scrim"></view>
         <view class="race-content">
           <text class="race-name">{{item.name}}</text>
-          <text class="race-meta">{{item.meta}}</text>
+          <view class="race-meta">
+            <text class="race-meta__location">{{item.meta}}</text>
+            <text class="race-meta__status" wx:if="{{item.registrationDisplay}}"> · {{item.registrationDisplay}}</text>
+          </view>
         </view>
       </view>
     </view>

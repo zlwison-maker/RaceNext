@@ -118,7 +118,7 @@ test("public list and priority details expose approved launch values", () => {
 
   const expected = new Map([
     ["beijing-marathon-2026", ["registration_closed", "https://beijing-registration.mararun.com/?lang=en", "2026-10-18T07:30:00+08:00"]],
-    ["xiamen-marathon-2027", ["registration_open", "https://www.xmim.org/", "2027-01-10T07:00:00+08:00"]],
+    ["xiamen-marathon-2027", ["unknown", "https://www.xmim.org/", "2027-01-10T07:00:00+08:00"]],
     ["chongqing-marathon-2027", ["registration_closed", "https://www.cqmarathon.com/", "2027-01-10T08:00:00+08:00"]],
     ["ninghai-ultra-trail-2026", ["registration_closed", null, "2026-11-14T06:00:00+08:00"]],
     ["xian-marathon-2026", ["registration_closed", "https://xi-ma.com/", "2026-10-18T07:30:00+08:00"]],

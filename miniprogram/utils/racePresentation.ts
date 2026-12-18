@@ -1,4 +1,4 @@
-import type { RaceListItem } from "../types/races";
+import type { RaceListItem, RegistrationStatus } from "../types/races";
 
 type CalendarDate = {
   year: number;
@@ -37,6 +37,36 @@ export function sortUpcomingRaces(
       if (!rightDate) return -1;
       return leftDate.localeCompare(rightDate) || left.editionId.localeCompare(right.editionId);
     });
+}
+
+const planLabels = {
+  window: "计划报名期内",
+  closed: "计划报名已截止",
+  pre_window: "预报名期内",
+  pre_closed: "预报名期已过",
+} as const;
+
+export function formatRaceRegistration(race: RaceListItem): string | null {
+  if (race.registrationStatus === "unknown") {
+    if (race.registrationPlan && planLabels[race.registrationPlan]) return planLabels[race.registrationPlan];
+    if (race.editionId === "outopia-baofujiao-trail-2027") return null;
+  }
+  return formatRegistrationStatus(race.registrationStatus);
+}
+
+function formatRegistrationStatus(status: RegistrationStatus): string | null {
+  const labels: Partial<Record<RegistrationStatus, string>> = {
+    upcoming: "报名未开始",
+    registration_not_announced: "报名时间待公布",
+    registration_open: "报名中",
+    lottery: "抽签中",
+    waiting_list: "候补中",
+    registration_closed: "报名已结束",
+    race_finished: "赛事已结束",
+    cancelled: "赛事已取消",
+    unknown: "报名信息待确认",
+  };
+  return labels[status] ?? null;
 }
 
 export function formatRaceMeta(race: RaceListItem): string {

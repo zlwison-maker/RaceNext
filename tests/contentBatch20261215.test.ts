@@ -41,7 +41,7 @@ const manifest: { races: Candidate[] } = JSON.parse(read(`${input}/manifest.json
 const registry = await loadRaceSourceRegistry();
 const graph: RaceGraphSnapshot = JSON.parse(read("data/canonical/race-graph-v1.json").toString());
 function getRace(editionId: string) {
-  const result = createPublicRaceDetailResult(graph, editionId);
+  const result = createPublicRaceDetailResult(graph, editionId, Date.parse("2026-12-16T08:00:00Z"));
   equal(result.status, 200, editionId);
   if (result.status !== 200) throw new Error("Missing public race");
   return result.body.race;
@@ -319,7 +319,7 @@ test("only Baofujiao's unresolved status is omitted, without a trailing separato
   equal(vm.registrationDisplay, null);
   equal(vm.headerMetaDisplay, [vm.dateDisplay, vm.headerLocationDisplay].join(" · "));
   equal(createRaceDetailViewModel({ ...race, registrationStatus: "registration_closed" }).registrationDisplay, "报名已结束");
-  equal(createRaceDetailViewModel({ ...batch[0].race, registrationStatus: "unknown" }).registrationDisplay, "报名信息待确认");
+  equal(createRaceDetailViewModel({ ...batch[0].race, registrationPlan: undefined, registrationStatus: "unknown" }).registrationDisplay, "报名信息待确认");
 });
 
 test("detail image errors use the same edition Cover once, keeping share assets and older races intact", async () => {

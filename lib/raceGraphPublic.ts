@@ -1,3 +1,4 @@
+import { registrationDisplay } from "./registrationDisplay.ts";
 import {
   PUBLIC_RACE_GRAPH_SCHEMA_VERSION,
   type PublicRaceCategory,
@@ -22,7 +23,7 @@ type CanonicalGovernance = {
   verificationStatus?: string | null;
   internalFlags?: string[] | null;
   missingFields?: string[] | null;
-  fieldSources?: Record<string, { sourceType?: string | null; sourceName?: string | null }> | null;
+  fieldSources?: Record<string, { sourceType?: string | null; sourceName?: string | null; updatedAt?: string | null }> | null;
   mergeTrace?: Array<{
     field?: string | null;
     selectedSource?: string | null;
@@ -55,6 +56,9 @@ type CanonicalEdition = {
   city?: string | null;
   district?: string | null;
   venue?: string | null;
+  registrationOpenDate?: string | null;
+  registrationCloseDate?: string | null;
+  timezone?: string | null;
   registrationStatus: PublicRaceDetail["registrationStatus"];
   registrationUrl?: string | null;
   lifecycleStatus: string;
@@ -105,7 +109,7 @@ const INTERNAL_NON_PRODUCTION_FLAGS = new Set([
   "do_not_publish",
 ]);
 
-export function createPublicRaceListResult(input: unknown): PublicResult<PublicRaceListResponse> {
+export function createPublicRaceListResult(input: unknown, now = Date.now()): PublicResult<PublicRaceListResponse> {
   try {
     const snapshot = parseCanonicalSnapshot(input);
     return {
@@ -115,7 +119,7 @@ export function createPublicRaceListResult(input: unknown): PublicResult<PublicR
         dataUpdatedAt: getDataUpdatedAt(snapshot),
         races: snapshot.records
           .filter(isEditionPublishable)
-          .map(toPublicRaceDetail)
+          .map(record => toPublicRaceDetail(record, now))
           .map(({ categories: _categories, raceGuide: _raceGuide, raceStrategy: _raceStrategy, accommodationRecommendations: _accommodationRecommendations, ...race }) => race)
           .sort(compareRaceListItems),
       },
@@ -128,6 +132,7 @@ export function createPublicRaceListResult(input: unknown): PublicResult<PublicR
 export function createPublicRaceDetailResult(
   input: unknown,
   editionId: string,
+  now = Date.now(),
 ): PublicResult<PublicRaceDetailResponse> {
   try {
     const snapshot = parseCanonicalSnapshot(input);
@@ -150,7 +155,7 @@ export function createPublicRaceDetailResult(
       body: {
         schemaVersion: PUBLIC_RACE_GRAPH_SCHEMA_VERSION,
         dataUpdatedAt: getDataUpdatedAt(snapshot),
-        race: toPublicRaceDetail(record),
+        race: toPublicRaceDetail(record, now),
       },
     };
   } catch {
@@ -222,7 +227,7 @@ function isRaceGraphRecordShape(value: unknown): value is CanonicalRecord {
   return isObject(value) && isObject(value.event) && isObject(value.edition) && Array.isArray(value.categories);
 }
 
-function toPublicRaceDetail(record: CanonicalRecord): PublicRaceDetail {
+function toPublicRaceDetail(record: CanonicalRecord, now: number): PublicRaceDetail {
   const { event, edition } = record;
   const location: PublicRaceLocation = {
     country: edition.country,
@@ -249,7 +254,7 @@ function toPublicRaceDetail(record: CanonicalRecord): PublicRaceDetail {
     locationDisplay: formatLocationDisplay(location),
     coverImage: edition.coverImage ?? null,
     heroImage: edition.heroImage ?? null,
-    registrationStatus: edition.registrationStatus,
+    ...registrationDisplay(edition, now),
     registrationUrl: edition.registrationUrl ?? null,
     categories: record.categories
       .filter((category) => isCategoryPublishable(category, edition))

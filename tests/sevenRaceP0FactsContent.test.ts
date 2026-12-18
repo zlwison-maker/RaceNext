@@ -113,7 +113,8 @@ test("public list and all seven details preserve facts, hotels, Guides, team sem
     const detail = createPublicRaceDetailResult(graph, id); equal(detail.status, 200);
     if (detail.status === 200) {
       ok(detail.body.race.raceGuide); equal(detail.body.race.accommodationRecommendations.length, 5);
-      equal(detail.body.race.registrationStatus, get(id).edition.registrationStatus);
+      equal(detail.body.race.registrationStatus,
+        get(id).edition.registrationStatus === "registration_open" ? "unknown" : get(id).edition.registrationStatus);
       equal(detail.body.race.raceStrategy, null);
     }
   }
