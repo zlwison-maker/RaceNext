@@ -6,8 +6,9 @@ import type {
   PublicRaceStrategy,
   PublicAccommodationRecommendation,
   RaceType,
+  RegistrationStatus,
 } from "../types/races";
-import { formatRaceDate, formatRaceLocation, formatRaceRegistration } from "./racePresentation";
+import { formatRaceDate, formatRaceLocation } from "./racePresentation";
 
 export type RaceFactViewModel = {
   key: string;
@@ -114,7 +115,10 @@ export function createRaceDetailViewModel(race: RaceDetailPresentationInput): Ra
   const dateDisplay = formatRaceDate(race.raceDate, race.endDate);
   const locationDisplay = formatRaceLocation(race, true);
   const headerLocationDisplay = formatRaceLocation(race);
-  const registrationDisplay = formatRaceRegistration(race);
+  // The platform has closed, but the organizer has not confirmed a race-wide cutoff.
+  const registrationDisplay = race.editionId === "outopia-baofujiao-trail-2027" && race.registrationStatus === "unknown"
+    ? null
+    : formatRegistrationStatus(race.registrationStatus);
   const headerMetaDisplay = [dateDisplay, headerLocationDisplay, registrationDisplay]
     .filter((value): value is string => Boolean(value))
     .join(" · ");
@@ -376,6 +380,21 @@ function formatSequence(index: number): string {
 
 function isTrailRaceType(raceType: RaceType): boolean {
   return raceType === "trail" || raceType === "ultra_trail" || raceType === "utmb";
+}
+
+function formatRegistrationStatus(status: RegistrationStatus): string | null {
+  const labels: Partial<Record<RegistrationStatus, string>> = {
+    upcoming: "报名未开始",
+    registration_not_announced: "报名时间待公布",
+    registration_open: "报名中",
+    lottery: "抽签中",
+    waiting_list: "候补中",
+    registration_closed: "报名已结束",
+    race_finished: "赛事已结束",
+    cancelled: "赛事已取消",
+    unknown: "报名信息待确认",
+  };
+  return labels[status] ?? null;
 }
 
 function formatStartAt(value: string): string {

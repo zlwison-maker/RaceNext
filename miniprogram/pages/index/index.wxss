@@ -147,7 +147,6 @@
 }
 
 .race-meta {
-  display: flex;
   margin-top: 10rpx;
   overflow: hidden;
   color: rgba(255, 255, 255, 0.84);
@@ -156,14 +155,4 @@
   text-overflow: ellipsis;
   text-shadow: 0 1rpx 5rpx rgba(0, 0, 0, 0.18);
   white-space: nowrap;
-}
-
-.race-meta__location {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.race-meta__status {
-  flex-shrink: 0;
 }

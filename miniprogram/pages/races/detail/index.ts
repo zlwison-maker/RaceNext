@@ -121,16 +121,6 @@ Page<DetailPageData, DetailPageCustom>({
     this.loadDetail();
   },
 
-  onShow() {
-    if (this.data.loadState !== "success") return;
-    getRace(this.editionId).then(({ race }) => {
-      const { registrationDisplay, headerMetaDisplay } = createRaceDetailViewModel(race);
-      if (this.data.detail && this.data.detail.registrationDisplay !== registrationDisplay) {
-        this.setData({ "detail.registrationDisplay": registrationDisplay, "detail.headerMetaDisplay": headerMetaDisplay });
-      }
-    }).catch(() => { /* Keep the selected category and last known display when offline. */ });
-  },
-
   onHide() {
     this.clearShareActionRestoreTimer();
     this.updateShareActionVisibility(true);

@@ -46,7 +46,7 @@
 
 ### Release Handoff
 
-- [报名展示实施与验收](REGISTRATION_DISPLAY_HANDOFF_20261218.md) · [33 场报名审计](REGISTRATION_AUDIT_20261218.md) · [事实与读取时展示规则](RACENEXT_DATA_SYSTEM_V1.md#报名事实与读取时展示)。2026-12-18，待审核，未发布。
+- [报名展示服务端调整与验收](REGISTRATION_DISPLAY_HANDOFF_20261218.md) · [33 场报名审计](REGISTRATION_AUDIT_20261218.md) · [事实与读取时展示规则](RACENEXT_DATA_SYSTEM_V1.md#报名事实与读取时展示)。2026-12-18，待审核，未发布。
 
 14. [微信小程序 1.0.1 Release Handoff](MINIPROGRAM_RELEASE_1_0_1_HANDOFF.md) — **RELEASED / HUMAN CONFIRMED 2026-10-14**
 15. [PR #55 Production Release Closeout（含 PR #56 安全发布）](TWO_RACE_INTEGRATION_20261119.md#production-release-closeout2026-11-20) — **`RELEASE_PASS` / `SECURITY_PRODUCTION_PASS` / HUMAN DEVICE QA PASS，2026-11-20**

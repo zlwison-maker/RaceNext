@@ -254,7 +254,7 @@ function toPublicRaceDetail(record: CanonicalRecord, now: number): PublicRaceDet
     locationDisplay: formatLocationDisplay(location),
     coverImage: edition.coverImage ?? null,
     heroImage: edition.heroImage ?? null,
-    ...registrationDisplay(edition, now),
+    registrationStatus: registrationDisplay(edition, now),
     registrationUrl: edition.registrationUrl ?? null,
     categories: record.categories
       .filter((category) => isCategoryPublishable(category, edition))

@@ -1,5 +1,4 @@
 import type { RegistrationStatus, SourceRecord } from "../types/event.ts";
-import type { RaceListItem } from "../types/publicRaceGraph.ts";
 
 type Edition = {
   editionId: string;
@@ -19,18 +18,14 @@ type Edition = {
     sources: SourceRecord[];
   };
 };
-type Display = Pick<RaceListItem, "registrationStatus" | "registrationPlan">;
 type Boundary = { day: string; instant: number | null };
 type Field = "registrationOpenDate" | "registrationCloseDate";
-const uncertain: Display = { registrationStatus: "unknown" };
 
 // Only scope exceptions, never replacement dates. See the Edition audit in docs/project.
 // A partner's own checkout deadline is NOT an Edition window.
-const preRegistration = new Set([
-  "xiamen-marathon-2027", "guangzhou-100-2027", "hengqin-marathon-2026",
-  "meishan-renshou-half-marathon-2027", "wuxi-marathon-2027",
-  "tnf100-emeishan-trail-2027", "tengchong-gaoligong-ultra-2027", "wuhan-marathon-2027",
-]);
+// A conditional supplementary application is possible after the first draw.
+// Its availability cannot be inferred from the first window's end.
+const conditionalSupplement = new Set(["tengchong-gaoligong-ultra-2027"]);
 const reviewedScheduleSources = new Set([
   "tnf100-emeishan-trail-2027-facts", "tnf100-emeishan-trail-2027-reference",
   "tengchong-gaoligong-ultra-2027-facts", "wuhan-marathon-2027-reference",
@@ -92,51 +87,74 @@ function trusted(e: Edition, field: Field): boolean {
 function officialOpening(e: Edition, zone: string, now: number): { day: string; instant: number } | null {
   const binding = e.governance.fieldSources?.registrationStatus;
   if (e.registrationStatus !== "registration_open" || binding?.sourceType !== "official") return null;
-  const source = e.governance.sources.find(s => s.sourceType === "official" &&
-    s.sourceName === binding.sourceName && matches(e, s, "registrationStatus"));
-  const observed = source?.rawData?.fetchedAt;
-  if (typeof observed !== "string" || !binding.updatedAt) return null;
-  const stamp = parse(observed, zone);
-  const reviewed = parse(binding.updatedAt, zone);
-  return stamp?.instant != null && reviewed?.instant != null && stamp.instant <= reviewed.instant &&
-    reviewed.instant <= now ? { day: stamp.day, instant: stamp.instant } : null;
+  const reviewed = binding.updatedAt && parse(binding.updatedAt, zone);
+  if (!reviewed || reviewed.instant == null || reviewed.instant > now) return null;
+  let latest: { day: string; instant: number } | null = null;
+  for (const source of e.governance.sources) {
+    if (source.sourceType !== "official" || source.sourceName !== binding.sourceName ||
+      !matches(e, source, "registrationStatus")) continue;
+    const observed = source.rawData?.fetchedAt;
+    const stamp = typeof observed === "string" && parse(observed, zone);
+    if (stamp && stamp.instant != null && stamp.instant <= reviewed.instant &&
+      (!latest || stamp.instant > latest.instant)) {
+      latest = { day: stamp.day, instant: stamp.instant };
+    }
+  }
+  return latest;
 }
 
-export function registrationDisplay(e: Edition, now: number): Display {
+export function registrationDisplay(e: Edition, now: number): RegistrationStatus {
   const status = e.registrationStatus;
   if (["cancelled", "race_finished", "registration_closed", "lottery", "waiting_list"].includes(status)) {
-    return { registrationStatus: status };
+    return status;
   }
   const zone = e.timezone;
-  if (!zone || !Number.isFinite(now) || e.governance.verified === false || e.governance.verificationStatus !== "verified") return uncertain;
+  if (!zone || !Number.isFinite(now) || e.governance.verified === false || e.governance.verificationStatus !== "verified") return "unknown";
   let today: string;
-  try { today = localDay(now, zone); } catch { return uncertain; }
+  try { today = localDay(now, zone); } catch { return "unknown"; }
   const open = e.registrationOpenDate == null ? null : parse(e.registrationOpenDate, zone);
   const close = e.registrationCloseDate == null ? null : parse(e.registrationCloseDate, zone);
-  if ((e.registrationOpenDate != null && !open) || (e.registrationCloseDate != null && !close)) return uncertain;
+  if ((e.registrationOpenDate != null && !open) || (e.registrationCloseDate != null && !close)) return "unknown";
   if (open && close && (open.instant != null && close.instant != null
-    ? open.instant >= close.instant : open.day >= close.day)) return uncertain;
+    ? open.instant >= close.instant : open.day >= close.day)) return "unknown";
 
   const observation = officialOpening(e, zone, now);
-  // No persistence of a live-open claim past the local observation day.
   const current = observation?.day === today;
-  if (status === "registration_not_announced" && (open || close)) return uncertain;
-  if (segmented.has(e.editionId)) return uncertain;
-  if ((open && !trusted(e, "registrationOpenDate")) || (close && !trusted(e, "registrationCloseDate"))) return uncertain;
-  const pre = preRegistration.has(e.editionId);
   const before = open && (open.instant == null ? today < open.day : now < open.instant);
   const ended = close && (close.instant == null ? today > close.day : now >= close.instant);
+  if (status === "registration_not_announced") return open || close ? "unknown" : status;
+
+  // An accepted closure is handled above. Conflicting availability, channel sales
+  // and payment/waitlist evidence cannot independently establish an Edition status.
+  const conflict = e.governance.sources.some(({ rawData: raw, sourceType }) => {
+    if ((sourceType !== "official" && sourceType !== "registration_platform") ||
+      raw?.editionYear !== e.editionYear || (raw.editionId && raw.editionId !== e.editionId)) return false;
+    const contrary = raw.registrationAvailability === "sold_out" || raw.registrationAvailability === "closed" ||
+      raw.registrationStatus === "registration_closed" ||
+      (Array.isArray(raw.soldOutOnChannel) && raw.soldOutOnChannel.length > 0) ||
+      raw.registrationStage || raw.registrationPhases;
+    if (!contrary) return false;
+    // A demonstrably older observation must not block a later official reopening.
+    const stamp = typeof raw.fetchedAt === "string" ? parse(raw.fetchedAt, zone) : null;
+    return !observation || stamp?.instant == null || stamp.instant >= observation.instant;
+  });
+  if (conflict) return "unknown";
+  if (segmented.has(e.editionId)) return current ? "registration_open" : "unknown";
+  if ((open && !trusted(e, "registrationOpenDate")) || (close && !trusted(e, "registrationCloseDate"))) return "unknown";
+  if (before) return status === "registration_open" ? "unknown" : "upcoming";
+
+  // A newer organizer reopening beats the old deadline. Never return to that
+  // obsolete deadline when the unbounded observation goes stale.
   if (ended && close) {
     if (observation && (close.instant == null ? observation.day >= close.day : observation.instant >= close.instant)) {
-      return current && !pre ? { registrationStatus: status } : uncertain;
+      return current ? "registration_open" : "unknown";
     }
-    return { ...uncertain, registrationPlan: pre ? "pre_closed" : "closed" };
+    return conditionalSupplement.has(e.editionId) ? "unknown" : "registration_closed";
   }
-  if (current && !pre && !before) return { registrationStatus: status };
-  if (before) return status === "registration_open" ? uncertain : { registrationStatus: "upcoming" };
-  if ((open?.instant === null && today === open.day) || (close?.instant === null && today === close.day)) return uncertain;
-  if (open && close) return { ...uncertain, registrationPlan: pre ? "pre_window" : "window" };
-  if (!open && !close && status === "registration_not_announced") return { registrationStatus: status };
-  // An opening alone cannot prove remaining places or ongoing availability.
-  return uncertain;
+  if (current) return "registration_open";
+  if ((open?.instant === null && today === open.day) || (close?.instant === null && today === close.day)) return "unknown";
+
+  // Ordinary pre-registration also accepts applications. An opening alone
+  // cannot prove an ongoing window, nor does an open window guarantee a place.
+  return open && close ? "registration_open" : "unknown";
 }

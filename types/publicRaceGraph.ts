@@ -30,9 +30,7 @@ export type RaceListItem = {
   locationDisplay: string;
   coverImage: string | null;
   heroImage: string | null;
-  /** Legacy clients must never interpret a time-only inference as live availability. */
   registrationStatus: RegistrationStatus;
-  registrationPlan?: "window" | "closed" | "pre_window" | "pre_closed";
   registrationUrl: string | null;
 };
 

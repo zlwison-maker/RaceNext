@@ -319,7 +319,7 @@ test("only Baofujiao's unresolved status is omitted, without a trailing separato
   equal(vm.registrationDisplay, null);
   equal(vm.headerMetaDisplay, [vm.dateDisplay, vm.headerLocationDisplay].join(" · "));
   equal(createRaceDetailViewModel({ ...race, registrationStatus: "registration_closed" }).registrationDisplay, "报名已结束");
-  equal(createRaceDetailViewModel({ ...batch[0].race, registrationPlan: undefined, registrationStatus: "unknown" }).registrationDisplay, "报名信息待确认");
+  equal(createRaceDetailViewModel({ ...batch[0].race, registrationStatus: "unknown" }).registrationDisplay, "报名信息待确认");
 });
 
 test("detail image errors use the same edition Cover once, keeping share assets and older races intact", async () => {

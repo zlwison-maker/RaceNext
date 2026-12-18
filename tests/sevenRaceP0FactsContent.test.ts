@@ -110,11 +110,12 @@ test("public list and all seven details preserve facts, hotels, Guides, team sem
   if (list.status === 200) equal(list.body.races.length, expectedPublicEditionIds.length);
   for (const id of targets) {
     equal(evaluatePrePublishFactGate(get(id), registry.editions.find(e => e.editionId === id)).publishable, true);
-    const detail = createPublicRaceDetailResult(graph, id); equal(detail.status, 200);
+    const detail = createPublicRaceDetailResult(graph, id, Date.parse("2026-12-18T09:00Z")); equal(detail.status, 200);
     if (detail.status === 200) {
       ok(detail.body.race.raceGuide); equal(detail.body.race.accommodationRecommendations.length, 5);
-      equal(detail.body.race.registrationStatus,
-        get(id).edition.registrationStatus === "registration_open" ? "unknown" : get(id).edition.registrationStatus);
+      const expectedStatus = id === "guangzhou-100-2027" ? "registration_closed"
+        : id === "panda-shudao-shan-2027" ? "unknown" : get(id).edition.registrationStatus;
+      equal(detail.body.race.registrationStatus, expectedStatus);
       equal(detail.body.race.raceStrategy, null);
     }
   }

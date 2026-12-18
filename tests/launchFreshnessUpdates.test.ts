@@ -108,7 +108,8 @@ test("new official Registry sources are edition-scoped and non-primary", () => {
 });
 
 test("public list and priority details expose approved launch values", () => {
-  const list = createPublicRaceListResult(canonical);
+  const now = Date.parse("2026-12-18T09:00Z");
+  const list = createPublicRaceListResult(canonical, now);
   equal(list.status, 200);
   if (list.status !== 200) return;
   equal(list.body.races.length, expectedPublicEditionIds.length);
@@ -118,7 +119,7 @@ test("public list and priority details expose approved launch values", () => {
 
   const expected = new Map([
     ["beijing-marathon-2026", ["registration_closed", "https://beijing-registration.mararun.com/?lang=en", "2026-10-18T07:30:00+08:00"]],
-    ["xiamen-marathon-2027", ["unknown", "https://www.xmim.org/", "2027-01-10T07:00:00+08:00"]],
+    ["xiamen-marathon-2027", ["registration_closed", "https://www.xmim.org/", "2027-01-10T07:00:00+08:00"]],
     ["chongqing-marathon-2027", ["registration_closed", "https://www.cqmarathon.com/", "2027-01-10T08:00:00+08:00"]],
     ["ninghai-ultra-trail-2026", ["registration_closed", null, "2026-11-14T06:00:00+08:00"]],
     ["xian-marathon-2026", ["registration_closed", "https://xi-ma.com/", "2026-10-18T07:30:00+08:00"]],
@@ -127,7 +128,7 @@ test("public list and priority details expose approved launch values", () => {
   ] as const);
 
   for (const [editionId, values] of expected) {
-    const detail = createPublicRaceDetailResult(canonical, editionId);
+    const detail = createPublicRaceDetailResult(canonical, editionId, now);
     equal(detail.status, 200, editionId);
     if (detail.status !== 200) continue;
     const primary = detail.body.race.categories.find(({ isPrimaryCategory }) => isPrimaryCategory)!;

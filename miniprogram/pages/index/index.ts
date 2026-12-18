@@ -3,7 +3,7 @@ import type { RaceListItem } from "../../types/races";
 import { getApiBaseUrl } from "../../utils/config";
 import { navigateToRaceDetail } from "../../utils/raceNavigation";
 import { createHomeShareConfig } from "../../utils/homeShare";
-import { formatRaceMeta, formatRaceRegistration, sortUpcomingRaces } from "../../utils/racePresentation";
+import { formatRaceMeta, sortUpcomingRaces } from "../../utils/racePresentation";
 import {
   ANALYTICS_VIEWPORT_THRESHOLD,
   createRaceAnalyticsData,
@@ -17,7 +17,6 @@ type RaceCardViewModel = {
   position: number;
   name: string;
   meta: string;
-  registrationDisplay: string | null;
   coverImage: string | null;
   imageFailed: boolean;
 };
@@ -70,22 +69,6 @@ Page<IndexPageData, IndexPageCustom>({
     }
     this.raceCardImpressionTracked.clear();
     this.loadRaces();
-  },
-
-  onShow() {
-    // onLoad already requested the first snapshot. Preserve scroll, impressions and images on return.
-    if (this.data.loadState !== "success") return;
-    getRaces().then(({ races }) => {
-      const byId = new Map(races.map(r => [r.editionId, formatRaceRegistration(r)]));
-      const changes: Record<string, string | null> = {};
-      this.data.races.forEach((card, index) => {
-        const label = byId.get(card.editionId);
-        if (label !== undefined && label !== card.registrationDisplay) {
-          changes[`races[${index}].registrationDisplay`] = label;
-        }
-      });
-      if (Object.keys(changes).length) this.setData(changes);
-    }).catch(() => { /* Keep the last successful snapshot when offline. */ });
   },
 
   onShareAppMessage() {
@@ -199,7 +182,6 @@ function toRaceCardViewModel(race: RaceListItem, index: number): RaceCardViewMod
     position: index + 1,
     name: race.name,
     meta: formatRaceMeta(race),
-    registrationDisplay: formatRaceRegistration(race),
     coverImage: resolveAssetUrl(race.coverImage),
     imageFailed: false,
   };
