@@ -1,4 +1,9 @@
 # RaceNext Project Context
+## 当前生产版本 · 2026-12-21
+
+生产服务端已部署 [PR #66](https://github.com/zlwison-maker/RaceNext/pull/66) 合并提交 `c8fb822`。公开 **33 场赛事、95 个组别**。动态报名状态已生效，34 个公网接口及微信正式版 1.0.1 真机验收通过。[发布结项与验收证据](PR66_PRODUCTION_RELEASE_CLOSEOUT_20261221.md)
+
+## 历史发布记录
 
 截至 2026-11-24，RaceNext 生产 Public API 已公开 **25 场赛事**。PR #60 合并并部署 `339f6f6a9d11c7b222632c6f3af6800939d0dc8d`，新增眉山仁寿半程马拉松和大连100。发布前 Human Final Device QA 及生产公网验收已通过，Human 于 2026-11-24 确认微信线上正式版验收通过，PR #60 发布验收已结项。[PR #60 Production Release Closeout](PR60_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) · [生产赛事列表](https://racenext.run/api/races)
 
@@ -46,7 +51,7 @@
 
 ### Release Handoff
 
-- [报名展示服务端调整与验收](REGISTRATION_DISPLAY_HANDOFF_20261218.md) · [33 场报名审计](REGISTRATION_AUDIT_20261218.md) · [事实与读取时展示规则](RACENEXT_DATA_SYSTEM_V1.md#报名事实与读取时展示)。2026-12-18，待审核，未发布。
+- [报名展示服务端调整与验收](REGISTRATION_DISPLAY_HANDOFF_20261218.md) · [33 场报名审计](REGISTRATION_AUDIT_20261218.md) · [事实与读取时展示规则](RACENEXT_DATA_SYSTEM_V1.md#报名事实与读取时展示)。2026-12-21，[PR #66 已发布并结项](PR66_PRODUCTION_RELEASE_CLOSEOUT_20261221.md)。
 
 14. [微信小程序 1.0.1 Release Handoff](MINIPROGRAM_RELEASE_1_0_1_HANDOFF.md) — **RELEASED / HUMAN CONFIRMED 2026-10-14**
 15. [PR #55 Production Release Closeout（含 PR #56 安全发布）](TWO_RACE_INTEGRATION_20261119.md#production-release-closeout2026-11-20) — **`RELEASE_PASS` / `SECURITY_PRODUCTION_PASS` / HUMAN DEVICE QA PASS，2026-11-20**
