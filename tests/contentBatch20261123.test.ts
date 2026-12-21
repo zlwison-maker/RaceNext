@@ -126,7 +126,8 @@ test("Outopia exposes each official wave, retains channel-level 16K sellout evid
   deepEqual(race.categories.map(c => c.startTimes), expectedTimes);
   deepEqual(race.categories.map(c => [c.distanceKm, c.elevationGain, c.cutoffTimeHours]), [[41, 2814, 12], [31, 2010, 9.5], [16, 1099, 5.5]]);
   equal(race.raceDate, "2027-03-28");
-  equal(race.registrationStatus, "registration_open");
+  equal(outopia.edition.registrationStatus, "registration_open");
+  equal(race.registrationStatus, "unknown");
   equal(race.raceStrategy, null);
   ok(race.categories.every(c => c.startAt === null && c.startLocation === "郡安里" && c.finishLocation === "郡安里" && c.coursePoints === null));
   const short = race.categories[2];
@@ -134,7 +135,7 @@ test("Outopia exposes each official wave, retains channel-level 16K sellout evid
   equal(outopia.categories[2].governance.sources[0].rawData?.registrationAvailability, "sold_out_on_partner_channel");
   equal(outopia.categories[2].governance.sources[0].rawData?.unsupportedEarlierStart, "10:00");
   let view = createRaceDetailViewModel(race);
-  equal(view.registrationDisplay, "报名中");
+  equal(view.registrationDisplay, "报名信息待确认");
   equal(view.showCategorySelector, true);
   equal(view.showRaceStrategy, false);
   const share = createRaceShareConfig(view);
