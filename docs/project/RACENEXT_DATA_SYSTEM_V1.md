@@ -411,7 +411,7 @@ RaceNext 微信小程序已上线；报名状态 Hotfix 与图片优化已上线
 
 ### 报名事实与读取时展示
 
-2026-12-18 Human Review。Edition 的 registrationStatus、registrationOpenDate 和 registrationCloseDate 仍保存已审核事实。Public API 在读取时统一计算普通跑者能否提交新申请，仅返回原有 registrationStatus 枚举。时间经过可影响展示及已有 Verification Alert，不写回 Canonical，不创建官方证据或触发 Apply。Auto Apply OFF。
+2026-12-18 Human Review，2026-12-21 [服务端上线并通过正式版真机验收](PR66_PRODUCTION_RELEASE_CLOSEOUT_20261221.md)。Edition 的 registrationStatus、registrationOpenDate 和 registrationCloseDate 仍保存已审核事实。Public API 在读取时统一计算普通跑者能否提交新申请，仅返回原有 registrationStatus 枚举。时间经过可影响展示及已有 Verification Alert，不写回 Canonical，不创建官方证据或触发 Apply。Auto Apply OFF。
 
 - 当届、字段绑定、时间与适用范围均可靠且无相反证据时，普通报名和可提交申请的预报名均可显示报名中，无须每日重新声明。报名中不承诺余位。只有开始时间不能无限延长开放状态。普通申请有明确截止且无未决后续阶段时才映射为报名已结束。
 - 明确关闭、取消、完赛、抽签及候补优先。延期按新核准时间处理。明确重开优先于旧截止。没有新截止时，直接开放观察仅支持观察当地日，过后不回退到已失效的旧截止。已有报满、关闭或渠道冲突时不能仅靠时间判开放。分组、补录、候补及缴费分别核实，阶段无法判断时返回 unknown。

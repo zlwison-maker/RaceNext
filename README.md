@@ -3,6 +3,11 @@
 帮跑者找到最适合的下一场比赛。
 
 ## Current Status
+### 当前生产版本 · 2026-12-21
+
+[PR #66 服务端发布及真机验收已结项](docs/project/PR66_PRODUCTION_RELEASE_CLOSEOUT_20261221.md)。[生产 API](https://racenext.run/api/races) 公开 **33 场赛事、95 个组别**。服务端按请求时间计算报名状态，微信正式版保持 1.0.1。
+
+### 历史发布
 
 截至 2026-11-24，生产 Public API 公开 **25 场赛事**。PR #60 新增眉山仁寿半马和大连100，服务端部署、公网验收及发布前真机验收均已通过。Human 已确认微信线上正式版验收通过，PR #60 发布验收已结项。[发布归档](docs/project/PR60_PRODUCTION_RELEASE_CLOSEOUT_20261124.md) · [生产赛事列表](https://racenext.run/api/races)
 
