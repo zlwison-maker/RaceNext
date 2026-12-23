@@ -3893,6 +3893,49 @@
       "reviewedAt": null,
       "reviewReason": null,
       "appliedAt": null
+    },
+    {
+      "changeId": "chg-9727c1dcedd6cbd610775d46",
+      "eventId": "hengqin-marathon",
+      "editionId": "hengqin-marathon-2026",
+      "categoryId": null,
+      "entityType": "Edition",
+      "field": "registrationUrl",
+      "currentValue": "https://hq-registration.mararun.com",
+      "candidateValue": "https://www.hengqinmarathon.com/index",
+      "sourceId": "hengqin-marathon-official-2026::announcement:3fbc60104ed21ab7c8e21c80",
+      "sourceUrl": "https://www.hengqinmarathon.com/index",
+      "evidenceText": "报名",
+      "evidenceLocator": "text:51-53; untrustedDocumentText",
+      "confidence": 0.9,
+      "fetchedAt": "2026-12-23T06:18:19.543Z",
+      "contentHash": "bc82bc30ed53d3f1974f6f6e6e1ef663affa8eabebdb988b88c6d16035b53136",
+      "extractionMethod": "aliyun-qwen-structured-output",
+      "provider": "aliyun-model-studio",
+      "model": "qwen3.8-flash",
+      "promptVersion": "race-fact-extraction-v1.5",
+      "evidence": [
+        {
+          "sourceId": "hengqin-marathon-official-2026::announcement:3fbc60104ed21ab7c8e21c80",
+          "sourceUrl": "https://www.hengqinmarathon.com/index",
+          "evidenceText": "报名",
+          "evidenceLocator": "text:51-53; untrustedDocumentText",
+          "confidence": 0.9,
+          "fetchedAt": "2026-12-23T06:18:19.543Z",
+          "contentHash": "bc82bc30ed53d3f1974f6f6e6e1ef663affa8eabebdb988b88c6d16035b53136",
+          "extractionMethod": "aliyun-qwen-structured-output"
+        }
+      ],
+      "conflict": false,
+      "candidateOptions": [],
+      "applyBlocked": false,
+      "risk": "low",
+      "reason": "Validated low-risk change from an eligible, conflict-free source. Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
+      "status": "pending",
+      "createdAt": "2026-12-23T06:24:36.287Z",
+      "reviewedAt": null,
+      "reviewReason": null,
+      "appliedAt": null
     }
   ]
 }
