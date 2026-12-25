@@ -20,5 +20,5 @@ export const decemberEditionIds = [
   "wuhan-marathon-2027",
   "donghai-yunding-trail-race-2027"
 ];
-export const expectedPublicEditionIds = [...existingTwelveEditionIds, ...newPublicEditionIds, ...november2027EditionIds, outopiaEditionId, huangshanEditionId, renshouEditionId, dalianEditionId, ...decemberEditionIds];
+export const expectedPublicEditionIds = [...existingTwelveEditionIds, ...newPublicEditionIds, ...november2027EditionIds, outopiaEditionId, huangshanEditionId, renshouEditionId, dalianEditionId, ...decemberEditionIds, "huanglong-extreme-endurance-race-2027"];
 export const expectedCanonicalEditionIds = expectedPublicEditionIds;
