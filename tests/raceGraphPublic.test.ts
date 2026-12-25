@@ -60,6 +60,7 @@ test("public list returns only publishable canonical editions", () => {
     "ultra-trail-mogan-by-utmb-2027",
     "weihai-100-2027",
     "dalian-100-2027",
+    "huanglong-extreme-endurance-race-2027",
   ]);
   equal(result.body.races.length, expectedPublicEditionIds.length);
   ok(result.body.races.every(({ coverImage }) => Boolean(coverImage)));

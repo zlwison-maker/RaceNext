@@ -1,0 +1,337 @@
+{
+  "schemaNote": "Review handoff, not canonical schema. Map only supported existing fields. Final priority over historical V1.",
+  "researchDate": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "edition": {
+    "name": "2027 Outopia 第八届黄龙极限耐力赛",
+    "englishName": "2027 Huanglong Extreme Endurance Race",
+    "type": "trail",
+    "province": "四川省",
+    "prefecture": "阿坝藏族羌族自治州",
+    "county": "松潘县",
+    "startDate": "2027-06-24",
+    "endDate": "2027-06-27",
+    "competitionStartDate": "2027-06-25",
+    "venue": "松州古城北门",
+    "registration": {
+      "url": "https://reg.zuicool.com/22668",
+      "opensAt": "2026-12-25T10:00:00+08:00",
+      "observedChannelState": "open",
+      "observedDate": "2026-12-25",
+      "channelDeadline": "2026-12-31T23:59:59+08:00",
+      "allChannelDeadline": null,
+      "scope": "最酷渠道；发布前复验；不据一个渠道截止推导全渠道关闭"
+    }
+  },
+  "categories": [
+    {
+      "key": "15K",
+      "name": "古韵松潘15KM",
+      "date": "2027-06-26",
+      "nominalKm": 15,
+      "actualKm": 14.1,
+      "elevationGainM": 647,
+      "elevationLossM": 647,
+      "altitudeMinM": 2842,
+      "altitudeMaxM": 3489,
+      "start": "松州古城北门",
+      "finish": "松州古城北门",
+      "waves": [
+        {
+          "start": "09:00",
+          "cutoff": "13:00"
+        }
+      ],
+      "limitMinutes": 240,
+      "feeCny": 269,
+      "itraProposed": 0
+    },
+    {
+      "key": "30K",
+      "name": "茶路砺行30KM",
+      "date": "2027-06-26",
+      "nominalKm": 30,
+      "actualKm": 30.2,
+      "elevationGainM": 1439,
+      "elevationLossM": 1439,
+      "altitudeMinM": 2842,
+      "altitudeMaxM": 3904,
+      "start": "松州古城北门",
+      "finish": "松州古城北门",
+      "waves": [
+        {
+          "start": "07:30",
+          "cutoff": "16:30"
+        },
+        {
+          "start": "08:00",
+          "cutoff": "17:00"
+        }
+      ],
+      "limitMinutes": 540,
+      "feeCny": 549,
+      "itraProposed": 1
+    },
+    {
+      "key": "50K",
+      "name": "瑶池黄龙50KM",
+      "date": "2027-06-27",
+      "nominalKm": 50,
+      "actualKm": 49.2,
+      "elevationGainM": 2582,
+      "elevationLossM": 2920,
+      "altitudeMinM": 2842,
+      "altitudeMaxM": 4433,
+      "start": "黄龙景区游客中心",
+      "finish": "松州古城北门",
+      "waves": [
+        {
+          "start": "07:00",
+          "cutoff": "22:00"
+        },
+        {
+          "start": "07:30",
+          "cutoff": "22:30"
+        }
+      ],
+      "limitMinutes": 900,
+      "feeCny": 899,
+      "itraProposed": 2
+    }
+  ],
+  "stageOnly": [
+    {
+      "key": "T3-D1",
+      "name": "海映松州22KM",
+      "date": "2027-06-25",
+      "nominalKm": 22,
+      "actualKm": 21.8,
+      "elevationGainM": 923,
+      "elevationLossM": 1279,
+      "altitudeMinM": 2842,
+      "altitudeMaxM": 3800,
+      "start": "二道海游客中心",
+      "finish": "松州古城北门",
+      "waves": [
+        {
+          "start": "09:00",
+          "cutoff": "15:30"
+        }
+      ],
+      "limitMinutes": 390,
+      "feeCny": null,
+      "itraProposed": null
+    }
+  ],
+  "multiDayChallenges": [
+    {
+      "key": "T3",
+      "name": "黄龙三径 T3",
+      "stages": [
+        {
+          "day": 1,
+          "stage": "T3-D1",
+          "wave": 1
+        },
+        {
+          "day": 2,
+          "stage": "30K",
+          "wave": 2
+        },
+        {
+          "day": 3,
+          "stage": "50K",
+          "wave": 2
+        }
+      ],
+      "nominalKmSum": 102,
+      "actualKmSum": 101.2,
+      "elevationGainMSum": 4944,
+      "elevationLossMSum": 5638,
+      "feeCny": 1699,
+      "itraProposed": 3
+    },
+    {
+      "key": "T2",
+      "name": "黄龙双境 T2",
+      "platformAlias": "黄龙双径 T2",
+      "stages": [
+        {
+          "day": 1,
+          "stage": "30K",
+          "wave": 2
+        },
+        {
+          "day": 2,
+          "stage": "50K",
+          "wave": 2
+        }
+      ],
+      "nominalKmSum": 80,
+      "actualKmSum": 79.4,
+      "elevationGainMSum": 4021,
+      "elevationLossMSum": 4359,
+      "feeCny": 1299,
+      "itraProposed": 3
+    }
+  ],
+  "categoryPolicy": "Only the three single-day physical categories; five official registration options retained in guide and evidence. No new category for 22K, 80K, 102K. No schema extension.",
+  "hotels": [
+    {
+      "name": "松潘县太阳河国际大酒店",
+      "hotelId": 5381426,
+      "title": "主会场旁的常规酒店",
+      "description": "酒店位于松州古城北门旁，曾被列为2026年多日赛住宿套餐的酒店选项。适合希望把赛前领物、每日完赛后的休息以及多日赛摆渡集合安排在主会场附近的跑者。",
+      "addressResearch": "进安镇顺城北街1号",
+      "status": "READY_FOR_GATE_REVIEW",
+      "gate": "核对近期经营、卫生与设施评价；历史套餐不代表2027合作或套餐权益。",
+      "source": "https://hotels.ctrip.com/hotels/5381426.html",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=5381426&inday=2026-12-27&outday=2026-12-28&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798187762724&sct=open_platform"
+      }
+    },
+    {
+      "name": "松潘雲熙客栈（松州古城景区店）",
+      "hotelId": 107201136,
+      "title": "住在古城北门一侧",
+      "description": "客栈位于古城真武街，适合偏好古城小型客栈、希望将领物和短中距离比赛的日程集中在北门片区的跑者。客栈不提供早餐，比赛早晨请提前安排餐食。",
+      "addressResearch": "进安镇真武街37号",
+      "status": "READY_FOR_GATE_REVIEW",
+      "gate": "复核当前早餐政策、清晨出入；不承诺步行分钟数或安静。",
+      "source": "https://hotels.ctrip.com/hotels/107201136.html",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=107201136&inday=2026-12-27&outday=2026-12-28&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798187802938&sct=open_platform"
+      }
+    },
+    {
+      "name": "松州古城一号院·隐奢民宿",
+      "hotelId": 121946831,
+      "title": "参赛同时体验古城生活",
+      "description": "民宿位于松州古城北街文庙后巷，适合陪同家人一起来松潘、希望参赛之外也在古城停留的跑者。完赛回到古城后，无需再跨区返回黄龙景区住宿。",
+      "addressResearch": "进安镇AB地块北街文庙后巷43号",
+      "status": "READY_FOR_GATE_REVIEW",
+      "gate": "核实入住人年龄政策（研究时OTA为18–70岁）及当前经营；不承诺早餐时段或接站。",
+      "source": "https://hotels.ctrip.com/hotels/121946831.html",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=121946831&inday=2026-12-27&outday=2026-12-28&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798187825993&sct=open_platform"
+      }
+    },
+    {
+      "name": "朵兰达V酒店（阿坝松潘古城店）",
+      "hotelId": 131766174,
+      "title": "适合连续几天比赛的城区住宿",
+      "description": "酒店位于松潘城区金坑坝，设有洗衣房，适合参加 T2、T3、需要连续几天整理比赛衣物和装备的跑者。酒店不在北门主会场旁，赛晨及夜间完赛后应提前安排往返古城的交通。",
+      "addressResearch": "进安镇金坑坝284号",
+      "status": "READY_FOR_GATE_REVIEW",
+      "gate": "核实洗衣房及普通可达性；不把到古城地标距离当检录路径，不承诺赛日接送。",
+      "source": "https://hotels.ctrip.com/hotels/131766174.html",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?biz=1&id=131766174&inday=2026-12-25&outday=2026-12-26&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798187848229&sct=open_platform"
+      }
+    },
+    {
+      "name": "松潘云漫·山奢酒店（黄龙景区店）",
+      "hotelId": 134442840,
+      "title": "50K赛前景区住宿",
+      "description": "酒店位于黄龙乡大湾村，适合参加单日50K、计划于6月26日提前转场，并已安排赛晨前往黄龙景区起跑区、行李处理及完赛后在松州古城住宿的跑者。",
+      "addressResearch": "黄龙乡平松路大湾村26号",
+      "status": "CONDITIONAL_HOLD",
+      "gate": "当届06:00–06:30大湾村至黄龙景区免费摆渡限单日50K、坐满发车；须有可核验的酒店到上车点的清晨路线或替代交通，并说明比赛存包不等于全部行李转运。不得承诺酒店接送、直达检录或夜间返村。仅在独立 Gate 可证明该场景成立后公开，否则继续HOLD。",
+      "source": "https://hotels.ctrip.com/hotels/134442840.html",
+      "action": {
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=134442840&inday=2026-12-27&outday=2026-12-28&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798187877899&sct=open_platform"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/huanglong-2027-original.webp",
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "eb86ffdcdf479058eceb251e64ffff15711b21b52ec6462f53d9ff8f69d0a4f0",
+      "bytes": 133656
+    },
+    {
+      "path": "evidence/E01a_official_announcement.webp",
+      "size": [
+        1280,
+        1704
+      ],
+      "sha256": "75e3a04aff10a8e9aca6fe384df99d63aee3e991e988e68d2a5d934ebaf3e9e7",
+      "bytes": 248478
+    },
+    {
+      "path": "evidence/E01b_official_T3.webp",
+      "size": [
+        1176,
+        1334
+      ],
+      "sha256": "30c0227645c31ad4994ebdad04abf7fcbb462705efd2964da132cedf9b133045",
+      "bytes": 79632
+    },
+    {
+      "path": "evidence/E01c_official_T2.webp",
+      "size": [
+        1006,
+        718
+      ],
+      "sha256": "9d7514bc7281a3423084cc4a02fc6078f46d42b5cb570d067b43631631710137",
+      "bytes": 40688
+    },
+    {
+      "path": "evidence/E01d_official_single_day.webp",
+      "size": [
+        788,
+        526
+      ],
+      "sha256": "d14a4001c4d11c310c12da59b0e56a29c440501826ed0ce0a6bdd53d35dfea67",
+      "bytes": 40246
+    },
+    {
+      "path": "evidence/E01e_official_schedule.webp",
+      "size": [
+        870,
+        2048
+      ],
+      "sha256": "ea848a2eb597c1bd1a92c462f8d62807303986699c73dd3e4ed3fcd2ad931e9f",
+      "bytes": 157830
+    }
+  ],
+  "guide": {
+    "path": "RACE_GUIDE_FINAL.md",
+    "sha256": "c7400d01996b449a7ffc3a337a3b7cc4c3a127d85ed3f3ddfbbe442b1c0b4199"
+  },
+  "visual": {
+    "source": "assets/huanglong-2027-original.webp",
+    "roles": [
+      "Cover",
+      "Hero",
+      "Share"
+    ],
+    "regionHint": "upper portion y=0 to about 850–880 of 1440, avoid lower group list; exact crop based on preview",
+    "permission": "Human selected and requested adaptation; confirm actual usage rights before public publication"
+  },
+  "hold": [
+    "CP",
+    "GPX",
+    "Race Strategy",
+    "unverified entry requirements",
+    "final ITRA certification",
+    "all-channel close time",
+    "unverified hotel(s)"
+  ],
+  "evidence": {
+    "E01": "evidence/E01a–E01e official user-provided 2027 images, controlling for conflicts",
+    "E02": "https://reg.zuicool.com/22668",
+    "E03": "https://zuicool.com/event/94385",
+    "E04": "https://zb.huanglong.com/cms/news-detail-774.html",
+    "historical": "historical/Research_V1_20261225.md (superseded where conflicting)"
+  }
+}

@@ -1535,6 +1535,31 @@
           "notes": "公告与官方小程序入口说明"
         }
       ]
+    },
+    {
+      "editionId": "huanglong-extreme-endurance-race-2027",
+      "sources": [
+        {
+          "sourceId": "huanglong-extreme-endurance-race-2027-registration",
+          "url": "https://reg.zuicool.com/22668",
+          "domain": "reg.zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "最酷渠道，五项入口、费用、实测里程、海拔及下降。不可外推全渠道截止。"
+        },
+        {
+          "sourceId": "huanglong-extreme-endurance-race-2027-facts",
+          "url": "https://zuicool.com/event/94385",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "当届赛期、地区和开报信息。30K 枪次和双境名称以当届官方图为准。"
+        }
+      ]
     }
   ]
 }

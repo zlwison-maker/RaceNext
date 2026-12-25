@@ -48,6 +48,7 @@ const trustedOnlyCounts = new Map([
   ["wenling-golden-coast-trail-2027", 1],
   ["weihai-100-2027", 2],
   ["donghai-yunding-trail-race-2027", 2],
+  ["huanglong-extreme-endurance-race-2027", 2],
 ]);
 const emptyState = (): OfficialSourceIngestionState => ({ schemaVersion: "official-source-ingestion-state-v1", sources: [] });
 const emptyPending = (): PendingChangeStore => ({ schemaVersion: "race-update-pending-v1", changes: [] });

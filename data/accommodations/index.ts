@@ -1,3 +1,4 @@
+import { huanglongHotels, huanglongRecommendations } from "./huanglong-extreme-endurance-race.ts";
 import { batch20261215Hotels, batch20261215Recommendations } from "./batch-20261215.ts";
 import { batch20261124Hotels, batch20261124Recommendations } from "./batch-20261124.ts";
 import { batch20261123Hotels, batch20261123Recommendations, heldHuangshanHotelRecommendationId } from "./batch-20261123.ts";
@@ -15,6 +16,7 @@ const hotels: Hotel[] = [
   ...batch20261123Hotels,
   ...batch20261124Hotels,
   ...batch20261215Hotels,
+  ...huanglongHotels,
   {
     hotelId: "echarm-beijing-qianmen",
     hotelName: "宜尚酒店（北京天安门广场前门地铁站店）",
@@ -584,6 +586,7 @@ const recommendations: RaceAccommodationRecommendation[] = [
   ...batch20261123Recommendations.filter(({ recommendationId }) => recommendationId !== heldHuangshanHotelRecommendationId),
   ...batch20261124Recommendations,
   ...batch20261215Recommendations,
+  ...huanglongRecommendations,
   {
     recommendationId: "beijing-marathon-2026-echarm-qianmen",
     editionId: "beijing-marathon-2026",

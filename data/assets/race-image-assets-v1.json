@@ -2710,6 +2710,90 @@
         "sha256": "e0a1609f47c647d7cb5c016bbdf9798344342922812510611123044e0aa4787e",
         "derivation": "原图等比缩至 1183×660，偏移 68,0。仅在画幅外平滑延续边缘底色。图权与真机效果待确认。 12 月 16 日沿用同一构图，采用基线 JPEG 4:2:0 编码。 SHA-256 aee335a0603c3a058f6e82eca6ab6570f4e8f1c3d754bab012eb03260fcabebc"
       }
+    },
+    {
+      "assetId": "huanglong-extreme-endurance-race-2027-cover",
+      "editionId": "huanglong-extreme-endurance-race-2027",
+      "role": "cover",
+      "publicPath": "/races/huanglong-extreme-endurance-race/2027/cover-display-20261225.jpg",
+      "originalPublicPath": "/races/huanglong-extreme-endurance-race/2027/original.webp",
+      "originalFilename": "huanglong-2027-original.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "原图英文标识与日期 2027 06.24–06.27",
+      "qualityStatus": "temporary",
+      "width": 1152,
+      "height": 648,
+      "aspectRatio": 1.7778,
+      "format": "jpeg",
+      "fileSizeBytes": 145230,
+      "sha256": "e768bece3bd6d97629b263055a33e70e1880dc13ed093eb2f7d30bf045785dc5",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-25",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "指定原图上半幅 y=[0,890)，仅延展边缘抽象纹理至 2112×1188，等比缩小。公开使用及扩图权限、真机效果待确认。",
+      "original": {
+        "width": 1080,
+        "height": 1440,
+        "aspectRatio": 0.75,
+        "format": "webp",
+        "fileSizeBytes": 133656,
+        "sha256": "eb86ffdcdf479058eceb251e64ffff15711b21b52ec6462f53d9ff8f69d0a4f0"
+      },
+      "derived": {
+        "publicPath": "/races/huanglong-extreme-endurance-race/2027/cover-display-20261225.jpg",
+        "width": 1152,
+        "height": 648,
+        "aspectRatio": 1.7778,
+        "format": "jpeg",
+        "fileSizeBytes": 145230,
+        "sha256": "e768bece3bd6d97629b263055a33e70e1880dc13ed093eb2f7d30bf045785dc5",
+        "derivation": "指定原图上半幅 y=[0,890)，仅延展边缘抽象纹理至 2112×1188，等比缩小。公开使用及扩图权限、真机效果待确认。 SHA-256 eb86ffdcdf479058eceb251e64ffff15711b21b52ec6462f53d9ff8f69d0a4f0"
+      }
+    },
+    {
+      "assetId": "huanglong-extreme-endurance-race-2027-hero",
+      "editionId": "huanglong-extreme-endurance-race-2027",
+      "role": "hero",
+      "publicPath": "/races/huanglong-extreme-endurance-race/2027/hero-display-20261225.jpg",
+      "originalPublicPath": "/races/huanglong-extreme-endurance-race/2027/original.webp",
+      "originalFilename": "huanglong-2027-original.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "原图英文标识与日期 2027 06.24–06.27",
+      "qualityStatus": "temporary",
+      "width": 1320,
+      "height": 660,
+      "aspectRatio": 2,
+      "format": "jpeg",
+      "fileSizeBytes": 175300,
+      "sha256": "eb5062e7994522ece3119e72e8f712c5fde134647836667435015f7c3e0b4802",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-25",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "指定原图上半幅 y=[0,768)，仅延展边缘抽象纹理至 1536×768，等比缩小。公开使用及扩图权限、真机效果待确认。",
+      "original": {
+        "width": 1080,
+        "height": 1440,
+        "aspectRatio": 0.75,
+        "format": "webp",
+        "fileSizeBytes": 133656,
+        "sha256": "eb86ffdcdf479058eceb251e64ffff15711b21b52ec6462f53d9ff8f69d0a4f0"
+      },
+      "derived": {
+        "publicPath": "/races/huanglong-extreme-endurance-race/2027/hero-display-20261225.jpg",
+        "width": 1320,
+        "height": 660,
+        "aspectRatio": 2,
+        "format": "jpeg",
+        "fileSizeBytes": 175300,
+        "sha256": "eb5062e7994522ece3119e72e8f712c5fde134647836667435015f7c3e0b4802",
+        "derivation": "指定原图上半幅 y=[0,768)，仅延展边缘抽象纹理至 1536×768，等比缩小。公开使用及扩图权限、真机效果待确认。 SHA-256 eb86ffdcdf479058eceb251e64ffff15711b21b52ec6462f53d9ff8f69d0a4f0"
+      }
     }
   ]
 }
