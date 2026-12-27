@@ -3936,6 +3936,95 @@
       "reviewedAt": null,
       "reviewReason": null,
       "appliedAt": null
+    },
+    {
+      "changeId": "chg-5c9fed0f2ed92bbc6b2f13e8",
+      "eventId": "chongqing-marathon",
+      "editionId": "chongqing-marathon-2027",
+      "categoryId": null,
+      "entityType": "Edition",
+      "field": "registrationUrl",
+      "currentValue": "https://www.cqmarathon.com/",
+      "sourceId": "chongqing-marathon-2027-registration::announcement:fbfe667745ed702382b4d812",
+      "sourceUrl": "https://www.cqmarathon.com/News/Detail/21070C87897D1015",
+      "evidenceText": "登录重庆马拉松官网（www.cqmarathon.com），或通过“重庆马拉松”“重庆重马体育”微信公众号进行报名。",
+      "evidenceLocator": "text:3319-3377; 十、参赛办法 （四）报名方式",
+      "confidence": 0.9,
+      "fetchedAt": "2026-12-27T06:05:21.229Z",
+      "contentHash": "9b971e0bf206a6ef59be27aa6f852d28acb54fc813861c49419b8f2e7af8b4d7",
+      "extractionMethod": "aliyun-qwen-structured-output",
+      "provider": "aliyun-model-studio",
+      "model": "qwen3.8-flash",
+      "promptVersion": "race-fact-extraction-v1.5",
+      "evidence": [
+        {
+          "sourceId": "chongqing-marathon-2027-registration::announcement:fbfe667745ed702382b4d812",
+          "sourceUrl": "https://www.cqmarathon.com/News/Detail/21070C87897D1015",
+          "evidenceText": "登录重庆马拉松官网（www.cqmarathon.com），或通过“重庆马拉松”“重庆重马体育”微信公众号进行报名。",
+          "evidenceLocator": "text:3319-3377; 十、参赛办法 （四）报名方式",
+          "confidence": 1,
+          "fetchedAt": "2026-12-27T06:05:21.229Z",
+          "contentHash": "9b971e0bf206a6ef59be27aa6f852d28acb54fc813861c49419b8f2e7af8b4d7",
+          "extractionMethod": "aliyun-qwen-structured-output"
+        },
+        {
+          "sourceId": "chongqing-marathon-2027-rules::announcement:74db0da38e436b6e18f26323",
+          "sourceUrl": "https://static.cqmarathon.com/News/Detail/1CB916B2816F6C28",
+          "evidenceText": "在线报名",
+          "evidenceLocator": "text:93-97; documentLinks:https://static.cqmarathon.com/mlsreg/cm/z/proj/proj.html",
+          "confidence": 0.9,
+          "fetchedAt": "2026-12-27T06:05:21.229Z",
+          "contentHash": "6c6f6b8c958fda22fdf3500985ddafdf7bc2a649339af64576139405534328ab",
+          "extractionMethod": "aliyun-qwen-structured-output"
+        }
+      ],
+      "conflict": true,
+      "candidateOptions": [
+        {
+          "value": "https://static.cqmarathon.com/mlsreg/cm/z/proj/proj.html",
+          "sourceIds": [
+            "chongqing-marathon-2027-rules::announcement:74db0da38e436b6e18f26323"
+          ],
+          "evidence": [
+            {
+              "sourceId": "chongqing-marathon-2027-rules::announcement:74db0da38e436b6e18f26323",
+              "sourceUrl": "https://static.cqmarathon.com/News/Detail/1CB916B2816F6C28",
+              "evidenceText": "在线报名",
+              "evidenceLocator": "text:93-97; documentLinks:https://static.cqmarathon.com/mlsreg/cm/z/proj/proj.html",
+              "confidence": 0.9,
+              "fetchedAt": "2026-12-27T06:05:21.229Z",
+              "contentHash": "6c6f6b8c958fda22fdf3500985ddafdf7bc2a649339af64576139405534328ab",
+              "extractionMethod": "aliyun-qwen-structured-output"
+            }
+          ]
+        },
+        {
+          "value": "https://www.cqmarathon.com/",
+          "sourceIds": [
+            "chongqing-marathon-2027-registration::announcement:fbfe667745ed702382b4d812"
+          ],
+          "evidence": [
+            {
+              "sourceId": "chongqing-marathon-2027-registration::announcement:fbfe667745ed702382b4d812",
+              "sourceUrl": "https://www.cqmarathon.com/News/Detail/21070C87897D1015",
+              "evidenceText": "登录重庆马拉松官网（www.cqmarathon.com），或通过“重庆马拉松”“重庆重马体育”微信公众号进行报名。",
+              "evidenceLocator": "text:3319-3377; 十、参赛办法 （四）报名方式",
+              "confidence": 1,
+              "fetchedAt": "2026-12-27T06:05:21.229Z",
+              "contentHash": "9b971e0bf206a6ef59be27aa6f852d28acb54fc813861c49419b8f2e7af8b4d7",
+              "extractionMethod": "aliyun-qwen-structured-output"
+            }
+          ]
+        }
+      ],
+      "applyBlocked": true,
+      "risk": "low",
+      "reason": "source_value_conflict Phase 3/4 safe baseline requires durable human review and forbids auto-apply.",
+      "status": "pending",
+      "createdAt": "2026-12-27T06:10:25.149Z",
+      "reviewedAt": null,
+      "reviewReason": null,
+      "appliedAt": null
     }
   ]
 }
