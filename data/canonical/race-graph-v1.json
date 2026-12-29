@@ -22442,6 +22442,1019 @@
           }
         }
       ]
+    },
+    {
+      "event": {
+        "eventId": "huanglong-extreme-endurance-race",
+        "canonicalName": "黄龙极限耐力赛",
+        "eventType": "trail",
+        "aliases": [
+          "Huanglong Extreme Endurance Race"
+        ],
+        "homeCountry": "中国",
+        "homeProvince": "四川省",
+        "homeCity": "阿坝藏族羌族自治州",
+        "officialWebsite": null,
+        "organizer": null,
+        "lifecycleStatus": "active",
+        "createdAt": "2026-12-25T09:19:22Z",
+        "updatedAt": "2026-12-25T09:19:22Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "主视觉标题、日期及报名开启时间",
+                "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01a_official_announcement.webp",
+                "sha256": "75e3a04aff10a8e9aca6fe384df99d63aee3e991e988e68d2a5d934ebaf3e9e7",
+                "editionName": "2027 Outopia 第八届黄龙极限耐力赛",
+                "registrationOpenDate": "2026-12-25T10:00:00+08:00",
+                "raceDate": "2027-06-24",
+                "endDate": "2027-06-27",
+                "canonicalName": "黄龙极限耐力赛",
+                "eventType": "trail"
+              }
+            },
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-facts",
+              "sourceUrl": "https://zuicool.com/event/94385",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "当届赛事标题、举办日期及四川阿坝松潘地点",
+                "raceDate": "2027-06-24",
+                "endDate": "2027-06-27",
+                "homeProvince": "四川省",
+                "homeCity": "阿坝藏族羌族自治州",
+                "province": "四川省",
+                "city": "阿坝藏族羌族自治州",
+                "district": "松潘县",
+                "canonicalName": "黄龙极限耐力赛",
+                "eventType": "trail",
+                "latestRelevantOfficialEditionYear": 2027
+              }
+            }
+          ],
+          "fieldSources": {
+            "canonicalName": {
+              "field": "canonicalName",
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "eventType": {
+              "field": "eventType",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "homeProvince": {
+              "field": "homeProvince",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "homeCity": {
+              "field": "homeCity",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.92,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-25T09:19:22Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-25T09:17:15Z",
+          "lastUpdatedAt": "2026-12-25T09:19:22Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "当届采购成交方不推定为完整主办方名单。",
+          "internalFlags": []
+        }
+      },
+      "edition": {
+        "editionId": "huanglong-extreme-endurance-race-2027",
+        "eventId": "huanglong-extreme-endurance-race",
+        "editionYear": 2027,
+        "editionName": "2027 Outopia 第八届黄龙极限耐力赛",
+        "registrationOpenDate": "2026-12-25T10:00:00+08:00",
+        "raceDate": "2027-06-24",
+        "endDate": "2027-06-27",
+        "coverImage": "/races/huanglong-extreme-endurance-race/2027/cover-display-20261225.jpg",
+        "heroImage": "/races/huanglong-extreme-endurance-race/2027/hero-display-20261225.jpg",
+        "primaryCategoryId": "huanglong-extreme-endurance-race-2027-50k",
+        "primaryCategoryName": "瑶池黄龙50KM",
+        "country": "中国",
+        "province": "四川省",
+        "city": "阿坝藏族羌族自治州",
+        "district": "松潘县",
+        "venue": "松州古城北门",
+        "region": "southwest_china",
+        "timezone": "Asia/Shanghai",
+        "registrationStatus": "registration_open",
+        "registrationUrl": "https://reg.zuicool.com/22668",
+        "registrationCloseDate": null,
+        "officialWebsite": null,
+        "rulebookUrl": null,
+        "lifecycleStatus": "active",
+        "raceDistanceKm": 50,
+        "raceDistances": [
+          15,
+          30,
+          50
+        ],
+        "createdAt": "2026-12-25T09:19:22Z",
+        "updatedAt": "2026-12-25T09:19:22Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-facts",
+              "sourceUrl": "https://zuicool.com/event/94385",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "当届赛事标题、举办日期及四川阿坝松潘地点",
+                "raceDate": "2027-06-24",
+                "endDate": "2027-06-27",
+                "homeProvince": "四川省",
+                "homeCity": "阿坝藏族羌族自治州",
+                "province": "四川省",
+                "city": "阿坝藏族羌族自治州",
+                "district": "松潘县",
+                "canonicalName": "黄龙极限耐力赛",
+                "eventType": "trail",
+                "latestRelevantOfficialEditionYear": 2027
+              }
+            },
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-registration",
+              "sourceUrl": "https://reg.zuicool.com/22668",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "当届报名页标题、截止与五行一键报名入口",
+                "registrationStatus": "registration_open",
+                "registrationUrl": "https://reg.zuicool.com/22668",
+                "raceDate": "2027-06-24",
+                "endDate": "2027-06-27",
+                "channelScope": "zuicool",
+                "channelDeadline": "2026-12-31T23:59:59+08:00",
+                "options": [
+                  "15K",
+                  "30K",
+                  "50K",
+                  "T3",
+                  "T2"
+                ],
+                "latestRelevantOfficialEditionYear": 2027
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "主视觉标题、日期及报名开启时间",
+                "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01a_official_announcement.webp",
+                "sha256": "75e3a04aff10a8e9aca6fe384df99d63aee3e991e988e68d2a5d934ebaf3e9e7",
+                "editionName": "2027 Outopia 第八届黄龙极限耐力赛",
+                "registrationOpenDate": "2026-12-25T10:00:00+08:00",
+                "raceDate": "2027-06-24",
+                "endDate": "2027-06-27",
+                "canonicalName": "黄龙极限耐力赛",
+                "eventType": "trail"
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01e",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "6 月 24 日领物及各日终点，详见当届日程",
+                "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01e_official_schedule.webp",
+                "sha256": "ea848a2eb597c1bd1a92c462f8d62807303986699c73dd3e4ed3fcd2ad931e9f",
+                "venue": "松州古城北门",
+                "competitionStartDate": "2027-06-25"
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01b",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01b",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "黄龙三径 T3，三日分段",
+                "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01b_official_T3.webp",
+                "sha256": "30c0227645c31ad4994ebdad04abf7fcbb462705efd2964da132cedf9b133045",
+                "name": "黄龙三径 T3",
+                "stageDistancesKm": [
+                  22,
+                  30,
+                  50
+                ]
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01c",
+              "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01c",
+              "crawledAt": "2026-12-25T09:17:15Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "huanglong-extreme-endurance-race-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-25T09:17:15Z",
+                "evidenceLocator": "黄龙双境 T2，两日分段",
+                "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01c_official_T2.webp",
+                "sha256": "9d7514bc7281a3423084cc4a02fc6078f46d42b5cb570d067b43631631710137",
+                "name": "黄龙双境 T2",
+                "stageDistancesKm": [
+                  30,
+                  50
+                ]
+              }
+            }
+          ],
+          "fieldSources": {
+            "province": {
+              "field": "province",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "city": {
+              "field": "city",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "district": {
+              "field": "district",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "registrationStatus": {
+              "field": "registrationStatus",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "registrationUrl": {
+              "field": "registrationUrl",
+              "sourceType": "registration_platform",
+              "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "editionName": {
+              "field": "editionName",
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "raceDate": {
+              "field": "raceDate",
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "endDate": {
+              "field": "endDate",
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "registrationOpenDate": {
+              "field": "registrationOpenDate",
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01a",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            },
+            "venue": {
+              "field": "venue",
+              "sourceType": "official",
+              "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-25T09:19:22Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.92,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-25T09:19:22Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-25T09:17:15Z",
+          "lastUpdatedAt": "2026-12-25T09:19:22Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "主办方原图优先。T2 末段为 D2，T2/T3 的 30K 和 50K 均为第二枪。仅最酷观察到开放，渠道期限不写入全局。",
+          "internalFlags": [],
+          "publicationGate": {
+            "requestedEditionYear": 2027,
+            "latestRelevantOfficialEditionYear": 2027,
+            "latestOfficialEditionSourceRecordId": "huanglong-extreme-endurance-race-2027-facts",
+            "primarySourceRecordId": "huanglong-extreme-endurance-race-2027-facts",
+            "secondarySourceRecordId": "huanglong-extreme-endurance-race-2027-registration",
+            "raceDateSourceRecordIds": [
+              "huanglong-extreme-endurance-race-2027-facts",
+              "huanglong-extreme-endurance-race-2027-registration"
+            ],
+            "dateEvidenceStatus": "verified",
+            "conflictStatus": "none",
+            "publishable": true,
+            "checkedAt": "2026-12-25T09:19:22Z"
+          }
+        }
+      },
+      "categories": [
+        {
+          "categoryId": "huanglong-extreme-endurance-race-2027-15k",
+          "editionId": "huanglong-extreme-endurance-race-2027",
+          "categoryName": "古韵松潘15KM",
+          "distanceKm": 15,
+          "elevationGain": 647,
+          "shortName": "古韵松潘15KM",
+          "displayOrder": 1,
+          "startAt": "2027-06-26T09:00:00+08:00",
+          "startTimes": [
+            "2027-06-26T09:00:00+08:00"
+          ],
+          "cutoffTimeHours": 4,
+          "startLocation": "松州古城北门",
+          "finishLocation": "松州古城北门",
+          "elevationLoss": 647,
+          "altitudeMin": 2842,
+          "altitudeMax": 3489,
+          "fee": 269,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": null,
+          "qualificationRequired": null,
+          "qualificationRules": null,
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-25T09:19:22Z",
+          "updatedAt": "2026-12-25T09:19:22Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "单日赛 15K 名称、标称里程与累计爬升",
+                  "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01d_official_single_day.webp",
+                  "sha256": "d14a4001c4d11c310c12da59b0e56a29c440501826ed0ce0a6bdd53d35dfea67",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-15k",
+                  "raceDate": "2027-06-26",
+                  "categoryName": "古韵松潘15KM",
+                  "distanceKm": 15,
+                  "elevationGain": 647
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "2027-06-26 15K 比赛中各枪计时区间与地点",
+                  "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01e_official_schedule.webp",
+                  "sha256": "ea848a2eb597c1bd1a92c462f8d62807303986699c73dd3e4ed3fcd2ad931e9f",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-15k",
+                  "raceDate": "2027-06-26",
+                  "startAt": "2027-06-26T09:00:00+08:00",
+                  "startTimes": [
+                    "2027-06-26T09:00:00+08:00"
+                  ],
+                  "cutoffTimeHours": 4,
+                  "startLocation": "松州古城北门",
+                  "finishLocation": "松州古城北门",
+                  "cutoffs": [
+                    "2027-06-26T13:00:00+08:00"
+                  ]
+                }
+              },
+              {
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-registration",
+                "sourceUrl": "https://reg.zuicool.com/22668",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.92,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "单日赛 古韵松潘15KM 行，费用及赛道参数",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-15k",
+                  "raceDate": "2027-06-26",
+                  "elevationLoss": 647,
+                  "altitudeMin": 2842,
+                  "altitudeMax": 3489,
+                  "fee": 269,
+                  "currency": "CNY",
+                  "actualKm": 14.1,
+                  "itraProposed": 0
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "startAt": {
+                "field": "startAt",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "elevationLoss": {
+                "field": "elevationLoss",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "altitudeMin": {
+                "field": "altitudeMin",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "altitudeMax": {
+                "field": "altitudeMax",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.92,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-25T09:19:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-25T09:17:15Z",
+            "lastUpdatedAt": "2026-12-25T09:19:22Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "按官方赛程区分比赛与出发仪式。实际里程及拟积分仅作证据。",
+            "internalFlags": []
+          }
+        },
+        {
+          "categoryId": "huanglong-extreme-endurance-race-2027-30k",
+          "editionId": "huanglong-extreme-endurance-race-2027",
+          "categoryName": "茶路砺行30KM",
+          "distanceKm": 30,
+          "elevationGain": 1439,
+          "shortName": "茶路砺行30KM",
+          "displayOrder": 2,
+          "startAt": null,
+          "startTimes": [
+            "2027-06-26T07:30:00+08:00",
+            "2027-06-26T08:00:00+08:00"
+          ],
+          "cutoffTimeHours": 9,
+          "startLocation": "松州古城北门",
+          "finishLocation": "松州古城北门",
+          "elevationLoss": 1439,
+          "altitudeMin": 2842,
+          "altitudeMax": 3904,
+          "fee": 549,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": null,
+          "qualificationRequired": null,
+          "qualificationRules": null,
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-25T09:19:22Z",
+          "updatedAt": "2026-12-25T09:19:22Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "单日赛 30K 名称、标称里程与累计爬升",
+                  "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01d_official_single_day.webp",
+                  "sha256": "d14a4001c4d11c310c12da59b0e56a29c440501826ed0ce0a6bdd53d35dfea67",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-30k",
+                  "raceDate": "2027-06-26",
+                  "categoryName": "茶路砺行30KM",
+                  "distanceKm": 30,
+                  "elevationGain": 1439
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "2027-06-26 30K 比赛中各枪计时区间与地点",
+                  "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01e_official_schedule.webp",
+                  "sha256": "ea848a2eb597c1bd1a92c462f8d62807303986699c73dd3e4ed3fcd2ad931e9f",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-30k",
+                  "raceDate": "2027-06-26",
+                  "startAt": null,
+                  "startTimes": [
+                    "2027-06-26T07:30:00+08:00",
+                    "2027-06-26T08:00:00+08:00"
+                  ],
+                  "cutoffTimeHours": 9,
+                  "startLocation": "松州古城北门",
+                  "finishLocation": "松州古城北门",
+                  "cutoffs": [
+                    "2027-06-26T16:30:00+08:00",
+                    "2027-06-26T17:00:00+08:00"
+                  ]
+                }
+              },
+              {
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-registration",
+                "sourceUrl": "https://reg.zuicool.com/22668",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.92,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "单日赛 茶路砺行30KM 行，费用及赛道参数",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-30k",
+                  "raceDate": "2027-06-26",
+                  "elevationLoss": 1439,
+                  "altitudeMin": 2842,
+                  "altitudeMax": 3904,
+                  "fee": 549,
+                  "currency": "CNY",
+                  "actualKm": 30.2,
+                  "itraProposed": 1
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "elevationLoss": {
+                "field": "elevationLoss",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "altitudeMin": {
+                "field": "altitudeMin",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "altitudeMax": {
+                "field": "altitudeMax",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.92,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-25T09:19:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-25T09:17:15Z",
+            "lastUpdatedAt": "2026-12-25T09:19:22Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "按官方赛程区分比赛与出发仪式。实际里程及拟积分仅作证据。",
+            "internalFlags": []
+          }
+        },
+        {
+          "categoryId": "huanglong-extreme-endurance-race-2027-50k",
+          "editionId": "huanglong-extreme-endurance-race-2027",
+          "categoryName": "瑶池黄龙50KM",
+          "distanceKm": 50,
+          "elevationGain": 2582,
+          "shortName": "瑶池黄龙50KM",
+          "displayOrder": 3,
+          "startAt": null,
+          "startTimes": [
+            "2027-06-27T07:00:00+08:00",
+            "2027-06-27T07:30:00+08:00"
+          ],
+          "cutoffTimeHours": 15,
+          "startLocation": "黄龙景区游客中心",
+          "finishLocation": "松州古城北门",
+          "elevationLoss": 2920,
+          "altitudeMin": 2842,
+          "altitudeMax": 4433,
+          "fee": 899,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": null,
+          "qualificationRequired": null,
+          "qualificationRules": null,
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-25T09:19:22Z",
+          "updatedAt": "2026-12-25T09:19:22Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "单日赛 50K 名称、标称里程与累计爬升",
+                  "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01d_official_single_day.webp",
+                  "sha256": "d14a4001c4d11c310c12da59b0e56a29c440501826ed0ce0a6bdd53d35dfea67",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-50k",
+                  "raceDate": "2027-06-27",
+                  "categoryName": "瑶池黄龙50KM",
+                  "distanceKm": 50,
+                  "elevationGain": 2582
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "2027-06-27 50K 比赛中各枪计时区间与地点",
+                  "originalFile": "docs/project/inputs/huanglong-20261225/evidence/E01e_official_schedule.webp",
+                  "sha256": "ea848a2eb597c1bd1a92c462f8d62807303986699c73dd3e4ed3fcd2ad931e9f",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-50k",
+                  "raceDate": "2027-06-27",
+                  "startAt": null,
+                  "startTimes": [
+                    "2027-06-27T07:00:00+08:00",
+                    "2027-06-27T07:30:00+08:00"
+                  ],
+                  "cutoffTimeHours": 15,
+                  "startLocation": "黄龙景区游客中心",
+                  "finishLocation": "松州古城北门",
+                  "cutoffs": [
+                    "2027-06-27T22:00:00+08:00",
+                    "2027-06-27T22:30:00+08:00"
+                  ]
+                }
+              },
+              {
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "sourceRecordId": "huanglong-extreme-endurance-race-2027-registration",
+                "sourceUrl": "https://reg.zuicool.com/22668",
+                "crawledAt": "2026-12-25T09:17:15Z",
+                "confidence": 0.92,
+                "rawData": {
+                  "editionId": "huanglong-extreme-endurance-race-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-25T09:17:15Z",
+                  "evidenceLocator": "单日赛 瑶池黄龙50KM 行，费用及赛道参数",
+                  "categoryId": "huanglong-extreme-endurance-race-2027-50k",
+                  "raceDate": "2027-06-27",
+                  "elevationLoss": 2920,
+                  "altitudeMin": 2842,
+                  "altitudeMax": 4433,
+                  "fee": 899,
+                  "currency": "CNY",
+                  "actualKm": 49.2,
+                  "itraProposed": 2
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01d",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "huanglong-extreme-endurance-race-2027-official-e01e",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "elevationLoss": {
+                "field": "elevationLoss",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "altitudeMin": {
+                "field": "altitudeMin",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "altitudeMax": {
+                "field": "altitudeMax",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "registration_platform",
+                "sourceName": "huanglong-extreme-endurance-race-2027-registration",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-25T09:19:22Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.92,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-25T09:19:22Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-25T09:17:15Z",
+            "lastUpdatedAt": "2026-12-25T09:19:22Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "按官方赛程区分比赛与出发仪式。实际里程及拟积分仅作证据。",
+            "internalFlags": []
+          }
+        }
+      ]
     }
   ]
 }
