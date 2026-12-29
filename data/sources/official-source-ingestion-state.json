@@ -42,7 +42,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-27T06:07:29.524Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:39.372Z",
+      "lastCheckedAt": "2026-12-29T07:28:20.063Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -57,7 +57,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-18T07:45:24.555Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:39.818Z",
+      "lastCheckedAt": "2026-12-29T07:28:20.626Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -72,7 +72,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:37.201Z",
+      "lastCheckedAt": "2026-12-29T07:28:18.173Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_uncertain"
     },
@@ -162,7 +162,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:39.918Z",
+      "lastCheckedAt": "2026-12-29T07:28:20.856Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -177,7 +177,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:39.958Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.002Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -192,7 +192,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:39.984Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.072Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -207,7 +207,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.066Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.305Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -222,7 +222,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.083Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.386Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -357,7 +357,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-27T06:07:42.673Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:41.905Z",
+      "lastCheckedAt": "2026-12-29T07:28:23.065Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -387,7 +387,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:52:48.081Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:39.891Z",
+      "lastCheckedAt": "2026-12-29T07:28:20.782Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -402,7 +402,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:53:20.140Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:39.939Z",
+      "lastCheckedAt": "2026-12-29T07:28:20.929Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -417,7 +417,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:53:56.595Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.013Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.154Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -432,7 +432,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:54:11.277Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.040Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.234Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -447,7 +447,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v4",
       "lastSuccessfulExtractionAt": "2026-09-29T07:54:40.899Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.109Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.461Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -612,7 +612,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-27T06:07:35.624Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.352Z",
+      "lastCheckedAt": "2026-12-29T07:28:22.351Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -627,7 +627,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:19:27.175Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.134Z",
+      "lastCheckedAt": "2026-12-29T07:28:21.535Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -642,7 +642,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:19:41.559Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:40.248Z",
+      "lastCheckedAt": "2026-12-29T07:28:22.140Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -717,7 +717,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-27T06:07:54.074Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:43.800Z",
+      "lastCheckedAt": "2026-12-29T07:28:24.046Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -732,7 +732,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-27T06:08:08.833Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:43.805Z",
+      "lastCheckedAt": "2026-12-29T07:28:24.052Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1017,7 +1017,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-06T07:55:33.789Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:20.305Z",
+      "lastCheckedAt": "2026-12-29T07:28:58.732Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1032,7 +1032,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:22.047Z",
+      "lastCheckedAt": "2026-12-29T07:28:59.658Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_mismatch"
     },
@@ -1047,7 +1047,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": null,
-      "lastCheckedAt": "2026-12-28T07:03:24.331Z",
+      "lastCheckedAt": "2026-12-29T07:29:00.611Z",
       "lastFetchStatus": "unsupported_content_type",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1069,7 +1069,7 @@
     {
       "sourceId": "guangzhou-100-official-2027",
       "editionId": "guangzhou-100-2027",
-      "lastObservedContentHash": "6c6661dd0bf90f89009538ed910f407b0bf8ca122ad7d492a337d3fafd0983f2",
+      "lastObservedContentHash": "c89b05bb4b6e7c4a51d7f2c396bde8868a7f725a37c5432ccaad4c674164f19c",
       "lastSuccessfulExtractionHash": "7e4335f286ed9fafd46174075122192a8739beac3488840c250b58964e213edd",
       "lastSuccessfulProvider": "aliyun-model-studio",
       "lastSuccessfulModel": "qwen3.8-flash",
@@ -1077,7 +1077,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-26T06:21:04.920Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:02:43.806Z",
+      "lastCheckedAt": "2026-12-29T07:28:24.053Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1212,7 +1212,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-04T01:19:57.549Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:19.248Z",
+      "lastCheckedAt": "2026-12-29T07:28:57.779Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1257,7 +1257,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:27.666Z",
+      "lastCheckedAt": "2026-12-29T07:29:03.229Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1272,7 +1272,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:31.007Z",
+      "lastCheckedAt": "2026-12-29T07:29:05.082Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1287,7 +1287,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:33.207Z",
+      "lastCheckedAt": "2026-12-29T07:29:06.803Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1302,7 +1302,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:35.440Z",
+      "lastCheckedAt": "2026-12-29T07:29:09.393Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1317,7 +1317,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:35.668Z",
+      "lastCheckedAt": "2026-12-29T07:29:09.686Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1332,7 +1332,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:35.778Z",
+      "lastCheckedAt": "2026-12-29T07:29:09.832Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1347,7 +1347,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:23:00.296Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:35.893Z",
+      "lastCheckedAt": "2026-12-29T07:29:09.973Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1362,7 +1362,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:23:10.384Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:36.004Z",
+      "lastCheckedAt": "2026-12-29T07:29:10.114Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1377,7 +1377,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:36.110Z",
+      "lastCheckedAt": "2026-12-29T07:29:10.256Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1392,7 +1392,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:23:33.078Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:36.331Z",
+      "lastCheckedAt": "2026-12-29T07:29:10.501Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1407,14 +1407,14 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:23:45.958Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:36.451Z",
+      "lastCheckedAt": "2026-12-29T07:29:10.735Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
     {
       "sourceId": "outopia-mogan-cloud-flower-trail-2027-official-regulations",
       "editionId": "outopia-mogan-cloud-flower-trail-2027",
-      "lastObservedContentHash": "13db02f502fad75895e11136b8f370e9b4227dc969dc8ec83c25f40d574eeed2",
+      "lastObservedContentHash": "78c4edfc445f66c15fd4b88e8d0cd725e7a48f2968f96348681d2b4d99f68b9b",
       "lastSuccessfulExtractionHash": null,
       "lastSuccessfulProvider": null,
       "lastSuccessfulModel": null,
@@ -1422,7 +1422,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:36.665Z",
+      "lastCheckedAt": "2026-12-29T07:29:10.997Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1437,7 +1437,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:49.518Z",
+      "lastCheckedAt": "2026-12-29T07:29:41.289Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1452,7 +1452,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:49.764Z",
+      "lastCheckedAt": "2026-12-29T07:29:41.513Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1467,7 +1467,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:50.441Z",
+      "lastCheckedAt": "2026-12-29T07:29:42.269Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1482,7 +1482,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:50.685Z",
+      "lastCheckedAt": "2026-12-29T07:29:42.494Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1497,7 +1497,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:50.928Z",
+      "lastCheckedAt": "2026-12-29T07:29:42.739Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1587,7 +1587,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:21:51.698Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:34.979Z",
+      "lastCheckedAt": "2026-12-29T07:29:08.638Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1602,7 +1602,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-23T06:22:23.345Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:35.548Z",
+      "lastCheckedAt": "2026-12-29T07:29:09.537Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1617,7 +1617,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-16T06:12:35.855Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:38.098Z",
+      "lastCheckedAt": "2026-12-29T07:29:35.698Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1632,7 +1632,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-19T05:35:24.329Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:42.229Z",
+      "lastCheckedAt": "2026-12-29T07:29:36.730Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1647,7 +1647,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:25:51.799Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:43.220Z",
+      "lastCheckedAt": "2026-12-29T07:29:37.519Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1662,7 +1662,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:25:58.369Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:46.345Z",
+      "lastCheckedAt": "2026-12-29T07:29:39.379Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1692,7 +1692,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-16T06:13:05.714Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:47.746Z",
+      "lastCheckedAt": "2026-12-29T07:29:40.145Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1707,7 +1707,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-11-27T06:27:27.806Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:51.177Z",
+      "lastCheckedAt": "2026-12-29T07:29:42.969Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1722,7 +1722,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-16T06:13:59.732Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:51.178Z",
+      "lastCheckedAt": "2026-12-29T07:29:42.971Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1737,7 +1737,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:51.178Z",
+      "lastCheckedAt": "2026-12-29T07:29:42.970Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1752,7 +1752,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:52.763Z",
+      "lastCheckedAt": "2026-12-29T07:29:44.693Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "validation_error"
     },
@@ -1767,7 +1767,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:07.277Z",
+      "lastCheckedAt": "2026-12-29T07:29:52.057Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_uncertain"
     },
@@ -1782,7 +1782,7 @@
       "lastSuccessfulProcessingVersion": null,
       "lastSuccessfulExtractionAt": null,
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:14.851Z",
+      "lastCheckedAt": "2026-12-29T07:29:55.799Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "identity_uncertain"
     },
@@ -1812,7 +1812,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-16T06:14:01.641Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:51.179Z",
+      "lastCheckedAt": "2026-12-29T07:29:42.972Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1827,7 +1827,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-16T06:14:16.380Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:52.435Z",
+      "lastCheckedAt": "2026-12-29T07:29:44.367Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1842,7 +1842,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-16T06:14:44.778Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:53.086Z",
+      "lastCheckedAt": "2026-12-29T07:29:44.994Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -1857,7 +1857,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:25:22.812Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:53.415Z",
+      "lastCheckedAt": "2026-12-29T07:29:45.298Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1872,7 +1872,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:26:08.152Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:54.368Z",
+      "lastCheckedAt": "2026-12-29T07:29:46.078Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1887,7 +1887,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:26:11.089Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:55.084Z",
+      "lastCheckedAt": "2026-12-29T07:29:46.850Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1902,7 +1902,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:26:45.287Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:56.775Z",
+      "lastCheckedAt": "2026-12-29T07:29:47.644Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1917,7 +1917,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:26:53.967Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:57.467Z",
+      "lastCheckedAt": "2026-12-29T07:29:48.366Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1932,7 +1932,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:27:03.536Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:01.040Z",
+      "lastCheckedAt": "2026-12-29T07:29:49.077Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1947,7 +1947,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:27:24.214Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:01.701Z",
+      "lastCheckedAt": "2026-12-29T07:29:49.833Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1962,7 +1962,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:27:47.328Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:03.457Z",
+      "lastCheckedAt": "2026-12-29T07:29:50.584Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1977,7 +1977,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:28:09.359Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:05.527Z",
+      "lastCheckedAt": "2026-12-29T07:29:51.307Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -1992,7 +1992,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:28:14.146Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:08.604Z",
+      "lastCheckedAt": "2026-12-29T07:29:53.009Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -2007,7 +2007,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:28:42.306Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:09.267Z",
+      "lastCheckedAt": "2026-12-29T07:29:53.784Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -2022,7 +2022,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:29:16.810Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:10.910Z",
+      "lastCheckedAt": "2026-12-29T07:29:54.515Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -2037,7 +2037,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:29:32.655Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:11.593Z",
+      "lastCheckedAt": "2026-12-29T07:29:55.167Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -2052,7 +2052,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:29:47.362Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:15.787Z",
+      "lastCheckedAt": "2026-12-29T07:29:56.931Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -2067,7 +2067,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-20T05:30:15.920Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:04:16.515Z",
+      "lastCheckedAt": "2026-12-29T07:29:57.660Z",
       "lastFetchStatus": "fetch_error",
       "lastExtractionStatus": "not_attempted"
     },
@@ -2082,7 +2082,7 @@
       "lastSuccessfulProcessingVersion": "race-fact-processing-v5",
       "lastSuccessfulExtractionAt": "2026-12-19T05:34:47.659Z",
       "lastExtractionMethod": "html_text",
-      "lastCheckedAt": "2026-12-28T07:03:36.664Z",
+      "lastCheckedAt": "2026-12-29T07:29:10.996Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "unchanged"
     },
@@ -2205,6 +2205,36 @@
       "lastCheckedAt": "2026-12-26T06:22:09.631Z",
       "lastFetchStatus": "success",
       "lastExtractionStatus": "success"
+    },
+    {
+      "sourceId": "huanglong-extreme-endurance-race-2027-registration",
+      "editionId": "huanglong-extreme-endurance-race-2027",
+      "lastObservedContentHash": null,
+      "lastSuccessfulExtractionHash": null,
+      "lastSuccessfulProvider": null,
+      "lastSuccessfulModel": null,
+      "lastSuccessfulPromptVersion": null,
+      "lastSuccessfulProcessingVersion": null,
+      "lastSuccessfulExtractionAt": null,
+      "lastExtractionMethod": null,
+      "lastCheckedAt": "2026-12-29T07:29:58.414Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
+    },
+    {
+      "sourceId": "huanglong-extreme-endurance-race-2027-facts",
+      "editionId": "huanglong-extreme-endurance-race-2027",
+      "lastObservedContentHash": null,
+      "lastSuccessfulExtractionHash": null,
+      "lastSuccessfulProvider": null,
+      "lastSuccessfulModel": null,
+      "lastSuccessfulPromptVersion": null,
+      "lastSuccessfulProcessingVersion": null,
+      "lastSuccessfulExtractionAt": null,
+      "lastExtractionMethod": null,
+      "lastCheckedAt": "2026-12-29T07:29:59.141Z",
+      "lastFetchStatus": "fetch_error",
+      "lastExtractionStatus": "not_attempted"
     }
   ]
 }
