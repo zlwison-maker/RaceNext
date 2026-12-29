@@ -1,15 +1,30 @@
 {
-  "checkedAt": "2026-12-25T09:25:25.314Z",
-  "sourceCommit": "bd87d35e49b03853a185e41844da832bdc97894b",
+  "checkedAt": "2026-12-29T02:28:38.886Z",
+  "sourceCommit": "31ffc1840889e4a66b662a04599fa495d8c4edae",
   "client": "baa79c57550bd25eb9f8f2ddf407091c7b15aea1",
   "localSmokeEndpoints": 35,
-  "homeOn20261225": 23,
-  "localCategories": 98,
+  "homeOn20261229": 20,
+  "canonicalCount": 102,
+  "unpublishedCanonicalIds": [
+    "guangzhou-100-2027-55k",
+    "standard-chartered-hong-kong-marathon-2027-half-marathon",
+    "standard-chartered-hong-kong-marathon-2027-10k",
+    "standard-chartered-hong-kong-marathon-2027-10k-wheelchair"
+  ],
+  "publicCanonicalCount": 98,
+  "localDisplayCount": 103,
+  "displayOnlyStageIds": [
+    "huanglong-extreme-endurance-race-2027-t2-d1",
+    "huanglong-extreme-endurance-race-2027-t2-d2",
+    "huanglong-extreme-endurance-race-2027-t3-d1",
+    "huanglong-extreme-endurance-race-2027-t3-d2",
+    "huanglong-extreme-endurance-race-2027-t3-d3"
+  ],
   "distinctViewModelImageUrlsComparedWithDisk": 91,
   "matchedProductionEditionCount": 33,
   "columns": [
     "editionId",
-    "categoryCount",
+    "displayCount",
     "registrationStatus",
     "sha256(JSON.stringify(response.race))"
   ],
@@ -214,9 +229,9 @@
     ],
     [
       "huanglong-extreme-endurance-race-2027",
-      3,
+      8,
       "unknown",
-      "6ce84dbda46fc44ecba09023ecf135edfdc9fba493bd8503098b77c397e1e185"
+      "7a2b0094f4b5c513bee03276ed13e176e855b6f505c98bf9623ee4c735fc2e13"
     ]
   ],
   "huanglongAssetBytesAndSha256": {
