@@ -1,6 +1,6 @@
 # 2027 Outopia 第八届黄龙极限耐力赛开发交接
 
-2026-12-29 更新，[Draft PR #68](https://github.com/zlwison-maker/RaceNext/pull/68)。等候 Human Review、微信真机验收和图片授权确认。仅本地开发，未合并、未部署、未上传或提审微信小程序。
+2026-12-29，[PR #68](https://github.com/zlwison-maker/RaceNext/pull/68) 已合并、上线并完成微信正式版 1.0.1 真机验收。Human 已确认图片公开与背景延展授权。下文保留开发阶段的核验记录，生产结果见[发布结项](PR68_PRODUCTION_RELEASE_CLOSEOUT_20261229.md)。
 
 ## 基线与输入
 
@@ -75,4 +75,4 @@ Canonical 保存本次观察 registration_open，绑定平台和渠道范围。�
 - PASS 1.0.1 请求和 ViewModel 回放，34 场、98 个公开独立组别、103 个展示项。原 33 场列表项和全部详情业务对象与公网一致，外层 dataUpdatedAt 随数据批次更新。与 main 对照六个固定时钟，覆盖开报前后、渠道截止、跨年及赛期，原 33 场动态结果一致。91 个去重展示图片路径和黄龙原图、分享源均 HTTP 200 且和本地字节匹配。模拟跳转 4/4。
 - 临时目录 `/private/tmp/racenext-huanglong.lcAdAg/RaceNext-Huanglong-device-QA`，取自 [1.0.1](https://github.com/zlwison-maker/RaceNext/commit/baa79c57550bd25eb9f8f2ddf407091c7b15aea1)，仅临时开发地址及工具配置不同。启动文件在同级 `start-huanglong-qa.command`，12 月 29 日地址 `http://192.168.50.122:4268/api/races`。若 IP 变化，停旧进程后再启动并重新编译。临时目录可能被系统清理。
 - 同一 Wi-Fi 下先用手机浏览器验证列表，再导入目录，清缓存、编译、预览扫码。仅在本地调试跳过域名校验，必要时开启小程序调试。首页当日过滤后 20 场，黄龙在末尾。检查八项、各枪、指南 T2/T3、四家携程跳转、图片及转发预览。报名入口在 API 核对，旧版详情无单独报名按钮。
-- 待确认图片公开及延展使用权、Human 真机、发布授权。后续兼容数据和媒体仅走 API-only，复查线上 1.0.1。合入 main 后按 PR #62 主动安全衔接 Data PR，保护 Pending、审核和 State，验证 prepare。此阶段未同步或触发监测。
+- 发布后已按 PR #62 完成 Data PR 基线同步。[生产回归、回滚点及连续性验收](PR68_PRODUCTION_RELEASE_CLOSEOUT_20261229.md)已归档。
