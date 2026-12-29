@@ -2,11 +2,11 @@ import { NextResponse } from "next/server";
 
 import { loadPublicRaceListResult } from "../../../lib/raceGraphPublicServer";
 
-export const revalidate = 300;
+export const dynamic = "force-dynamic";
 
 const PUBLIC_HEADERS = {
   "Access-Control-Allow-Origin": "*",
-  "Cache-Control": "public, s-maxage=300, stale-while-revalidate=3600",
+  "Cache-Control": "public, max-age=0, s-maxage=120, must-revalidate",
 } as const;
 
 export async function GET() {

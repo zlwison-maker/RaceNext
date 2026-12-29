@@ -41,7 +41,7 @@ const manifest: { races: Candidate[] } = JSON.parse(read(`${input}/manifest.json
 const registry = await loadRaceSourceRegistry();
 const graph: RaceGraphSnapshot = JSON.parse(read("data/canonical/race-graph-v1.json").toString());
 function getRace(editionId: string) {
-  const result = createPublicRaceDetailResult(graph, editionId);
+  const result = createPublicRaceDetailResult(graph, editionId, Date.parse("2026-12-16T08:00:00Z"));
   equal(result.status, 200, editionId);
   if (result.status !== 200) throw new Error("Missing public race");
   return result.body.race;

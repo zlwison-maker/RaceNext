@@ -10,6 +10,7 @@ const graph = JSON.parse(readFileSync(graphPath, "utf8"));
 const checkOnly = process.argv.includes("--check");
 // These editions keep their independent share composition.
 const shareSources = new Map([
+  ["huanglong-extreme-endurance-race-2027", "/races/huanglong-extreme-endurance-race/2027/share-source-20261225.jpg"],
   ["meishan-renshou-half-marathon-2027", "/races/meishan-renshou-half-marathon/2027/cover-display.jpg"],
   ["dalian-100-2027", "/races/dalian-100/2027/cover-display.jpg"],
   ["wuxi-marathon-2027", "/races/wuxi-marathon/2027/share-source-20261215.jpg"],

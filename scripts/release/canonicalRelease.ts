@@ -22,6 +22,7 @@ export function buildCanonicalReleaseManifest(
   snapshot: RaceGraphSnapshot,
   registry: RaceSourceRegistry,
   commitSha: string,
+  now = Date.now(),
 ): CanonicalReleaseManifest {
   assertRaceGraphSnapshot(snapshot);
   assertRaceSourceRegistry(registry);
@@ -37,14 +38,14 @@ export function buildCanonicalReleaseManifest(
     if (!gate.publishable || gate.issues.length)
       throw new Error(`RELEASE_PUBLIC_FACT_GATE:${record.edition.editionId}`);
   }
-  const list = createPublicRaceListResult(snapshot);
+  const list = createPublicRaceListResult(snapshot, now);
   if (list.status !== 200 || list.body.races.length === 0)
     throw new Error("RELEASE_PUBLIC_LIST_UNAVAILABLE");
   const expected: CanonicalReleaseManifest["expected"] = [
     { path: "/api/races", body: list.body },
   ];
   for (const race of list.body.races) {
-    const detail = createPublicRaceDetailResult(snapshot, race.editionId);
+    const detail = createPublicRaceDetailResult(snapshot, race.editionId, now);
     if (detail.status !== 200)
       throw new Error(`RELEASE_DETAIL_UNAVAILABLE:${race.editionId}`);
     expected.push({
