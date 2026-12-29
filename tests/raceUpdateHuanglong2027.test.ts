@@ -51,12 +51,14 @@ test("Huanglong binds each fact to the current Edition and preserves the five co
   }
 });
 
-test("Huanglong exposes three physical courses, two multi-wave starts and no synthetic stage or CP", () => {
+test("Huanglong keeps three Canonical categories, two multi-wave starts and no CP", () => {
   const race = detail();
   deepEqual([race.raceDate, race.endDate], ["2027-06-24", "2027-06-27"]);
-  deepEqual(race.categories.map(c => c.distanceKm), [15, 30, 50]);
+  deepEqual(record.categories.map(c => c.distanceKm), [15, 30, 50]);
+  const daily = race.categories.slice(0, 3);
+  deepEqual(daily.map(c => c.categoryId), record.categories.map(c => c.categoryId));
   equal(race.raceStrategy, null);
-  for (const [i, c] of race.categories.entries()) {
+  for (const [i, c] of daily.entries()) {
     const expected = input.categories[i];
     const starts = expected.waves.map(w => expected.date + "T" + w.start + ":00+08:00");
     equal(c.name, expected.name);
@@ -75,6 +77,65 @@ test("Huanglong exposes three physical courses, two multi-wave starts and no syn
         expected.limitMinutes * 60_000);
     }
   }
+});
+
+test("Huanglong exposes eight distinct tabs for five options without creating registration targets", () => {
+  const before = structuredClone(record);
+  const race = detail();
+  const rows = race.categories;
+  deepEqual(rows.map(c => c.shortName), [
+    "古韵松潘 15K", "茶路砺行 30K", "瑶池黄龙 50K",
+    "黄龙双境 T2·D1 30K", "黄龙双境 T2·D2 50K",
+    "黄龙三径 T3·D1 22K", "黄龙三径 T3·D2 30K", "黄龙三径 T3·D3 50K",
+  ]);
+  equal(new Set(rows.map(c => c.categoryId)).size, 8);
+  deepEqual(rows.map(c => c.displayOrder), [1, 2, 3, 4, 5, 6, 7, 8]);
+  deepEqual(rows.filter(c => c.isPrimaryCategory).map(c => c.categoryId), [record.edition.primaryCategoryId]);
+  const options = record.edition.governance.sources.find(s => s.sourceRecordId === id + "-registration")!;
+  deepEqual(options.rawData?.options, ["15K", "30K", "50K", "T3", "T2"]);
+  for (const challenge of input.multiDayChallenges) {
+    for (const stage of challenge.stages) {
+      const course = [...input.categories, ...input.stageOnly].find(c => c.key === stage.stage)!;
+      const c = rows.find(r => r.categoryId === id + "-" + challenge.key.toLowerCase() + "-d" + stage.day)!;
+      const wave = course.waves[stage.wave - 1];
+      const start = course.date + "T" + wave.start + ":00+08:00";
+      deepEqual([c.startAt, c.startTimes], [start, [start]]);
+      deepEqual([c.distanceKm, c.elevationGain, c.elevationLoss, c.cutoffTimeHours],
+        [course.nominalKm, course.elevationGainM, course.elevationLossM, course.limitMinutes / 60]);
+      equal(Date.parse(start) + course.limitMinutes * 60_000, Date.parse(course.date + "T" + wave.cutoff + ":00+08:00"));
+      deepEqual([c.startLocation, c.finishLocation], [course.start, course.finish]);
+      deepEqual([c.registrationUrl, c.coursePoints, c.coursePointDataStatus], [null, null, "unknown"]);
+      deepEqual(Object.keys(c).sort(), Object.keys(rows[0]).sort());
+    }
+  }
+  deepEqual(record, before);
+});
+
+test("Huanglong stage tabs require published courses, the reviewed second guns and current challenge evidence", () => {
+  function simulate(change: (item: typeof record) => void) {
+    const item = structuredClone(record);
+    change(item);
+    const response = createPublicRaceDetailResult({ ...graph, records: [item] }, id, now);
+    if (response.status !== 200) throw new Error("Missing base edition");
+    return response.body.race.categories;
+  }
+  const noTea = simulate(item => { item.categories[1].governance.internalFlags = ["do_not_publish"]; });
+  deepEqual(noTea.map(c => c.distanceKm), [15, 50]);
+  const single = simulate(item => { item.categories[1].startTimes = ["2027-06-26T07:30:00+08:00"]; });
+  equal(single.length, 3);
+  const reversed = simulate(item => { item.categories[2].startTimes!.reverse(); });
+  equal(reversed.length, 3);
+  const noT3 = simulate(item => {
+    item.edition.governance.sources = item.edition.governance.sources.filter(s => s.sourceRecordId !== id + "-official-e01b");
+  });
+  deepEqual(noT3.slice(3).map(c => c.shortName), ["黄龙双境 T2·D1 30K", "黄龙双境 T2·D2 50K"]);
+  const noT2 = simulate(item => {
+    item.edition.governance.sources = item.edition.governance.sources.filter(s => s.sourceRecordId !== id + "-official-e01c");
+  });
+  deepEqual(noT2.slice(3).map(c => c.displayOrder), [4, 5, 6]);
+  deepEqual(noT2.slice(3).map(c => c.categoryId), detail().categories.slice(5).map(c => c.categoryId));
+  const changed = simulate(item => { item.categories[1].elevationGain = 1440; });
+  deepEqual(changed.filter(c => c.distanceKm === 30).map(c => c.elevationGain), [1440, 1440, 1440]);
 });
 
 test("Huanglong never promotes a channel deadline to an Edition closure", () => {

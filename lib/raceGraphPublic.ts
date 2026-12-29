@@ -1,3 +1,4 @@
+import { huanglong2027Display } from "./huanglong2027Display.ts";
 import { registrationDisplay } from "./registrationDisplay.ts";
 import {
   PUBLIC_RACE_GRAPH_SCHEMA_VERSION,
@@ -240,6 +241,10 @@ function toPublicRaceDetail(record: CanonicalRecord, now: number): PublicRaceDet
   const editorialContent = getRaceEditorialContent(event.eventId);
   const raceStrategy = editorialContent?.raceStrategy ?? null;
   const raceStrategyCategoryId = raceStrategy?.categoryId ?? null;
+  const categories = record.categories
+    .filter((category) => isCategoryPublishable(category, edition))
+    .sort((left, right) => left.displayOrder - right.displayOrder || left.categoryId.localeCompare(right.categoryId))
+    .map((category) => toPublicCategory(category, edition.primaryCategoryId ?? null));
 
   return {
     editionId: edition.editionId,
@@ -256,10 +261,7 @@ function toPublicRaceDetail(record: CanonicalRecord, now: number): PublicRaceDet
     heroImage: edition.heroImage ?? null,
     registrationStatus: registrationDisplay(edition, now),
     registrationUrl: edition.registrationUrl ?? null,
-    categories: record.categories
-      .filter((category) => isCategoryPublishable(category, edition))
-      .sort((left, right) => left.displayOrder - right.displayOrder || left.categoryId.localeCompare(right.categoryId))
-      .map((category) => toPublicCategory(category, edition.primaryCategoryId ?? null)),
+    categories: huanglong2027Display(edition, categories),
     raceGuide: toPublicRaceGuide(editorialContent),
     raceStrategy: raceStrategyCategoryId === edition.primaryCategoryId
       && record.categories.some(({ categoryId }) => categoryId === raceStrategyCategoryId)
