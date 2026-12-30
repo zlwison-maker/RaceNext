@@ -23455,6 +23455,2906 @@
           }
         }
       ]
+    },
+    {
+      "event": {
+        "eventId": "yangzhou-half-marathon",
+        "canonicalName": "扬州半程马拉松",
+        "eventType": "road",
+        "aliases": [
+          "Yangzhou Half Marathon"
+        ],
+        "homeCountry": "中国",
+        "homeProvince": "江苏省",
+        "homeCity": "扬州市",
+        "officialWebsite": "https://www.yzmls.com/",
+        "organizer": null,
+        "lifecycleStatus": "active",
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "sourceUrl": "https://www.yzmls.com/subject.html?detailId=8651561819679049&topicId=8650044102297829",
+              "sourceRecordId": "yangzhou-half-marathon-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "yangzhou-half-marathon-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届规程五至七，分区两枪，各枪分别计时。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261229-061340).webp",
+                "sha256": "c5668d4a33a0d2affd84213bd9f696932852a38321529f05a6bed55ac35af712",
+                "waves": [
+                  "精英及 A/B",
+                  "C/D/E"
+                ],
+                "raceDate": "2027-03-28",
+                "canonicalName": "扬州半程马拉松",
+                "eventType": "road",
+                "homeProvince": "江苏省",
+                "homeCity": "扬州市",
+                "officialWebsite": "https://www.yzmls.com/"
+              }
+            }
+          ],
+          "fieldSources": {
+            "canonicalName": {
+              "field": "canonicalName",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "eventType": {
+              "field": "eventType",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeProvince": {
+              "field": "homeProvince",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeCity": {
+              "field": "homeCity",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "officialWebsite": {
+              "field": "officialWebsite",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.98,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T09:08:00Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "当届身份独立核验，见 four-20261230。",
+          "internalFlags": []
+        }
+      },
+      "edition": {
+        "editionId": "yangzhou-half-marathon-2027",
+        "eventId": "yangzhou-half-marathon",
+        "editionYear": 2027,
+        "editionName": "2027中国银行世界田联路跑锦标赛暨扬州半程马拉松",
+        "registrationOpenDate": "2026-12-28T10:00:00+08:00",
+        "raceDate": "2027-03-28",
+        "endDate": null,
+        "coverImage": "/races/yangzhou-half-marathon/2027/cover-display-20261230.jpg",
+        "heroImage": "/races/yangzhou-half-marathon/2027/hero-display-20261230.jpg",
+        "primaryCategoryId": "yangzhou-half-marathon-2027-half-marathon",
+        "primaryCategoryName": "半程马拉松",
+        "country": "中国",
+        "province": "江苏省",
+        "city": "扬州市",
+        "district": "广陵区",
+        "venue": "扬州市民中心广场",
+        "region": "east_china",
+        "timezone": "Asia/Shanghai",
+        "registrationStatus": "registration_open",
+        "registrationUrl": "https://www.yzmls.com/",
+        "registrationCloseDate": "2027-01-06T18:00:00+08:00",
+        "officialWebsite": "https://www.yzmls.com/",
+        "rulebookUrl": "https://www.yzmls.com/subject.html?detailId=8651561819679049&topicId=8650044102297829",
+        "lifecycleStatus": "active",
+        "raceDistanceKm": 21.0975,
+        "raceDistances": [
+          21.0975
+        ],
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "sourceUrl": "https://www.yzmls.com/subject.html?detailId=8651561819679049&topicId=8650044102297829",
+              "sourceRecordId": "yangzhou-half-marathon-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "yangzhou-half-marathon-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届规程五至七，分区两枪，各枪分别计时。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261229-061340).webp",
+                "sha256": "c5668d4a33a0d2affd84213bd9f696932852a38321529f05a6bed55ac35af712",
+                "waves": [
+                  "精英及 A/B",
+                  "C/D/E"
+                ],
+                "raceDate": "2027-03-28",
+                "latestRelevantOfficialEditionYear": 2027,
+                "province": "江苏省",
+                "city": "扬州市",
+                "district": "广陵区",
+                "editionName": "2027中国银行世界田联路跑锦标赛暨扬州半程马拉松",
+                "venue": "扬州市民中心广场",
+                "officialWebsite": "https://www.yzmls.com/",
+                "rulebookUrl": "https://www.yzmls.com/subject.html?detailId=8651561819679049&topicId=8650044102297829"
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-entry",
+              "sourceUrl": "https://www.yzmls.com/subject.html?detailId=8651562692094338&topicId=8650045058599213",
+              "sourceRecordId": "yangzhou-half-marathon-2027-entry",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "yangzhou-half-marathon-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "报名须知，大众报名及缴费安排，1 月中下旬抽签，不使用平台精确时间。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261229-061330).webp",
+                "sha256": "163d34c685e0a1cb94dcbbe7d9f54fe2c0e08aaf6e76ca65ab67d834a13a51a2",
+                "foreignFeeUSD": 60,
+                "raceDate": "2027-03-28",
+                "registrationOpenDate": "2026-12-28T10:00:00+08:00",
+                "registrationCloseDate": "2027-01-06T18:00:00+08:00",
+                "registrationStatus": "registration_open",
+                "registrationUrl": "https://www.yzmls.com/"
+              }
+            }
+          ],
+          "fieldSources": {
+            "province": {
+              "field": "province",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "city": {
+              "field": "city",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "district": {
+              "field": "district",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "editionName": {
+              "field": "editionName",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "raceDate": {
+              "field": "raceDate",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "venue": {
+              "field": "venue",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "officialWebsite": {
+              "field": "officialWebsite",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "rulebookUrl": {
+              "field": "rulebookUrl",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationOpenDate": {
+              "field": "registrationOpenDate",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-entry",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationCloseDate": {
+              "field": "registrationCloseDate",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-entry",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationStatus": {
+              "field": "registrationStatus",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-entry",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationUrl": {
+              "field": "registrationUrl",
+              "sourceType": "official",
+              "sourceName": "yangzhou-half-marathon-2027-entry",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.98,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T09:08:00Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "大众半马，不另建精英5公里。",
+          "internalFlags": [],
+          "publicationGate": {
+            "requestedEditionYear": 2027,
+            "latestRelevantOfficialEditionYear": 2027,
+            "latestOfficialEditionSourceRecordId": "yangzhou-half-marathon-2027-facts",
+            "primarySourceRecordId": "yangzhou-half-marathon-2027-facts",
+            "secondarySourceRecordId": "yangzhou-half-marathon-2027-entry",
+            "raceDateSourceRecordIds": [
+              "yangzhou-half-marathon-2027-facts",
+              "yangzhou-half-marathon-2027-entry"
+            ],
+            "dateEvidenceStatus": "verified",
+            "conflictStatus": "none",
+            "publishable": true,
+            "checkedAt": "2026-12-30T09:08:00Z"
+          }
+        }
+      },
+      "categories": [
+        {
+          "categoryId": "yangzhou-half-marathon-2027-half-marathon",
+          "editionId": "yangzhou-half-marathon-2027",
+          "categoryName": "半程马拉松",
+          "distanceKm": 21.0975,
+          "elevationGain": null,
+          "shortName": "半程马拉松",
+          "displayOrder": 1,
+          "startAt": null,
+          "startTimes": [
+            "2027-03-28T07:40:00+08:00",
+            "2027-03-28T08:00:00+08:00"
+          ],
+          "cutoffTimeHours": 3,
+          "startLocation": "扬州市民中心广场",
+          "finishLocation": "文昌西路新区岗",
+          "elevationLoss": null,
+          "altitudeMin": null,
+          "altitudeMax": null,
+          "fee": 180,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": 18,
+          "qualificationRequired": true,
+          "qualificationRules": "截止日前24个月内至少一次半程马拉松或两次10公里及以上完赛。",
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T09:08:00Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-facts",
+                "sourceUrl": "https://www.yzmls.com/subject.html?detailId=8651561819679049&topicId=8650044102297829",
+                "sourceRecordId": "yangzhou-half-marathon-2027-facts",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "yangzhou-half-marathon-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届规程五至七，分区两枪，各枪分别计时。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261229-061340).webp",
+                  "sha256": "c5668d4a33a0d2affd84213bd9f696932852a38321529f05a6bed55ac35af712",
+                  "waves": [
+                    "精英及 A/B",
+                    "C/D/E"
+                  ],
+                  "raceDate": "2027-03-28",
+                  "categoryId": "yangzhou-half-marathon-2027-half-marathon",
+                  "categoryName": "半程马拉松",
+                  "distanceKm": 21.0975,
+                  "startLocation": "扬州市民中心广场",
+                  "finishLocation": "文昌西路新区岗",
+                  "cutoffTimeHours": 3,
+                  "startTimes": [
+                    "2027-03-28T07:40:00+08:00",
+                    "2027-03-28T08:00:00+08:00"
+                  ]
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-entry",
+                "sourceUrl": "https://www.yzmls.com/subject.html?detailId=8651562692094338&topicId=8650045058599213",
+                "sourceRecordId": "yangzhou-half-marathon-2027-entry",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "yangzhou-half-marathon-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "报名须知，大众报名及缴费安排，1 月中下旬抽签，不使用平台精确时间。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261229-061330).webp",
+                  "sha256": "163d34c685e0a1cb94dcbbe7d9f54fe2c0e08aaf6e76ca65ab67d834a13a51a2",
+                  "foreignFeeUSD": 60,
+                  "raceDate": "2027-03-28",
+                  "categoryId": "yangzhou-half-marathon-2027-half-marathon",
+                  "fee": 180,
+                  "currency": "CNY",
+                  "minAge": 18,
+                  "qualificationRequired": true,
+                  "qualificationRules": "截止日前24个月内至少一次半程马拉松或两次10公里及以上完赛。"
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-entry",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-entry",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "minAge": {
+                "field": "minAge",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-entry",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRequired": {
+                "field": "qualificationRequired",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-entry",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRules": {
+                "field": "qualificationRules",
+                "sourceType": "official",
+                "sourceName": "yangzhou-half-marathon-2027-entry",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.98,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-30T09:08:00Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "各枪分别计时。人民币为境内及港澳台报名费。",
+            "internalFlags": []
+          }
+        }
+      ]
+    },
+    {
+      "event": {
+        "eventId": "west-lake-half-marathon",
+        "canonicalName": "西湖半程马拉松",
+        "eventType": "road",
+        "aliases": [
+          "West Lake Half Marathon"
+        ],
+        "homeCountry": "中国",
+        "homeProvince": "浙江省",
+        "homeCity": "杭州市",
+        "officialWebsite": "https://xm.zhetiyu.cn/",
+        "organizer": null,
+        "lifecycleStatus": "active",
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "sourceUrl": "https://xm.zhetiyu.cn/newsDetail/2137498009615679490",
+              "sourceRecordId": "west-lake-half-marathon-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "west-lake-half-marathon-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "官网规程二（五），具体分枪办法另行通知，仅记录 06:30 大会时间。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-starts.jpg",
+                "sha256": "55e15216698a0a583076a7556fcf8090024916db592a5a1442965d0642cd0370",
+                "announcedStart": "06:30",
+                "cutoffBasis": {
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-cutoff.jpg",
+                  "sha256": "dc9dd8769eb65bf5e1953ec4d683bf7fcec8e17cf019aff9dac03397c1b4ae20"
+                },
+                "qualificationEvidence": {
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-qualification.jpg",
+                  "sha256": "31bf09cd8052f0d451038bd5742450b89d1e9dd85504869ceb2242bb9acbe582"
+                },
+                "raceDate": "2027-03-21",
+                "canonicalName": "西湖半程马拉松",
+                "eventType": "road",
+                "homeProvince": "浙江省",
+                "homeCity": "杭州市",
+                "officialWebsite": "https://xm.zhetiyu.cn/"
+              }
+            }
+          ],
+          "fieldSources": {
+            "canonicalName": {
+              "field": "canonicalName",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "eventType": {
+              "field": "eventType",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeProvince": {
+              "field": "homeProvince",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeCity": {
+              "field": "homeCity",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "officialWebsite": {
+              "field": "officialWebsite",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.98,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T09:08:00Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "当届身份独立核验，见 four-20261230。",
+          "internalFlags": []
+        }
+      },
+      "edition": {
+        "editionId": "west-lake-half-marathon-2027",
+        "eventId": "west-lake-half-marathon",
+        "editionYear": 2027,
+        "editionName": "2027西湖半程马拉松",
+        "registrationOpenDate": "2026-12-29T10:00:00+08:00",
+        "raceDate": "2027-03-21",
+        "endDate": null,
+        "coverImage": "/races/west-lake-half-marathon/2027/cover-display-20261230.jpg",
+        "heroImage": "/races/west-lake-half-marathon/2027/hero-display-20261230.jpg",
+        "primaryCategoryId": "west-lake-half-marathon-2027-half-marathon",
+        "primaryCategoryName": "半程马拉松",
+        "country": "中国",
+        "province": "浙江省",
+        "city": "杭州市",
+        "district": "西湖区",
+        "venue": "浙江省黄龙体育中心",
+        "region": "east_china",
+        "timezone": "Asia/Shanghai",
+        "registrationStatus": "registration_open",
+        "registrationUrl": "https://xm.zhetiyu.cn/",
+        "registrationCloseDate": "2027-01-07T17:00:00+08:00",
+        "officialWebsite": "https://xm.zhetiyu.cn/",
+        "rulebookUrl": "https://xm.zhetiyu.cn/newsDetail/2137498009615679490",
+        "lifecycleStatus": "active",
+        "raceDistanceKm": 21.0975,
+        "raceDistances": [
+          21.0975
+        ],
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "sourceUrl": "https://xm.zhetiyu.cn/newsDetail/2137498009615679490",
+              "sourceRecordId": "west-lake-half-marathon-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "west-lake-half-marathon-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "官网规程二（五），具体分枪办法另行通知，仅记录 06:30 大会时间。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-starts.jpg",
+                "sha256": "55e15216698a0a583076a7556fcf8090024916db592a5a1442965d0642cd0370",
+                "announcedStart": "06:30",
+                "cutoffBasis": {
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-cutoff.jpg",
+                  "sha256": "dc9dd8769eb65bf5e1953ec4d683bf7fcec8e17cf019aff9dac03397c1b4ae20"
+                },
+                "qualificationEvidence": {
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-qualification.jpg",
+                  "sha256": "31bf09cd8052f0d451038bd5742450b89d1e9dd85504869ceb2242bb9acbe582"
+                },
+                "raceDate": "2027-03-21",
+                "latestRelevantOfficialEditionYear": 2027,
+                "province": "浙江省",
+                "city": "杭州市",
+                "district": "西湖区",
+                "editionName": "2027西湖半程马拉松",
+                "venue": "浙江省黄龙体育中心",
+                "officialWebsite": "https://xm.zhetiyu.cn/",
+                "rulebookUrl": "https://xm.zhetiyu.cn/newsDetail/2137498009615679490",
+                "registrationOpenDate": "2026-12-29T10:00:00+08:00",
+                "registrationCloseDate": "2027-01-07T17:00:00+08:00",
+                "registrationStatus": "registration_open",
+                "registrationUrl": "https://xm.zhetiyu.cn/"
+              }
+            },
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "west-lake-half-marathon-2027-entry",
+              "sourceUrl": "https://zuicool.com/event/65495",
+              "sourceRecordId": "west-lake-half-marathon-2027-entry",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "west-lake-half-marathon-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "辅助核验身份与赛期，男女分线和起算年不采信。",
+                "raceDate": "2027-03-21"
+              }
+            }
+          ],
+          "fieldSources": {
+            "province": {
+              "field": "province",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "city": {
+              "field": "city",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "district": {
+              "field": "district",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "editionName": {
+              "field": "editionName",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "raceDate": {
+              "field": "raceDate",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "venue": {
+              "field": "venue",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "officialWebsite": {
+              "field": "officialWebsite",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "rulebookUrl": {
+              "field": "rulebookUrl",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationOpenDate": {
+              "field": "registrationOpenDate",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationCloseDate": {
+              "field": "registrationCloseDate",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationStatus": {
+              "field": "registrationStatus",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationUrl": {
+              "field": "registrationUrl",
+              "sourceType": "official",
+              "sourceName": "west-lake-half-marathon-2027-facts",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.92,
+          "verified": false,
+          "verificationStatus": "pending",
+          "verifiedAt": null,
+          "missingFields": [
+            "startTimes"
+          ],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "完整分枪待通知，整场暂不公开。",
+          "internalFlags": [
+            "do_not_publish"
+          ],
+          "publicationGate": {
+            "requestedEditionYear": 2027,
+            "latestRelevantOfficialEditionYear": 2027,
+            "latestOfficialEditionSourceRecordId": "west-lake-half-marathon-2027-facts",
+            "primarySourceRecordId": "west-lake-half-marathon-2027-facts",
+            "secondarySourceRecordId": "west-lake-half-marathon-2027-entry",
+            "raceDateSourceRecordIds": [
+              "west-lake-half-marathon-2027-facts",
+              "west-lake-half-marathon-2027-entry"
+            ],
+            "dateEvidenceStatus": "verified",
+            "conflictStatus": "none",
+            "publishable": true,
+            "checkedAt": "2026-12-30T09:08:00Z"
+          }
+        }
+      },
+      "categories": [
+        {
+          "categoryId": "west-lake-half-marathon-2027-half-marathon",
+          "editionId": "west-lake-half-marathon-2027",
+          "categoryName": "半程马拉松",
+          "distanceKm": 21.0975,
+          "elevationGain": null,
+          "shortName": "半程马拉松",
+          "displayOrder": 1,
+          "startAt": null,
+          "startTimes": null,
+          "cutoffTimeHours": 2.1666666666666665,
+          "startLocation": "浙江省黄龙体育中心",
+          "finishLocation": "浙江省黄龙体育中心",
+          "elevationLoss": null,
+          "altitudeMin": null,
+          "altitudeMax": null,
+          "fee": 200,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": 18,
+          "qualificationRequired": true,
+          "qualificationRules": "2025-01-01 至 2027-01-01，中国马拉松官网或浙马积分赛事，半马不超过 1:55:00 或全马不超过 4:00:00。",
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T09:08:00Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "sourceUrl": "https://xm.zhetiyu.cn/newsDetail/2137498009615679490",
+                "sourceRecordId": "west-lake-half-marathon-2027-facts",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "west-lake-half-marathon-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "官网规程二（五），具体分枪办法另行通知，仅记录 06:30 大会时间。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-starts.jpg",
+                  "sha256": "55e15216698a0a583076a7556fcf8090024916db592a5a1442965d0642cd0370",
+                  "announcedStart": "06:30",
+                  "cutoffBasis": {
+                    "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-cutoff.jpg",
+                    "sha256": "dc9dd8769eb65bf5e1953ec4d683bf7fcec8e17cf019aff9dac03397c1b4ae20"
+                  },
+                  "qualificationEvidence": {
+                    "originalFile": "docs/project/inputs/four-20261230/evidence/west-lake-qualification.jpg",
+                    "sha256": "31bf09cd8052f0d451038bd5742450b89d1e9dd85504869ceb2242bb9acbe582"
+                  },
+                  "raceDate": "2027-03-21",
+                  "categoryId": "west-lake-half-marathon-2027-half-marathon",
+                  "categoryName": "半程马拉松",
+                  "distanceKm": 21.0975,
+                  "startLocation": "浙江省黄龙体育中心",
+                  "finishLocation": "浙江省黄龙体育中心",
+                  "cutoffTimeHours": 2.1666666666666665,
+                  "fee": 200,
+                  "currency": "CNY",
+                  "minAge": 18,
+                  "qualificationRequired": true,
+                  "qualificationRules": "2025-01-01 至 2027-01-01，中国马拉松官网或浙马积分赛事，半马不超过 1:55:00 或全马不超过 4:00:00。"
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "minAge": {
+                "field": "minAge",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRequired": {
+                "field": "qualificationRequired",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRules": {
+                "field": "qualificationRules",
+                "sourceType": "official",
+                "sourceName": "west-lake-half-marathon-2027-facts",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.98,
+            "verified": false,
+            "verificationStatus": "pending",
+            "verifiedAt": null,
+            "missingFields": [
+              "startTimes"
+            ],
+            "lastCrawledAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "分枪待补充通知，关门按最后一枪，路线拟定。",
+            "internalFlags": [
+              "do_not_publish"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "event": {
+        "eventId": "huangyan-jiufeng-trail",
+        "canonicalName": "黄岩九峰越野大师赛",
+        "eventType": "trail",
+        "aliases": [
+          "Nine Peaks Grandmaster Challenge by TSAIGU"
+        ],
+        "homeCountry": "中国",
+        "homeProvince": "浙江省",
+        "homeCity": "台州市",
+        "officialWebsite": null,
+        "organizer": null,
+        "lifecycleStatus": "active",
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "sourceUrl": "https://zuicool.com/event/46637",
+              "sourceRecordId": "huangyan-jiufeng-trail-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "huangyan-jiufeng-trail-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届赛事页两组分枪、关门与公众号入口。仅作平台来源。",
+                "raceDate": "2027-02-21",
+                "canonicalName": "黄岩九峰越野大师赛",
+                "eventType": "trail",
+                "homeProvince": "浙江省",
+                "homeCity": "台州市"
+              }
+            }
+          ],
+          "fieldSources": {
+            "canonicalName": {
+              "field": "canonicalName",
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "eventType": {
+              "field": "eventType",
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeProvince": {
+              "field": "homeProvince",
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeCity": {
+              "field": "homeCity",
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.92,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T09:08:00Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "当届身份独立核验，见 four-20261230。",
+          "internalFlags": []
+        }
+      },
+      "edition": {
+        "editionId": "huangyan-jiufeng-trail-2027",
+        "eventId": "huangyan-jiufeng-trail",
+        "editionYear": 2027,
+        "editionName": "2027黄岩九峰越野大师赛",
+        "registrationOpenDate": "2026-12-31T10:00:00+08:00",
+        "raceDate": "2027-02-21",
+        "endDate": null,
+        "coverImage": "/races/huangyan-jiufeng-trail/2027/cover-display-20261230.jpg",
+        "heroImage": "/races/huangyan-jiufeng-trail/2027/hero-display-20261230.jpg",
+        "primaryCategoryId": "huangyan-jiufeng-trail-2027-mass-30k",
+        "primaryCategoryName": "黄金联赛大众组",
+        "country": "中国",
+        "province": "浙江省",
+        "city": "台州市",
+        "district": "黄岩区",
+        "venue": "九峰公园西大门广场",
+        "region": "east_china",
+        "timezone": "Asia/Shanghai",
+        "registrationStatus": "upcoming",
+        "registrationUrl": null,
+        "registrationCloseDate": "2027-01-05T10:00:00+08:00",
+        "officialWebsite": null,
+        "rulebookUrl": null,
+        "lifecycleStatus": "active",
+        "raceDistanceKm": 30,
+        "raceDistances": [
+          30
+        ],
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "sourceUrl": "https://zuicool.com/event/46637",
+              "sourceRecordId": "huangyan-jiufeng-trail-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "huangyan-jiufeng-trail-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届赛事页两组分枪、关门与公众号入口。仅作平台来源。",
+                "raceDate": "2027-02-21",
+                "latestRelevantOfficialEditionYear": 2027,
+                "province": "浙江省",
+                "city": "台州市",
+                "district": "黄岩区"
+              }
+            },
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-entry",
+              "sourceUrl": "https://zuicool.com/news/archives/326137",
+              "sourceRecordId": "huangyan-jiufeng-trail-2027-entry",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "huangyan-jiufeng-trail-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "主办方大众报名须知转载，含两组名额、起终点、报名时段。",
+                "raceDate": "2027-02-21"
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+              "sourceRecordId": "huangyan-jiufeng-trail-2027-public-notice",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "huangyan-jiufeng-trail-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届大众须知，基本信息、报名规则与时间轴，原图由最酷转载。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/jiufeng-public.jpg",
+                "sha256": "be1871869e4cbc7a59356843983660a7bfe38f3031ea3b952f46ee25d1a1b441",
+                "imageUrl": "https://zc3wp-uploads.bkt.zuicool.com/2026/12/85033b23aa4758720b9bbbb3c161f34437ef753f.jpeg?imageView2/2/w/750",
+                "hostedBy": "https://zuicool.com/news/archives/326137",
+                "lotteryIfOversubscribed": "2027-01-06T17:00:00+08:00",
+                "entryChannel": "柴古唐斯公众号",
+                "raceDate": "2027-02-21",
+                "editionName": "2027黄岩九峰越野大师赛",
+                "venue": "九峰公园西大门广场",
+                "registrationOpenDate": "2026-12-31T10:00:00+08:00",
+                "registrationCloseDate": "2027-01-05T10:00:00+08:00",
+                "registrationStatus": "upcoming"
+              }
+            }
+          ],
+          "fieldSources": {
+            "province": {
+              "field": "province",
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "city": {
+              "field": "city",
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "district": {
+              "field": "district",
+              "sourceType": "registration_platform",
+              "sourceName": "huangyan-jiufeng-trail-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "editionName": {
+              "field": "editionName",
+              "sourceType": "official",
+              "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "raceDate": {
+              "field": "raceDate",
+              "sourceType": "official",
+              "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "venue": {
+              "field": "venue",
+              "sourceType": "official",
+              "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationOpenDate": {
+              "field": "registrationOpenDate",
+              "sourceType": "official",
+              "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationCloseDate": {
+              "field": "registrationCloseDate",
+              "sourceType": "official",
+              "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationStatus": {
+              "field": "registrationStatus",
+              "sourceType": "official",
+              "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.92,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T09:08:00Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "仅大众申请窗口，报名通过柴古唐斯公众号，不构造 URL。",
+          "internalFlags": [],
+          "publicationGate": {
+            "requestedEditionYear": 2027,
+            "latestRelevantOfficialEditionYear": 2027,
+            "latestOfficialEditionSourceRecordId": "huangyan-jiufeng-trail-2027-facts",
+            "primarySourceRecordId": "huangyan-jiufeng-trail-2027-facts",
+            "secondarySourceRecordId": "huangyan-jiufeng-trail-2027-entry",
+            "raceDateSourceRecordIds": [
+              "huangyan-jiufeng-trail-2027-facts",
+              "huangyan-jiufeng-trail-2027-entry"
+            ],
+            "dateEvidenceStatus": "verified",
+            "conflictStatus": "none",
+            "publishable": true,
+            "checkedAt": "2026-12-30T09:08:00Z"
+          }
+        }
+      },
+      "categories": [
+        {
+          "categoryId": "huangyan-jiufeng-trail-2027-mass-30k",
+          "editionId": "huangyan-jiufeng-trail-2027",
+          "categoryName": "黄金联赛大众组",
+          "distanceKm": 30,
+          "elevationGain": 2079,
+          "shortName": "黄金联赛大众组",
+          "displayOrder": 1,
+          "startAt": null,
+          "startTimes": [
+            "2027-02-21T07:00:00+08:00",
+            "2027-02-21T07:10:00+08:00",
+            "2027-02-21T07:20:00+08:00",
+            "2027-02-21T07:30:00+08:00"
+          ],
+          "cutoffTimeHours": 6.75,
+          "startLocation": "九峰公园西大门广场",
+          "finishLocation": "九峰公园西大门广场",
+          "elevationLoss": null,
+          "altitudeMin": null,
+          "altitudeMax": null,
+          "fee": 568,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": 18,
+          "qualificationRequired": true,
+          "qualificationRules": "一年内完成至少一次20公里及以上跑步比赛。",
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T09:08:00Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "sourceRecordId": "huangyan-jiufeng-trail-2027-public-notice",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huangyan-jiufeng-trail-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届大众须知，基本信息、报名规则与时间轴，原图由最酷转载。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/jiufeng-public.jpg",
+                  "sha256": "be1871869e4cbc7a59356843983660a7bfe38f3031ea3b952f46ee25d1a1b441",
+                  "imageUrl": "https://zc3wp-uploads.bkt.zuicool.com/2026/12/85033b23aa4758720b9bbbb3c161f34437ef753f.jpeg?imageView2/2/w/750",
+                  "hostedBy": "https://zuicool.com/news/archives/326137",
+                  "lotteryIfOversubscribed": "2027-01-06T17:00:00+08:00",
+                  "entryChannel": "柴古唐斯公众号",
+                  "raceDate": "2027-02-21",
+                  "categoryId": "huangyan-jiufeng-trail-2027-mass-30k",
+                  "categoryName": "黄金联赛大众组",
+                  "startLocation": "九峰公园西大门广场",
+                  "finishLocation": "九峰公园西大门广场",
+                  "elevationGain": 2079,
+                  "minAge": 18,
+                  "qualificationRequired": true,
+                  "qualificationRules": "一年内完成至少一次20公里及以上跑步比赛。",
+                  "fee": 568,
+                  "currency": "CNY"
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-poster",
+                "sourceRecordId": "huangyan-jiufeng-trail-2027-poster",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huangyan-jiufeng-trail-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "赛事预告标称 30K。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261229-061448).webp",
+                  "sha256": "42b98a77df31d870aaa7906e78c2b7ec3fe3d712f96746ee320b728b85526df2",
+                  "raceDate": "2027-02-21",
+                  "categoryId": "huangyan-jiufeng-trail-2027-mass-30k",
+                  "distanceKm": 30
+                }
+              },
+              {
+                "sourceType": "registration_platform",
+                "sourceName": "huangyan-jiufeng-trail-2027-facts",
+                "sourceUrl": "https://zuicool.com/event/46637",
+                "sourceRecordId": "huangyan-jiufeng-trail-2027-facts",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.92,
+                "rawData": {
+                  "editionId": "huangyan-jiufeng-trail-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届赛事页两组分枪、关门与公众号入口。仅作平台来源。",
+                  "raceDate": "2027-02-21",
+                  "categoryId": "huangyan-jiufeng-trail-2027-mass-30k",
+                  "waveLabels": [
+                    "第一枪",
+                    "第二枪",
+                    "第三枪",
+                    "第四枪"
+                  ],
+                  "measuredKm": 29.3,
+                  "startTimes": [
+                    "2027-02-21T07:00:00+08:00",
+                    "2027-02-21T07:10:00+08:00",
+                    "2027-02-21T07:20:00+08:00",
+                    "2027-02-21T07:30:00+08:00"
+                  ],
+                  "cutoffTimeHours": 6.75
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "minAge": {
+                "field": "minAge",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRequired": {
+                "field": "qualificationRequired",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRules": {
+                "field": "qualificationRules",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-public-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-poster",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "registration_platform",
+                "sourceName": "huangyan-jiufeng-trail-2027-facts",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "registration_platform",
+                "sourceName": "huangyan-jiufeng-trail-2027-facts",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.92,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-30T09:08:00Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "大众四枪。组别身份与起终点据报名原图，分枪与时限据当届赛事页。",
+            "internalFlags": []
+          }
+        },
+        {
+          "categoryId": "huangyan-jiufeng-trail-2027-elite-30k",
+          "editionId": "huangyan-jiufeng-trail-2027",
+          "categoryName": "黄金联赛精英组",
+          "distanceKm": 30,
+          "elevationGain": 2079,
+          "shortName": "黄金联赛精英组",
+          "displayOrder": 2,
+          "startAt": null,
+          "startTimes": [
+            "2027-02-21T11:30:00+08:00",
+            "2027-02-21T12:00:00+08:00"
+          ],
+          "cutoffTimeHours": 4,
+          "startLocation": "九峰公园西大门广场",
+          "finishLocation": "九峰公园西大门广场",
+          "elevationLoss": null,
+          "altitudeMin": null,
+          "altitudeMax": null,
+          "fee": null,
+          "currency": null,
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": 18,
+          "qualificationRequired": true,
+          "qualificationRules": "ITRA 半马级或派积分 S 级，男子至少770分、女子至少635分。",
+          "coursePoints": null,
+          "coursePointDataStatus": "unknown",
+          "createdAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T09:08:00Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "sourceRecordId": "huangyan-jiufeng-trail-2027-elite-notice",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huangyan-jiufeng-trail-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届精英须知，基本信息及报名条件。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/jiufeng-elite.jpg",
+                  "sha256": "cae508ada1e2e60f306877d09ea8b618e5cf0e9fddb0ee3caedd7f4b21df683e",
+                  "imageUrl": "https://zc3wp-uploads.bkt.zuicool.com/2026/12/f5571f64ebdbb68d461fd56a2d700fdb412026e2.jpeg?imageView2/2/w/750",
+                  "hostedBy": "https://zuicool.com/news/archives/326140",
+                  "eliteWindow": [
+                    "2027-01-12T10:00:00+08:00",
+                    "2027-01-15T10:00:00+08:00"
+                  ],
+                  "raceDate": "2027-02-21",
+                  "categoryId": "huangyan-jiufeng-trail-2027-elite-30k",
+                  "categoryName": "黄金联赛精英组",
+                  "startLocation": "九峰公园西大门广场",
+                  "finishLocation": "九峰公园西大门广场",
+                  "elevationGain": 2079,
+                  "minAge": 18,
+                  "qualificationRequired": true,
+                  "qualificationRules": "ITRA 半马级或派积分 S 级，男子至少770分、女子至少635分。"
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-poster",
+                "sourceRecordId": "huangyan-jiufeng-trail-2027-poster",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "huangyan-jiufeng-trail-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "赛事预告标称 30K。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261229-061448).webp",
+                  "sha256": "42b98a77df31d870aaa7906e78c2b7ec3fe3d712f96746ee320b728b85526df2",
+                  "raceDate": "2027-02-21",
+                  "categoryId": "huangyan-jiufeng-trail-2027-elite-30k",
+                  "distanceKm": 30
+                }
+              },
+              {
+                "sourceType": "registration_platform",
+                "sourceName": "huangyan-jiufeng-trail-2027-facts",
+                "sourceUrl": "https://zuicool.com/event/46637",
+                "sourceRecordId": "huangyan-jiufeng-trail-2027-facts",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.92,
+                "rawData": {
+                  "editionId": "huangyan-jiufeng-trail-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届赛事页两组分枪、关门与公众号入口。仅作平台来源。",
+                  "raceDate": "2027-02-21",
+                  "categoryId": "huangyan-jiufeng-trail-2027-elite-30k",
+                  "waveLabels": [
+                    "女子",
+                    "男子"
+                  ],
+                  "measuredKm": 29.3,
+                  "startTimes": [
+                    "2027-02-21T11:30:00+08:00",
+                    "2027-02-21T12:00:00+08:00"
+                  ],
+                  "cutoffTimeHours": 4
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "minAge": {
+                "field": "minAge",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRequired": {
+                "field": "qualificationRequired",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "qualificationRules": {
+                "field": "qualificationRules",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-elite-notice",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "huangyan-jiufeng-trail-2027-poster",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "registration_platform",
+                "sourceName": "huangyan-jiufeng-trail-2027-facts",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "registration_platform",
+                "sourceName": "huangyan-jiufeng-trail-2027-facts",
+                "confidence": 0.92,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.92,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-30T09:08:00Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "精英，女先男后。枪次和时限据当届赛事页，未继承大众关门。",
+            "internalFlags": []
+          }
+        }
+      ]
+    },
+    {
+      "event": {
+        "eventId": "trail-donghai-zhoushan",
+        "canonicalName": "越野东海舟山普陀海岛越野赛",
+        "eventType": "trail",
+        "aliases": [
+          "Trail Dong Hai",
+          "舟山普陀海岛越野赛"
+        ],
+        "homeCountry": "中国",
+        "homeProvince": "浙江省",
+        "homeCity": "舟山市",
+        "officialWebsite": null,
+        "organizer": null,
+        "lifecycleStatus": "active",
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "sourceUrl": "https://reg.zuicool.com/83859",
+              "sourceRecordId": "trail-donghai-zhoushan-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "trail-donghai-zhoushan-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "最酷报名页，12 月 30 日显示报名中。仅该渠道截止，不推定全渠道开放。",
+                "channelScope": "最酷",
+                "channelClose": "2027-02-28T23:59:59+08:00",
+                "composite": "TDH+ 双日组合，不作普通组。",
+                "raceDate": "2027-03-13",
+                "endDate": "2027-03-14",
+                "canonicalName": "越野东海舟山普陀海岛越野赛",
+                "eventType": "trail",
+                "homeProvince": "浙江省",
+                "homeCity": "舟山市"
+              }
+            }
+          ],
+          "fieldSources": {
+            "canonicalName": {
+              "field": "canonicalName",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "eventType": {
+              "field": "eventType",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeProvince": {
+              "field": "homeProvince",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "homeCity": {
+              "field": "homeCity",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.92,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T09:08:00Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "当届身份独立核验，见 four-20261230。",
+          "internalFlags": []
+        }
+      },
+      "edition": {
+        "editionId": "trail-donghai-zhoushan-2027",
+        "eventId": "trail-donghai-zhoushan",
+        "editionYear": 2027,
+        "editionName": "越野东海-2027舟山普陀海岛越野赛",
+        "registrationOpenDate": "2026-12-30T10:00:00+08:00",
+        "raceDate": "2027-03-13",
+        "endDate": "2027-03-14",
+        "coverImage": "/races/trail-donghai-zhoushan/2027/cover-display-20261230.jpg",
+        "heroImage": "/races/trail-donghai-zhoushan/2027/hero-display-20261230.jpg",
+        "primaryCategoryId": "trail-donghai-zhoushan-2027-vdh-30",
+        "primaryCategoryName": "VDH-30（黄金联赛）",
+        "country": "中国",
+        "province": "浙江省",
+        "city": "舟山市",
+        "district": "普陀区",
+        "venue": "莲花洋公园广场",
+        "region": "east_china",
+        "timezone": "Asia/Shanghai",
+        "registrationStatus": "registration_open",
+        "registrationUrl": "https://reg.zuicool.com/83859",
+        "registrationCloseDate": null,
+        "officialWebsite": null,
+        "rulebookUrl": null,
+        "lifecycleStatus": "active",
+        "raceDistanceKm": 30,
+        "raceDistances": [
+          65,
+          30,
+          20
+        ],
+        "createdAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T09:08:00Z",
+        "governance": {
+          "sources": [
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "sourceUrl": "https://reg.zuicool.com/83859",
+              "sourceRecordId": "trail-donghai-zhoushan-2027-facts",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "trail-donghai-zhoushan-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "最酷报名页，12 月 30 日显示报名中。仅该渠道截止，不推定全渠道开放。",
+                "channelScope": "最酷",
+                "channelClose": "2027-02-28T23:59:59+08:00",
+                "composite": "TDH+ 双日组合，不作普通组。",
+                "raceDate": "2027-03-13",
+                "endDate": "2027-03-14",
+                "latestRelevantOfficialEditionYear": 2027,
+                "province": "浙江省",
+                "city": "舟山市",
+                "district": "普陀区",
+                "registrationStatus": "registration_open",
+                "registrationUrl": "https://reg.zuicool.com/83859"
+              }
+            },
+            {
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-entry",
+              "sourceUrl": "https://zuicool.com/event/15362",
+              "sourceRecordId": "trail-donghai-zhoushan-2027-entry",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.92,
+              "rawData": {
+                "editionId": "trail-donghai-zhoushan-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届身份与竞赛日期，65K 只有区间。",
+                "raceDate": "2027-03-13",
+                "endDate": "2027-03-14"
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "trail-donghai-zhoushan-2027-rules",
+              "sourceRecordId": "trail-donghai-zhoushan-2027-rules",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "trail-donghai-zhoushan-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届规程第八条，组别、分枪范围、起终点及关门。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052701).webp",
+                "sha256": "554976c8b15efe80ca2515ce93850bf3fc80343a25218f8422407a2f5c3a4ead",
+                "pickup": {
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052651).webp",
+                  "sha256": "555d9689f8134b11d4063702607667033a88b0372a4e50c7f5f769058e057982"
+                },
+                "raceDate": "2027-03-13",
+                "endDate": "2027-03-14",
+                "editionName": "越野东海-2027舟山普陀海岛越野赛",
+                "venue": "莲花洋公园广场"
+              }
+            },
+            {
+              "sourceType": "official",
+              "sourceName": "trail-donghai-zhoushan-2027-schedule",
+              "sourceRecordId": "trail-donghai-zhoushan-2027-schedule",
+              "crawledAt": "2026-12-30T09:08:00Z",
+              "confidence": 0.98,
+              "rawData": {
+                "editionId": "trail-donghai-zhoushan-2027",
+                "editionYear": 2027,
+                "fetchedAt": "2026-12-30T09:08:00Z",
+                "evidenceLocator": "当届开报公告，先到先得、额满即止。",
+                "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052635).webp",
+                "sha256": "5a9136852db6ebfbd764b2e274667a4ac5705f32b4d8241e6ed456fe1476c6c2",
+                "raceDate": "2027-03-13",
+                "endDate": "2027-03-14",
+                "registrationOpenDate": "2026-12-30T10:00:00+08:00"
+              }
+            }
+          ],
+          "fieldSources": {
+            "province": {
+              "field": "province",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "city": {
+              "field": "city",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "district": {
+              "field": "district",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationStatus": {
+              "field": "registrationStatus",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationUrl": {
+              "field": "registrationUrl",
+              "sourceType": "registration_platform",
+              "sourceName": "trail-donghai-zhoushan-2027-facts",
+              "confidence": 0.92,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "editionName": {
+              "field": "editionName",
+              "sourceType": "official",
+              "sourceName": "trail-donghai-zhoushan-2027-rules",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "raceDate": {
+              "field": "raceDate",
+              "sourceType": "official",
+              "sourceName": "trail-donghai-zhoushan-2027-rules",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "venue": {
+              "field": "venue",
+              "sourceType": "official",
+              "sourceName": "trail-donghai-zhoushan-2027-rules",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "endDate": {
+              "field": "endDate",
+              "sourceType": "official",
+              "sourceName": "trail-donghai-zhoushan-2027-rules",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            },
+            "registrationOpenDate": {
+              "field": "registrationOpenDate",
+              "sourceType": "official",
+              "sourceName": "trail-donghai-zhoushan-2027-schedule",
+              "confidence": 0.98,
+              "updatedAt": "2026-12-30T09:08:00Z"
+            }
+          },
+          "sourcePriority": {
+            "official": 100,
+            "registration_platform": 85
+          },
+          "confidence": 0.92,
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T09:08:00Z",
+          "missingFields": [],
+          "lastCrawledAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "schemaVersion": "race-graph-v1",
+          "dataQualityLevel": "B",
+          "reviewNotes": "最酷仅为渠道，截止不外推。TDH+ 仅为组合。",
+          "internalFlags": [],
+          "publicationGate": {
+            "requestedEditionYear": 2027,
+            "latestRelevantOfficialEditionYear": 2027,
+            "latestOfficialEditionSourceRecordId": "trail-donghai-zhoushan-2027-facts",
+            "primarySourceRecordId": "trail-donghai-zhoushan-2027-facts",
+            "secondarySourceRecordId": "trail-donghai-zhoushan-2027-entry",
+            "raceDateSourceRecordIds": [
+              "trail-donghai-zhoushan-2027-facts",
+              "trail-donghai-zhoushan-2027-entry"
+            ],
+            "dateEvidenceStatus": "verified",
+            "conflictStatus": "none",
+            "publishable": true,
+            "checkedAt": "2026-12-30T09:08:00Z"
+          }
+        }
+      },
+      "categories": [
+        {
+          "categoryId": "trail-donghai-zhoushan-2027-tdh-65",
+          "editionId": "trail-donghai-zhoushan-2027",
+          "categoryName": "TDH-65",
+          "distanceKm": 65,
+          "elevationGain": 3527,
+          "shortName": "TDH-65",
+          "displayOrder": 1,
+          "startAt": null,
+          "startTimes": null,
+          "cutoffTimeHours": 17,
+          "startLocation": "莲花洋公园广场",
+          "finishLocation": "莲花洋公园广场",
+          "elevationLoss": null,
+          "altitudeMin": null,
+          "altitudeMax": null,
+          "fee": 780,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": null,
+          "qualificationRequired": null,
+          "qualificationRules": null,
+          "coursePoints": [
+            {
+              "pointId": "trail-donghai-zhoushan-2027-tdh-65-shenyuan",
+              "type": "checkpoint",
+              "name": "CP1/SP1 沈院",
+              "displayOrder": 1,
+              "distanceKm": 12.2,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-tdh-65-nanqi",
+              "type": "checkpoint",
+              "name": "CP2/SP2 楠栖花舍",
+              "displayOrder": 2,
+              "distanceKm": 23.6,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-tdh-65-xiaohuiling",
+              "type": "checkpoint",
+              "name": "CP3/SP3 晓辉岭",
+              "displayOrder": 3,
+              "distanceKm": 31.4,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-tdh-65-gaofeng",
+              "type": "checkpoint",
+              "name": "CP4/SP4 高峰娄家",
+              "displayOrder": 4,
+              "distanceKm": 43.2,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-tdh-65-taling",
+              "type": "checkpoint",
+              "name": "CP5/SP5 塔岭",
+              "displayOrder": 5,
+              "distanceKm": 52.7,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-tdh-65-finish",
+              "type": "finish",
+              "name": "终点（莲花洋公园广场）",
+              "displayOrder": 6,
+              "distanceKm": 63.7,
+              "cutoffAt": null,
+              "services": null
+            }
+          ],
+          "coursePointDataStatus": "partial",
+          "createdAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T09:08:00Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-rules",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届规程第八条，组别、分枪范围、起终点及关门。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052701).webp",
+                  "sha256": "554976c8b15efe80ca2515ce93850bf3fc80343a25218f8422407a2f5c3a4ead",
+                  "pickup": {
+                    "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052651).webp",
+                    "sha256": "555d9689f8134b11d4063702607667033a88b0372a4e50c7f5f769058e057982"
+                  },
+                  "raceDate": "2027-03-13",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-tdh-65",
+                  "measuredKm": 63.7,
+                  "startRange": "06:15–06:45",
+                  "categoryName": "TDH-65",
+                  "distanceKm": 65,
+                  "startLocation": "莲花洋公园广场",
+                  "finishLocation": "莲花洋公园广场",
+                  "cutoffTimeHours": 17,
+                  "elevationGain": 3527
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-schedule",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届开报公告，先到先得、额满即止。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052635).webp",
+                  "sha256": "5a9136852db6ebfbd764b2e274667a4ac5705f32b4d8241e6ed456fe1476c6c2",
+                  "raceDate": "2027-03-13",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-tdh-65",
+                  "fee": 780,
+                  "currency": "CNY"
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-tdh-65-profile",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-tdh-65-profile",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "官方路线图，公开里程取剖面累计标注。单值关门无法表达各枪，全部留空。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052716).webp",
+                  "sha256": "c3729fa863382222a37b764be392c2f80531cdfb696a498f866a5c7158ab7fd2",
+                  "profile": [
+                    {
+                      "name": "CP1/SP1 沈院",
+                      "mapKm": 12,
+                      "profileKm": 12.2,
+                      "segmentGain": 621,
+                      "segmentLoss": 605,
+                      "waveCutoffs": "09:00"
+                    },
+                    {
+                      "name": "CP2/SP2 楠栖花舍",
+                      "mapKm": 24,
+                      "profileKm": 23.6,
+                      "segmentGain": 759,
+                      "segmentLoss": 725,
+                      "waveCutoffs": "12:00"
+                    },
+                    {
+                      "name": "CP3/SP3 晓辉岭",
+                      "mapKm": 31,
+                      "profileKm": 31.4,
+                      "segmentGain": 764,
+                      "segmentLoss": 688,
+                      "waveCutoffs": "14:45"
+                    },
+                    {
+                      "name": "CP4/SP4 高峰娄家",
+                      "mapKm": 43,
+                      "profileKm": 43.2,
+                      "segmentGain": 506,
+                      "segmentLoss": 581,
+                      "waveCutoffs": "17:30"
+                    },
+                    {
+                      "name": "CP5/SP5 塔岭",
+                      "mapKm": 53,
+                      "profileKm": 52.7,
+                      "segmentGain": 524,
+                      "segmentLoss": 549,
+                      "waveCutoffs": "20:15"
+                    },
+                    {
+                      "name": "终点（莲花洋公园广场）",
+                      "mapKm": 65,
+                      "profileKm": 63.7,
+                      "segmentGain": 353,
+                      "segmentLoss": 363,
+                      "waveCutoffs": "23:15"
+                    }
+                  ],
+                  "cutoffScope": "仅首枪",
+                  "raceDate": "2027-03-13",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-tdh-65",
+                  "coursePoints": [
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-tdh-65-shenyuan",
+                      "type": "checkpoint",
+                      "name": "CP1/SP1 沈院",
+                      "displayOrder": 1,
+                      "distanceKm": 12.2,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-tdh-65-nanqi",
+                      "type": "checkpoint",
+                      "name": "CP2/SP2 楠栖花舍",
+                      "displayOrder": 2,
+                      "distanceKm": 23.6,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-tdh-65-xiaohuiling",
+                      "type": "checkpoint",
+                      "name": "CP3/SP3 晓辉岭",
+                      "displayOrder": 3,
+                      "distanceKm": 31.4,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-tdh-65-gaofeng",
+                      "type": "checkpoint",
+                      "name": "CP4/SP4 高峰娄家",
+                      "displayOrder": 4,
+                      "distanceKm": 43.2,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-tdh-65-taling",
+                      "type": "checkpoint",
+                      "name": "CP5/SP5 塔岭",
+                      "displayOrder": 5,
+                      "distanceKm": 52.7,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-tdh-65-finish",
+                      "type": "finish",
+                      "name": "终点（莲花洋公园广场）",
+                      "displayOrder": 6,
+                      "distanceKm": 63.7,
+                      "cutoffAt": null,
+                      "services": null
+                    }
+                  ]
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "coursePoints": {
+                "field": "coursePoints",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-tdh-65-profile",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.98,
+            "verified": false,
+            "verificationStatus": "pending",
+            "verifiedAt": null,
+            "missingFields": [
+              "startTimes"
+            ],
+            "lastCrawledAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "完整分枪未知，整组暂不公开。",
+            "internalFlags": [
+              "do_not_publish"
+            ]
+          }
+        },
+        {
+          "categoryId": "trail-donghai-zhoushan-2027-vdh-30",
+          "editionId": "trail-donghai-zhoushan-2027",
+          "categoryName": "VDH-30（黄金联赛）",
+          "distanceKm": 30,
+          "elevationGain": 1434,
+          "shortName": "VDH-30（黄金联赛）",
+          "displayOrder": 2,
+          "startAt": null,
+          "startTimes": [
+            "2027-03-14T07:00:00+08:00",
+            "2027-03-14T07:20:00+08:00",
+            "2027-03-14T07:40:00+08:00"
+          ],
+          "cutoffTimeHours": 6.5,
+          "startLocation": "莲花洋公园广场",
+          "finishLocation": "莲花洋公园广场",
+          "elevationLoss": null,
+          "altitudeMin": null,
+          "altitudeMax": null,
+          "fee": 480,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": null,
+          "qualificationRequired": null,
+          "qualificationRules": null,
+          "coursePoints": [
+            {
+              "pointId": "trail-donghai-zhoushan-2027-vdh-30-shenyuan",
+              "type": "checkpoint",
+              "name": "CP1/SP1 沈院",
+              "displayOrder": 1,
+              "distanceKm": 12.2,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-vdh-30-fengshuiling",
+              "type": "checkpoint",
+              "name": "CP6/SP6 风水岭",
+              "displayOrder": 2,
+              "distanceKm": 18.6,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-vdh-30-zhurenmin",
+              "type": "checkpoint",
+              "name": "CP7 朱仁民艺术馆",
+              "displayOrder": 3,
+              "distanceKm": 26,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-vdh-30-finish",
+              "type": "finish",
+              "name": "终点（莲花洋公园广场）",
+              "displayOrder": 4,
+              "distanceKm": 30,
+              "cutoffAt": null,
+              "services": null
+            }
+          ],
+          "coursePointDataStatus": "partial",
+          "createdAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T09:08:00Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-rules",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届规程第八条，组别、分枪范围、起终点及关门。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052701).webp",
+                  "sha256": "554976c8b15efe80ca2515ce93850bf3fc80343a25218f8422407a2f5c3a4ead",
+                  "pickup": {
+                    "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052651).webp",
+                    "sha256": "555d9689f8134b11d4063702607667033a88b0372a4e50c7f5f769058e057982"
+                  },
+                  "raceDate": "2027-03-14",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-vdh-30",
+                  "measuredKm": 29.1,
+                  "startRange": "07:00–07:40",
+                  "categoryName": "VDH-30（黄金联赛）",
+                  "distanceKm": 30,
+                  "startLocation": "莲花洋公园广场",
+                  "finishLocation": "莲花洋公园广场",
+                  "cutoffTimeHours": 6.5,
+                  "elevationGain": 1434
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-schedule",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届开报公告，先到先得、额满即止。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052635).webp",
+                  "sha256": "5a9136852db6ebfbd764b2e274667a4ac5705f32b4d8241e6ed456fe1476c6c2",
+                  "raceDate": "2027-03-14",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-vdh-30",
+                  "fee": 480,
+                  "currency": "CNY"
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-vdh-30-profile",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-vdh-30-profile",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "官方路线图，公开里程取剖面累计标注。单值关门无法表达各枪，全部留空。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052724).webp",
+                  "sha256": "4e97496180fcdf86a0a7c058e47228d8279f43688f71e9bb07b6431ad9e32a9d",
+                  "profile": [
+                    {
+                      "name": "CP1/SP1 沈院",
+                      "mapKm": 12,
+                      "profileKm": 12.2,
+                      "segmentGain": 621,
+                      "segmentLoss": 605,
+                      "waveCutoffs": "09:45/10:05/10:25"
+                    },
+                    {
+                      "name": "CP6/SP6 风水岭",
+                      "mapKm": 18,
+                      "profileKm": 18.6,
+                      "segmentGain": 431,
+                      "segmentLoss": 362,
+                      "waveCutoffs": "11:30/11:50/12:10"
+                    },
+                    {
+                      "name": "CP7 朱仁民艺术馆",
+                      "mapKm": 26,
+                      "profileKm": 26,
+                      "segmentGain": 382,
+                      "segmentLoss": 489,
+                      "waveCutoffs": null
+                    },
+                    {
+                      "name": "终点（莲花洋公园广场）",
+                      "mapKm": 30,
+                      "profileKm": 30,
+                      "segmentGain": 0,
+                      "segmentLoss": 0,
+                      "waveCutoffs": "13:30/13:50/14:10"
+                    }
+                  ],
+                  "cutoffScope": "各枪依次",
+                  "raceDate": "2027-03-14",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-vdh-30",
+                  "coursePoints": [
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-vdh-30-shenyuan",
+                      "type": "checkpoint",
+                      "name": "CP1/SP1 沈院",
+                      "displayOrder": 1,
+                      "distanceKm": 12.2,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-vdh-30-fengshuiling",
+                      "type": "checkpoint",
+                      "name": "CP6/SP6 风水岭",
+                      "displayOrder": 2,
+                      "distanceKm": 18.6,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-vdh-30-zhurenmin",
+                      "type": "checkpoint",
+                      "name": "CP7 朱仁民艺术馆",
+                      "displayOrder": 3,
+                      "distanceKm": 26,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-vdh-30-finish",
+                      "type": "finish",
+                      "name": "终点（莲花洋公园广场）",
+                      "displayOrder": 4,
+                      "distanceKm": 30,
+                      "cutoffAt": null,
+                      "services": null
+                    }
+                  ],
+                  "startTimes": [
+                    "2027-03-14T07:00:00+08:00",
+                    "2027-03-14T07:20:00+08:00",
+                    "2027-03-14T07:40:00+08:00"
+                  ]
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "coursePoints": {
+                "field": "coursePoints",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-vdh-30-profile",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-vdh-30-profile",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.98,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-30T09:08:00Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "仅标称距离。CP7 未标 SP，不推定服务。",
+            "internalFlags": []
+          }
+        },
+        {
+          "categoryId": "trail-donghai-zhoushan-2027-cdh-20",
+          "editionId": "trail-donghai-zhoushan-2027",
+          "categoryName": "CDH-20",
+          "distanceKm": 20,
+          "elevationGain": 650,
+          "shortName": "CDH-20",
+          "displayOrder": 3,
+          "startAt": null,
+          "startTimes": [
+            "2027-03-13T07:30:00+08:00",
+            "2027-03-13T08:00:00+08:00"
+          ],
+          "cutoffTimeHours": 5,
+          "startLocation": "莲花洋公园广场",
+          "finishLocation": "莲花洋公园广场",
+          "elevationLoss": null,
+          "altitudeMin": null,
+          "altitudeMax": null,
+          "fee": 380,
+          "currency": "CNY",
+          "registrationUrl": null,
+          "itraPoints": null,
+          "minAge": null,
+          "qualificationRequired": null,
+          "qualificationRules": null,
+          "coursePoints": [
+            {
+              "pointId": "trail-donghai-zhoushan-2027-cdh-20-fengshuiling",
+              "type": "checkpoint",
+              "name": "CP6/SP6 风水岭",
+              "displayOrder": 1,
+              "distanceKm": 9.7,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-cdh-20-zhurenmin",
+              "type": "checkpoint",
+              "name": "CP7 朱仁民艺术馆",
+              "displayOrder": 2,
+              "distanceKm": 17,
+              "cutoffAt": null,
+              "services": null
+            },
+            {
+              "pointId": "trail-donghai-zhoushan-2027-cdh-20-finish",
+              "type": "finish",
+              "name": "终点（莲花洋公园广场）",
+              "displayOrder": 3,
+              "distanceKm": 20,
+              "cutoffAt": null,
+              "services": null
+            }
+          ],
+          "coursePointDataStatus": "partial",
+          "createdAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T09:08:00Z",
+          "governance": {
+            "sources": [
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-rules",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届规程第八条，组别、分枪范围、起终点及关门。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052701).webp",
+                  "sha256": "554976c8b15efe80ca2515ce93850bf3fc80343a25218f8422407a2f5c3a4ead",
+                  "pickup": {
+                    "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052651).webp",
+                    "sha256": "555d9689f8134b11d4063702607667033a88b0372a4e50c7f5f769058e057982"
+                  },
+                  "raceDate": "2027-03-13",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-cdh-20",
+                  "measuredKm": 20.3,
+                  "startRange": "07:30–08:00",
+                  "categoryName": "CDH-20",
+                  "distanceKm": 20,
+                  "startLocation": "莲花洋公园广场",
+                  "finishLocation": "莲花洋公园广场",
+                  "cutoffTimeHours": 5,
+                  "elevationGain": 650
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-schedule",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "当届开报公告，先到先得、额满即止。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052635).webp",
+                  "sha256": "5a9136852db6ebfbd764b2e274667a4ac5705f32b4d8241e6ed456fe1476c6c2",
+                  "raceDate": "2027-03-13",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-cdh-20",
+                  "fee": 380,
+                  "currency": "CNY"
+                }
+              },
+              {
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-cdh-20-profile",
+                "sourceRecordId": "trail-donghai-zhoushan-2027-cdh-20-profile",
+                "crawledAt": "2026-12-30T09:08:00Z",
+                "confidence": 0.98,
+                "rawData": {
+                  "editionId": "trail-donghai-zhoushan-2027",
+                  "editionYear": 2027,
+                  "fetchedAt": "2026-12-30T09:08:00Z",
+                  "evidenceLocator": "官方路线图，公开里程取剖面累计标注。单值关门无法表达各枪，全部留空。",
+                  "originalFile": "docs/project/inputs/four-20261230/evidence/image(20261230-052732).webp",
+                  "sha256": "b0993fe62fe3d60d949a4752aa50c67239894fc9d6c541cb10adadd98c93b1d4",
+                  "profile": [
+                    {
+                      "name": "CP6/SP6 风水岭",
+                      "mapKm": 10,
+                      "profileKm": 9.7,
+                      "segmentGain": 233,
+                      "segmentLoss": 150,
+                      "waveCutoffs": "09:30/10:00"
+                    },
+                    {
+                      "name": "CP7 朱仁民艺术馆",
+                      "mapKm": 17,
+                      "profileKm": 17,
+                      "segmentGain": 417,
+                      "segmentLoss": 490,
+                      "waveCutoffs": null
+                    },
+                    {
+                      "name": "终点（莲花洋公园广场）",
+                      "mapKm": 20,
+                      "profileKm": 20,
+                      "segmentGain": 0,
+                      "segmentLoss": 0,
+                      "waveCutoffs": "12:30/13:00"
+                    }
+                  ],
+                  "cutoffScope": "各枪依次",
+                  "raceDate": "2027-03-13",
+                  "endDate": "2027-03-14",
+                  "categoryId": "trail-donghai-zhoushan-2027-cdh-20",
+                  "coursePoints": [
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-cdh-20-fengshuiling",
+                      "type": "checkpoint",
+                      "name": "CP6/SP6 风水岭",
+                      "displayOrder": 1,
+                      "distanceKm": 9.7,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-cdh-20-zhurenmin",
+                      "type": "checkpoint",
+                      "name": "CP7 朱仁民艺术馆",
+                      "displayOrder": 2,
+                      "distanceKm": 17,
+                      "cutoffAt": null,
+                      "services": null
+                    },
+                    {
+                      "pointId": "trail-donghai-zhoushan-2027-cdh-20-finish",
+                      "type": "finish",
+                      "name": "终点（莲花洋公园广场）",
+                      "displayOrder": 3,
+                      "distanceKm": 20,
+                      "cutoffAt": null,
+                      "services": null
+                    }
+                  ],
+                  "startTimes": [
+                    "2027-03-13T07:30:00+08:00",
+                    "2027-03-13T08:00:00+08:00"
+                  ]
+                }
+              }
+            ],
+            "fieldSources": {
+              "categoryName": {
+                "field": "categoryName",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "distanceKm": {
+                "field": "distanceKm",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startLocation": {
+                "field": "startLocation",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "finishLocation": {
+                "field": "finishLocation",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "cutoffTimeHours": {
+                "field": "cutoffTimeHours",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "elevationGain": {
+                "field": "elevationGain",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-rules",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "fee": {
+                "field": "fee",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "currency": {
+                "field": "currency",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-schedule",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "coursePoints": {
+                "field": "coursePoints",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-cdh-20-profile",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              },
+              "startTimes": {
+                "field": "startTimes",
+                "sourceType": "official",
+                "sourceName": "trail-donghai-zhoushan-2027-cdh-20-profile",
+                "confidence": 0.98,
+                "updatedAt": "2026-12-30T09:08:00Z"
+              }
+            },
+            "sourcePriority": {
+              "official": 100,
+              "registration_platform": 85
+            },
+            "confidence": 0.98,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-30T09:08:00Z",
+            "missingFields": [],
+            "lastCrawledAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "schemaVersion": "race-graph-v1",
+            "dataQualityLevel": "B",
+            "reviewNotes": "仅标称距离。CP7 未标 SP，不推定服务。",
+            "internalFlags": []
+          }
+        }
+      ]
     }
   ]
 }

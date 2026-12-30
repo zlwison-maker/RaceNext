@@ -1,0 +1,155 @@
+import { deepEqual, equal, ok } from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+import { getRaceEditorialContent } from "../data/race-guides/index.ts";
+import { getRaceAccommodationRecommendations } from "../data/accommodations/index.ts";
+import input from "../docs/project/inputs/four-20261230/manifest.json" with { type: "json" };
+import media from "../docs/project/inputs/four-20261230/media.json" with { type: "json" };
+import { evaluatePrePublishFactGate } from "../lib/prePublishFactGate.ts";
+import { createPublicRaceDetailResult, createPublicRaceListResult } from "../lib/raceGraphPublic.ts";
+import { openHotelMiniProgram } from "../miniprogram/services/accommodation.ts";
+import { loadRaceSourceRegistry } from "../scripts/race-update/sourceRegistry.ts";
+import type { RaceGraphSnapshot } from "../types/raceUpdate.ts";
+
+const root = "docs/project/inputs/four-20261230/";
+const read = (file: string) => readFileSync(new URL("../" + file, import.meta.url));
+const hash = (file: string) => createHash("sha256").update(read(file)).digest("hex");
+const graph: RaceGraphSnapshot = JSON.parse(read("data/canonical/race-graph-v1.json").toString());
+const records = input.races.map(r => graph.records.find(x => x.edition.editionName === r.name)!);
+const registry = await loadRaceSourceRegistry();
+const now = Date.parse("2026-12-30T17:10:00+08:00");
+
+function detail(index: number, clock = now) {
+  const id = records[index].edition.editionId;
+  const res = createPublicRaceDetailResult(graph, id, clock);
+  const list = createPublicRaceListResult(graph, clock);
+  ok(res.status === 200 && list.status === 200);
+  const race = res.body.race;
+  equal(list.body.races.find(item => item.editionId === id)?.registrationStatus, race.registrationStatus);
+  return race;
+}
+
+test("December four: original evidence and source-bound facts match their Edition and Category", () => {
+  for (const record of records) {
+    const id = record.edition.editionId;
+    const entry = registry.editions.find(x => x.editionId === id);
+    ok(entry);
+    deepEqual(evaluatePrePublishFactGate(record, entry).issues, []);
+    for (const owner of [record.event, record.edition, ...record.categories]) {
+      for (const [field, binding] of Object.entries(owner.governance.fieldSources)) {
+        const source = owner.governance.sources.find(x => x.sourceName === binding.sourceName)!;
+        equal(source.sourceType, binding.sourceType);
+        const raw = source.rawData!;
+        equal(raw.editionId, id);
+        if ("categoryId" in owner) equal(raw.categoryId, owner.categoryId);
+        deepEqual(raw[field], Reflect.get(owner, field));
+        if (source.sourceUrl) equal(entry.sources.find(x => x.sourceId === source.sourceRecordId)?.url, source.sourceUrl);
+        if (raw.originalFile) equal(hash(String(raw.originalFile)), raw.sha256);
+      }
+    }
+  }
+});
+
+test("Only complete waves pass. West Lake and TDH-65 stay out of the API", () => {
+  const list = createPublicRaceListResult(graph, now);
+  ok(list.status === 200);
+  const west = records[1];
+  equal(west.categories[0].startTimes, null);
+  equal(createPublicRaceDetailResult(graph, west.edition.editionId, now).status, 404);
+  ok(!list.body.races.some(x => x.editionId === west.edition.editionId));
+  const races = [detail(0), detail(2), detail(3)];
+  const categories = races.flatMap(r => r.categories);
+  deepEqual(categories.map(c => [c.distanceKm, c.elevationGain, c.cutoffTimeHours, c.startTimes?.map(t => t.slice(11,16))]), [
+    [21.0975, null, 3, ["07:40","08:00"]],
+    [30, 2079, 6.75, ["07:00","07:10","07:20","07:30"]],
+    [30, 2079, 4, ["11:30","12:00"]],
+    [30, 1434, 6.5, ["07:00","07:20","07:40"]],
+    [20, 650, 5, ["07:30","08:00"]],
+  ]);
+  deepEqual(categories.map(c => c.startTimes![0].slice(0,10)), ["2027-03-28","2027-02-21","2027-02-21","2027-03-14","2027-03-13"]);
+  ok(categories.every(c => c.startAt === null && c.elevationLoss === null));
+  ok(races.every(r => !r.raceStrategy));
+  ok(categories.slice(1,3).every(c => c.startLocation === "九峰公园西大门广场" && c.finishLocation === c.startLocation && !c.coursePoints));
+  deepEqual(races[2].categories.map(c => c.name), ["VDH-30（黄金联赛）","CDH-20"]);
+  equal(records[3].categories[0].startTimes, null);
+  deepEqual(records[3].categories.map(c => c.coursePoints?.length), [6,4,3]);
+  deepEqual(races[2].categories.map(c => c.coursePoints?.map(p => p.distanceKm)), [[12.2,18.6,26,30],[9.7,17,20]]);
+  for (const c of races[2].categories) {
+    equal(c.coursePointDataStatus,"partial");
+    ok(c.coursePoints!.every(p => !p.cutoffAt && !p.services));
+    equal(c.coursePoints!.at(-2)!.name, "CP7 朱仁民艺术馆");
+  }
+  ok(!/"(governance|rawData|fieldSources|internalFlags|pending|evidenceLocator)":/.test(JSON.stringify(races)));
+});
+
+test("Ordinary applications, elite window and platform-only deadline stay separate", () => {
+  const status = (i: number, at: string) => detail(i, Date.parse(at + "+08:00")).registrationStatus;
+  equal(detail(0).registrationStatus, "registration_open");
+  equal(status(0,"2027-01-06T18:00:00"), "registration_closed");
+  equal(detail(2).registrationStatus,"upcoming");
+  equal(status(2,"2026-12-31T10:00:00"),"registration_open");
+  equal(status(2,"2027-01-05T10:00:00"),"registration_closed");
+  equal(status(2,"2027-01-12T10:00:00"),"registration_closed");
+  equal(records[3].edition.registrationCloseDate,null);
+  equal(detail(3).registrationStatus,"unknown");
+});
+
+test("Four A–E editorial texts retain reviewed words, including the Donghai research continuation", () => {
+  const normalize = (s: string) => s.replace(/\s+/g, "");
+  for (const [i,r] of input.races.entries()) {
+    const guide = getRaceEditorialContent(records[i].event.eventId)!;
+    const final = read(root+r.guide).toString().trim();
+    const original = read(root+r.research).toString();
+    ok(original.includes(final));
+    const full = r.key === "donghai" ? original.slice(original.indexOf(final)).split("## Trail Only")[0] : final;
+    const expected = full.replace(/^##+ E｜.*$/gm,"").replace(/^##+ (?:[A-D]|0[1-3])｜/gm,"").replace(/^- /gm,"").replaceAll("**","");
+    const actual = [guide.impression.title,...guide.impression.paragraphs.map(p=>p.text),
+      guide.viewpoint.title,...guide.viewpoint.paragraphs.map(p=>p.text),guide.evidence.title,
+      ...guide.evidence.sections.flatMap(s=>[s.title,...s.paragraphs]),guide.suitability.title,
+      ...guide.suitability.items.flatMap(s=>[s.title,...s.paragraphs.map(p=>p.text)]),guide.transition];
+    equal(normalize(actual.join("")),normalize(expected));
+  }
+});
+
+test("18 supplied actions are opaque. Public jumps and staged cards stay isolated from Baofujiao", () => {
+  const original = read(root+"HOTEL_ACTIONS_ORIGINAL.txt").toString().match(/^\/pages\/hotel\/detail\/index\?[^\n]+/gm)!;
+  const actions = input.races.flatMap(r=>r.hotels.flatMap(h=>h.action?[h.action]:[]));
+  equal(new Set(original).size,18);
+  deepEqual(original,actions.map(a=>a.path));
+  ok(actions.every(a=>a.appId==="wx0e6ed4f51db9d078"));
+  const previous = Reflect.get(globalThis,"wx");
+  const jumps: unknown[] = [];
+  Reflect.set(globalThis,"wx",{navigateToMiniProgram(o: {appId:string;path:string;envVersion:string;success():void}) {
+    equal(o.envVersion,"release");
+    jumps.push({appId:o.appId,path:o.path});
+    o.success();
+  }});
+  try {
+    for (const [i,r] of input.races.entries()) {
+      const approved = r.hotels.filter(h=>h.inputStatus==="REVIEW_READY");
+      deepEqual(read(root+r.final).toString().match(/^\/pages\/hotel\/detail\/index\?[^\n]+/gm),r.hotels.flatMap(h=>h.action?[h.action.path]:[]));
+      const stored = getRaceAccommodationRecommendations(records[i].edition.editionId);
+      deepEqual(stored.map(x=>x.hotel.actions.wechat),approved.map(h=>({type:"mini_program",...h.action})));
+      if (i===1) continue;
+      const cards=detail(i).accommodationRecommendations;
+      deepEqual(cards.map(c=>[c.hotelName,c.recommendationTitle,c.recommendationReason,c.displayOrder]),approved.map(h=>[h.hotelName,h.title,h.description,h.order]));
+      for (const c of cards) openHotelMiniProgram(c.actions.wechat!, {success(){},fail(){throw Error("jump");}});
+    }
+    equal(jumps.length,11);
+    deepEqual(jumps,input.races.flatMap((r,i)=>i===1?[]:r.hotels.filter(h=>h.inputStatus==="REVIEW_READY").map(h=>h.action)));
+  } finally {
+    if (previous===undefined) Reflect.deleteProperty(globalThis,"wx");
+    else Reflect.set(globalThis,"wx",previous);
+  }
+});
+
+test("Four original hashes, twelve actual outputs and 16:9, 2:1, 5:4 ratios", () => {
+  equal(media.length,12);
+  for(const [i,r] of input.races.entries()){
+    equal(hash("public/races/"+records[i].event.eventId+"/2027/original.webp"),r.image.sha256);
+    const assets=media.filter(a=>a.editionId===records[i].edition.editionId);
+    deepEqual(assets.map(a=>a.width/a.height),[16/9,2,5/4]);
+    for(const a of assets) equal(hash("public"+a.path),a.sha256);
+  }
+});

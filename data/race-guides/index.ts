@@ -1,4 +1,5 @@
 import { huanglongRaceGuide } from "./huanglong-extreme-endurance-race.ts";
+import { batch20261230RaceGuides } from "./batch-20261230.ts";
 import { batch20261215RaceGuides } from "./batch-20261215.ts";
 import { batch20261124RaceGuides } from "./batch-20261124.ts";
 import { batch20261123RaceGuides } from "./batch-20261123.ts";
@@ -24,6 +25,7 @@ const raceGuidesByEventId = {
   ...batch20261119RaceGuides,
   ...batch20261123RaceGuides,
   ...batch20261124RaceGuides,
+  ...batch20261230RaceGuides,
   ...batch20261215RaceGuides,
   "huanglong-extreme-endurance-race": huanglongRaceGuide,
   "beijing-marathon": beijingMarathonRaceGuide,

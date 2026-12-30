@@ -42,6 +42,8 @@ const FIXTURE_START = "2026-09-24T10:00:00+08:00";
 const registry = await loadRaceSourceRegistry();
 // Explicit trusted-only coverage. A partner page is never a primary official feed.
 const trustedOnlyCounts = new Map([
+  ["huangyan-jiufeng-trail-2027", 3],
+  ["trail-donghai-zhoushan-2027", 2],
   [huangshanEditionId, 1],
   ["tnf100-emeishan-trail-2027", 3],
   ["outopia-baofujiao-trail-2027", 2],
