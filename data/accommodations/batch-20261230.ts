@@ -35,6 +35,28 @@ export const batch20261230Hotels: Hotel[] = [
     }
   },
   {
+    "hotelId": "ctrip-1228612",
+    "hotelName": "扬州运河春天饭店(东高铁站店)",
+    "actions": {
+      "wechat": {
+        "type": "mini_program",
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=1228612&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610511862&sct=open_platform"
+      }
+    }
+  },
+  {
+    "hotelId": "ctrip-46782333",
+    "hotelName": "扬州京华城明月湖希尔顿欢朋酒店",
+    "actions": {
+      "wechat": {
+        "type": "mini_program",
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=46782333&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610570916&sct=open_platform"
+      }
+    }
+  },
+  {
     "hotelId": "ctrip-33510851",
     "hotelName": "杭州西湖黄龙体育中心漫心酒店",
     "actions": {
@@ -97,6 +119,17 @@ export const batch20261230Hotels: Hotel[] = [
         "type": "mini_program",
         "appId": "wx0e6ed4f51db9d078",
         "path": "/pages/hotel/detail/index?id=511456&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613525329&sct=open_platform"
+      }
+    }
+  },
+  {
+    "hotelId": "ctrip-71649407",
+    "hotelName": "台州摩天·潮酒店(黄岩九峰公园店)",
+    "actions": {
+      "wechat": {
+        "type": "mini_program",
+        "appId": "wx0e6ed4f51db9d078",
+        "path": "/pages/hotel/detail/index?id=71649407&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613552845&sct=open_platform"
       }
     }
   },
@@ -198,6 +231,32 @@ export const batch20261230Recommendations: RaceAccommodationRecommendation[] = [
     "displayOrder": 3
   },
   {
+    "recommendationId": "yangzhou-half-marathon-2027-ctrip-1228612",
+    "editionId": "yangzhou-half-marathon-2027",
+    "hotelId": "ctrip-1228612",
+    "reasonType": "other",
+    "recommendationTitle": "往届参赛住宿选择",
+    "recommendationReason": "酒店位于广陵新城京杭北路，曾有扬马参赛者入住并使用酒店当时安排的接驳。适合已经落实赛晨到场交通、希望在新城片区休息的跑者。",
+    "evidenceBasis": "mixed",
+    "evidenceRefs": [
+      "https://hotels.ctrip.com/hotels/1228612.html"
+    ],
+    "displayOrder": 4
+  },
+  {
+    "recommendationId": "yangzhou-half-marathon-2027-ctrip-46782333",
+    "editionId": "yangzhou-half-marathon-2027",
+    "hotelId": "ctrip-46782333",
+    "reasonType": "other",
+    "recommendationTitle": "西区完赛与返程住宿",
+    "recommendationReason": "酒店位于明月湖片区，适合计划完赛后在扬州西区休息、从扬州站返程，并已安排好赛晨前往东部起点交通的跑者。",
+    "evidenceBasis": "mixed",
+    "evidenceRefs": [
+      "https://hotels.ctrip.com/hotels/46782333.html"
+    ],
+    "displayOrder": 5
+  },
+  {
     "recommendationId": "west-lake-half-marathon-2027-ctrip-33510851",
     "editionId": "west-lake-half-marathon-2027",
     "hotelId": "ctrip-33510851",
@@ -274,6 +333,19 @@ export const batch20261230Recommendations: RaceAccommodationRecommendation[] = [
       "https://hotels.ctrip.com/hotels/511456.html"
     ],
     "displayOrder": 3
+  },
+  {
+    "recommendationId": "huangyan-jiufeng-trail-2027-ctrip-71649407",
+    "editionId": "huangyan-jiufeng-trail-2027",
+    "hotelId": "ctrip-71649407",
+    "reasonType": "other",
+    "recommendationTitle": "九峰路赛场片区住宿",
+    "recommendationReason": "酒店位于九峰路，曾列入黄岩文旅的九峰大师赛住宿攻略，适合希望提前到黄岩、在公园周边安排赛前休息的跑者。",
+    "evidenceBasis": "mixed",
+    "evidenceRefs": [
+      "https://hotels.ctrip.com/hotels/71649407.html"
+    ],
+    "displayOrder": 4
   },
   {
     "recommendationId": "trail-donghai-zhoushan-2027-ctrip-26376738",

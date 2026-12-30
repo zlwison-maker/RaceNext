@@ -58,6 +58,7 @@ test("homepage keeps current and future races ordered by raceDate, with unknown 
       "tengchong-gaoligong-ultra-2027",
       "donghai-yunding-trail-race-2027",
       "wenling-golden-coast-trail-2027",
+      "west-lake-half-marathon-2027",
       "wuhan-marathon-2027",
       "panda-shudao-shan-2027",
       "huangshan-huizhou-ancient-city-trail-2027",

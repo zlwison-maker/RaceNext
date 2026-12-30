@@ -21,6 +21,6 @@ export const decemberEditionIds = [
   "donghai-yunding-trail-race-2027"
 ];
 export const expectedPublicEditionIds = [...existingTwelveEditionIds, ...newPublicEditionIds, ...november2027EditionIds, outopiaEditionId, huangshanEditionId, renshouEditionId, dalianEditionId, ...decemberEditionIds, "huanglong-extreme-endurance-race-2027",
-  "yangzhou-half-marathon-2027", "huangyan-jiufeng-trail-2027", "trail-donghai-zhoushan-2027",
+  "yangzhou-half-marathon-2027", "west-lake-half-marathon-2027", "huangyan-jiufeng-trail-2027", "trail-donghai-zhoushan-2027",
 ];
-export const expectedCanonicalEditionIds = [...expectedPublicEditionIds, "west-lake-half-marathon-2027"];
+export const expectedCanonicalEditionIds = [...expectedPublicEditionIds];

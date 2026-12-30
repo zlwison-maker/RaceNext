@@ -52,7 +52,7 @@ const ninghai25 = category("ninghai-ultra-trail-2026-ynh-25");
 const completeTrailCategories = [gongga, gongga60, gongga40, hk100, hkThird, hkHalf, ninghai100, ninghai25];
 const allTrailCategories = [...completeTrailCategories, ninghai60];
 
-test("coursePoints belong to the twenty mapped trail Categories including staged TDH-65", () => {
+test("coursePoints belong to the twenty mapped trail Categories including TDH-65", () => {
   equal(canonical.records.some(({ edition }) => "coursePoints" in edition), false);
   const categoriesWithPoints = canonical.records.flatMap(({ categories }) => categories)
     .filter(({ coursePoints }) => Array.isArray(coursePoints));

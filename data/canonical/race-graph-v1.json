@@ -24079,7 +24079,7 @@
           21.0975
         ],
         "createdAt": "2026-12-30T09:08:00Z",
-        "updatedAt": "2026-12-30T09:08:00Z",
+        "updatedAt": "2026-12-30T13:21:14Z",
         "governance": {
           "sources": [
             {
@@ -24227,20 +24227,16 @@
             "registration_platform": 85
           },
           "confidence": 0.92,
-          "verified": false,
-          "verificationStatus": "pending",
-          "verifiedAt": null,
-          "missingFields": [
-            "startTimes"
-          ],
+          "verified": true,
+          "verificationStatus": "verified",
+          "verifiedAt": "2026-12-30T13:21:14Z",
+          "missingFields": [],
           "lastCrawledAt": "2026-12-30T09:08:00Z",
-          "lastUpdatedAt": "2026-12-30T09:08:00Z",
+          "lastUpdatedAt": "2026-12-30T13:21:14Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
-          "reviewNotes": "完整分枪待通知，整场暂不公开。",
-          "internalFlags": [
-            "do_not_publish"
-          ],
+          "reviewNotes": "当届身份、日期和资格已核，按 2026-12-30 Human 决策公开。大会时间不作个人枪次。",
+          "internalFlags": [],
           "publicationGate": {
             "requestedEditionYear": 2027,
             "latestRelevantOfficialEditionYear": 2027,
@@ -24285,7 +24281,7 @@
           "coursePoints": null,
           "coursePointDataStatus": "unknown",
           "createdAt": "2026-12-30T09:08:00Z",
-          "updatedAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T13:21:14Z",
           "governance": {
             "sources": [
               {
@@ -24403,20 +24399,18 @@
               "registration_platform": 85
             },
             "confidence": 0.98,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-30T13:21:14Z",
             "missingFields": [
               "startTimes"
             ],
             "lastCrawledAt": "2026-12-30T09:08:00Z",
-            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T13:21:14Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "分枪待补充通知，关门按最后一枪，路线拟定。",
-            "internalFlags": [
-              "do_not_publish"
-            ]
+            "reviewNotes": "分枪待组委会另行通知，06:30 仅为大会时间，不填入个人出发时间。关门按最后一枪起算 130 分钟，路线拟定。",
+            "internalFlags": []
           }
         }
       ]
@@ -25505,7 +25499,7 @@
           ],
           "coursePointDataStatus": "partial",
           "createdAt": "2026-12-30T09:08:00Z",
-          "updatedAt": "2026-12-30T09:08:00Z",
+          "updatedAt": "2026-12-30T13:21:14Z",
           "governance": {
             "sources": [
               {
@@ -25754,20 +25748,18 @@
               "registration_platform": 85
             },
             "confidence": 0.98,
-            "verified": false,
-            "verificationStatus": "pending",
-            "verifiedAt": null,
+            "verified": true,
+            "verificationStatus": "verified",
+            "verifiedAt": "2026-12-30T13:21:14Z",
             "missingFields": [
               "startTimes"
             ],
             "lastCrawledAt": "2026-12-30T09:08:00Z",
-            "lastUpdatedAt": "2026-12-30T09:08:00Z",
+            "lastUpdatedAt": "2026-12-30T13:21:14Z",
             "schemaVersion": "race-graph-v1",
             "dataQualityLevel": "B",
-            "reviewNotes": "完整分枪未知，整组暂不公开。",
-            "internalFlags": [
-              "do_not_publish"
-            ]
+            "reviewNotes": "当届仅公布 06:15–06:45 分枪范围。按 2026-12-30 Human 决策公开已核事实，具体出发时间及各枪站点关门暂不展示。",
+            "internalFlags": []
           }
         },
         {

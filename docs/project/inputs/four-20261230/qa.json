@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-30T09:14:43.384Z",
-  "smoke": 38,
-  "calls": 38,
-  "groups": 108,
-  "home": 23,
+  "checkedAt": "2026-12-30T13:23:48.040Z",
+  "smoke": 39,
+  "calls": 39,
+  "groups": 110,
+  "home": 24,
   "images": 111,
   "rows": [
     [
@@ -124,7 +124,7 @@
       "huangyan-jiufeng-trail-2027",
       2,
       "upcoming",
-      "cd1586b45b62dce6ae472a28a419fcd176fbbdd03465e4c2302a39a254566af8"
+      "3e73c5628c72b9f0c760411389de23ffa42d8ec0ade99670598720b09980100d"
     ],
     [
       "meishan-renshou-half-marathon-2027",
@@ -134,9 +134,9 @@
     ],
     [
       "trail-donghai-zhoushan-2027",
-      2,
+      3,
       "unknown",
-      "cd98c08a951b9b4b42b28156011b4f0714a0c02eda650cbbd1956ad7a08cfbee"
+      "94197043256ffe6e8c47e977c59977e314884ed5fcfff6301a555e9eafe3a57b"
     ],
     [
       "wuxi-marathon-2027",
@@ -161,6 +161,12 @@
       3,
       "unknown",
       "7606f9ab8be467f9200045084fabb4d09f656a6fa9f10fa54c5b2acc2cfffbf9"
+    ],
+    [
+      "west-lake-half-marathon-2027",
+      1,
+      "registration_open",
+      "f4cd3bf6b7cfb7cb7a3ed93bb7de7250ace71592f34720cf14e0cf3aff10d4ba"
     ],
     [
       "wuhan-marathon-2027",
@@ -190,7 +196,7 @@
       "yangzhou-half-marathon-2027",
       1,
       "registration_open",
-      "55dc050ef2b11e905d1082a2774d50f00d8a67fb6d9787f3a626c5d8aeba33d4"
+      "2193f90627b433d44de5ed67d18ba88a54f8ce088a80cba025bcbdeb0c811348"
     ],
     [
       "tnf100-emeishan-trail-2027",
@@ -514,6 +520,18 @@
       81212,
       "6eeac5048b076d404b8d682c4ac35123f938b7b45e90668bcc0a17d76d4807a6"
     ],
+    "/races/west-lake-half-marathon/2027/cover-display-20261230.jpg": [
+      144288,
+      "f6ddb8fc9ff3078b0b81c1fa6398b016c579e3675576342a4ac4b04eb9737522"
+    ],
+    "/races/west-lake-half-marathon/2027/hero-display-20261230.jpg": [
+      178857,
+      "318fba91a12c1a51c66c7549f0c2d5eb33bbaecdf9a265ce91bc8325a2648c55"
+    ],
+    "/races/west-lake-half-marathon/2027/share-cover-5x4.jpg": [
+      75784,
+      "1fcfb9fa04a7f9bc7b16cafa934b8b89e48fdf66e81527cbd1795ddefe35fbc0"
+    ],
     "/races/wuhan-marathon/2027/cover-display-20261215.jpg": [
       264362,
       "4070a8a0d4a7f55bcd92131cf4d5877c488ea99346e0bcbc1a32e01ea086aadc"
@@ -646,18 +664,6 @@
       173874,
       "307ba78391801897d8fe90faa39ef1c44aac013dc900871bf95489189be932cc"
     ],
-    "/races/west-lake-half-marathon/2027/cover-display-20261230.jpg": [
-      144288,
-      "f6ddb8fc9ff3078b0b81c1fa6398b016c579e3675576342a4ac4b04eb9737522"
-    ],
-    "/races/west-lake-half-marathon/2027/hero-display-20261230.jpg": [
-      178857,
-      "318fba91a12c1a51c66c7549f0c2d5eb33bbaecdf9a265ce91bc8325a2648c55"
-    ],
-    "/races/west-lake-half-marathon/2027/share-cover-5x4.jpg": [
-      75784,
-      "1fcfb9fa04a7f9bc7b16cafa934b8b89e48fdf66e81527cbd1795ddefe35fbc0"
-    ],
     "/races/huangyan-jiufeng-trail/2027/original.webp": [
       86298,
       "f8def2191ca7ed5867f9ce81ba17c5029c8a1e4671e04b91fb89eeb340b44f6d"
@@ -684,10 +690,28 @@
     "canonicalCategoriesShown": 98,
     "http200": 35
   },
-  "staged404": "west-lake-half-marathon-2027",
-  "publicIndependentCategories": 103,
-  "simulatedCtripNavigations": 11,
-  "imagesScope": "Public VM paths plus new originals, share sources and staged images, compared byte-for-byte",
+  "reviewedBatch": {
+    "categories": 7,
+    "hotelCards": [
+      5,
+      3,
+      4,
+      5
+    ],
+    "suppliedActions": 18,
+    "hiddenWaveTimes": [
+      "west-lake-half-marathon-2027-half-marathon",
+      "trail-donghai-zhoushan-2027-tdh-65"
+    ],
+    "coursePoints": [
+      6,
+      4,
+      3
+    ]
+  },
+  "publicIndependentCategories": 105,
+  "simulatedCtripNavigations": 17,
+  "imagesScope": "Public VM paths plus new originals, share sources and approved previews, compared byte-for-byte",
   "inputZipSha256": "a19164524b5a853bb1f50ea37954e677abf09c9b4c206f90de2847a139a72ed8",
   "evidence": {
     "image(20261229-061241).webp": "7a64322ce6fdc9e4f9a6f6db7c5d5daf56a384ca1621a2c83dd010e592ab5806",
@@ -773,6 +797,42 @@
       "source": "https://xm.zhetiyu.cn/",
       "sha256": "940e391d3eac441edbc2bf8e12533f86b31787644a04747719c5ac38319b4fd2",
       "observedAt": "2026-12-30T09:07:42.967021+00:00"
+    },
+    {
+      "key": "hotel4",
+      "source": "https://hotels.ctrip.com/hotels/1228612.html",
+      "sha256": "55cd0045b3dc18a91d8d955d14085cab0576112c72962e00e5e301b5d606f830",
+      "observedAt": "2026-12-30T13:19:51.679989+00:00"
+    },
+    {
+      "key": "hotel5",
+      "source": "https://hotels.ctrip.com/hotels/46782333.html",
+      "sha256": "da583889b65850b6ed19269e8f76d058dad52fa5526aba8a7868462603f3a3ca",
+      "observedAt": "2026-12-30T13:19:51.684319+00:00"
+    },
+    {
+      "key": "hotelj",
+      "source": "https://hotels.ctrip.com/hotels/71649407.html",
+      "sha256": "03ea2f728b23f16df391b39c9ee87780b344184e1db73677ab448dd3fa98de6d",
+      "observedAt": "2026-12-30T13:19:52.595331+00:00"
+    },
+    {
+      "key": "reg2",
+      "source": "https://reg.zuicool.com/83859",
+      "sha256": "b76d62ceaf6d13aa49bd4b7a8f18d1d85e0df10e26f12501f691ffd92acf2908",
+      "observedAt": "2026-12-30T13:19:50.609549+00:00"
+    },
+    {
+      "key": "evt2",
+      "source": "https://zuicool.com/event/15362",
+      "sha256": "23d6383b73ede5b5c4660d559d511bfb42811645267790bf7f3d7310e7925fe2",
+      "observedAt": "2026-12-30T13:19:51.871614+00:00"
+    },
+    {
+      "key": "xh2",
+      "source": "https://xm.zhetiyu.cn/mls/tbl/mlsInformation/detail?id=2137498009615679490",
+      "sha256": "cb1c479676a432bf27fc63b0268d52766176de30f177d00f365d726de731e8be",
+      "observedAt": "2026-12-30T13:19:51.177456+00:00"
     }
   ]
 }

@@ -330,10 +330,6 @@ test("detail image errors use the same edition Cover once, keeping share assets 
     const detailPage = "../miniprogram/pages/races/detail/index.ts";
     await import(detailPage);
     for (const { edition } of graph.records) {
-      if (edition.editionId === "west-lake-half-marathon-2027") {
-        equal(createPublicRaceDetailResult(graph, edition.editionId).status, 404);
-        continue;
-      }
       const detail = createRaceDetailViewModel(getRace(edition.editionId));
       const share = createRaceShareConfig(detail);
       const data = { detail, heroImageFailed: false, heroCoverFallback: null as string | null };

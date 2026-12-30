@@ -51,42 +51,63 @@ test("December four: original evidence and source-bound facts match their Editio
   }
 });
 
-test("Only complete waves pass. West Lake and TDH-65 stay out of the API", () => {
-  const list = createPublicRaceListResult(graph, now);
-  ok(list.status === 200);
-  const west = records[1];
-  equal(west.categories[0].startTimes, null);
-  equal(createPublicRaceDetailResult(graph, west.edition.editionId, now).status, 404);
-  ok(!list.body.races.some(x => x.editionId === west.edition.editionId));
-  const races = [detail(0), detail(2), detail(3)];
+test("West Lake and TDH-65 show verified facts without treating a first wave or range as personal times", () => {
+  const races = [detail(0), detail(1), detail(2), detail(3)];
   const categories = races.flatMap(r => r.categories);
-  deepEqual(categories.map(c => [c.distanceKm, c.elevationGain, c.cutoffTimeHours, c.startTimes?.map(t => t.slice(11,16))]), [
+  deepEqual(categories.map(c => [c.distanceKm, c.elevationGain, c.cutoffTimeHours, c.startTimes?.map(t => t.slice(11,16)) ?? null]), [
     [21.0975, null, 3, ["07:40","08:00"]],
+    [21.0975, null, 130/60, null],
     [30, 2079, 6.75, ["07:00","07:10","07:20","07:30"]],
     [30, 2079, 4, ["11:30","12:00"]],
+    [65, 3527, 17, null],
     [30, 1434, 6.5, ["07:00","07:20","07:40"]],
     [20, 650, 5, ["07:30","08:00"]],
   ]);
-  deepEqual(categories.map(c => c.startTimes![0].slice(0,10)), ["2027-03-28","2027-02-21","2027-02-21","2027-03-14","2027-03-13"]);
+  deepEqual(categories.map(c => c.startTimes?.[0].slice(0,10) ?? null), ["2027-03-28",null,"2027-02-21","2027-02-21",null,"2027-03-14","2027-03-13"]);
   ok(categories.every(c => c.startAt === null && c.elevationLoss === null));
+  for (const i of [1,3]) {
+    const c = records[i].categories[0];
+    equal(c.startTimes, null);
+    equal(races[i].categories[0].startTimes, null);
+    deepEqual(c.governance.missingFields, ["startTimes"]);
+    ok(c.governance.sources.some(source => source.sourceType === "official" && source.rawData?.categoryId === c.categoryId));
+    ok(c.startLocation && c.finishLocation);
+  }
   ok(races.every(r => !r.raceStrategy));
-  ok(categories.slice(1,3).every(c => c.startLocation === "九峰公园西大门广场" && c.finishLocation === c.startLocation && !c.coursePoints));
-  deepEqual(races[2].categories.map(c => c.name), ["VDH-30（黄金联赛）","CDH-20"]);
-  equal(records[3].categories[0].startTimes, null);
+  ok(races[2].categories.every(c => c.startLocation === "九峰公园西大门广场" && c.finishLocation === c.startLocation && !c.coursePoints));
+  deepEqual(races[3].categories.map(c => c.name), ["TDH-65","VDH-30（黄金联赛）","CDH-20"]);
   deepEqual(records[3].categories.map(c => c.coursePoints?.length), [6,4,3]);
-  deepEqual(races[2].categories.map(c => c.coursePoints?.map(p => p.distanceKm)), [[12.2,18.6,26,30],[9.7,17,20]]);
-  for (const c of races[2].categories) {
+  deepEqual(races[3].categories.map(c => c.coursePoints?.map(p => p.distanceKm)), [[12.2,23.6,31.4,43.2,52.7,63.7],[12.2,18.6,26,30],[9.7,17,20]]);
+  for (const c of races[3].categories) {
     equal(c.coursePointDataStatus,"partial");
     ok(c.coursePoints!.every(p => !p.cutoffAt && !p.services));
-    equal(c.coursePoints!.at(-2)!.name, "CP7 朱仁民艺术馆");
+    if (c.distanceKm !== 65) equal(c.coursePoints!.at(-2)!.name, "CP7 朱仁民艺术馆");
   }
   ok(!/"(governance|rawData|fieldSources|internalFlags|pending|evidenceLocator)":/.test(JSON.stringify(races)));
+});
+
+test("Unpublished waves do not override publication holds or location conflicts", () => {
+  for (const index of [1,3]) {
+    const record = structuredClone(records[index]);
+    const category = record.categories[0];
+    for (const flag of ["do_not_publish", "start_location_conflict_needs_review", "finish_location_conflict_needs_review"]) {
+      category.governance.internalFlags = [flag];
+      const r = createPublicRaceDetailResult({...graph,records:[record]},record.edition.editionId,now);
+      if (index === 1) equal(r.status,404);
+      else {
+        ok(r.status === 200);
+        deepEqual(r.body.race.categories.map(c=>c.distanceKm),[30,20]);
+      }
+    }
+  }
 });
 
 test("Ordinary applications, elite window and platform-only deadline stay separate", () => {
   const status = (i: number, at: string) => detail(i, Date.parse(at + "+08:00")).registrationStatus;
   equal(detail(0).registrationStatus, "registration_open");
   equal(status(0,"2027-01-06T18:00:00"), "registration_closed");
+  equal(detail(1).registrationStatus,"registration_open");
+  equal(status(1,"2027-01-07T17:00:00"),"registration_closed");
   equal(detail(2).registrationStatus,"upcoming");
   equal(status(2,"2026-12-31T10:00:00"),"registration_open");
   equal(status(2,"2027-01-05T10:00:00"),"registration_closed");
@@ -112,7 +133,7 @@ test("Four A–E editorial texts retain reviewed words, including the Donghai re
   }
 });
 
-test("18 supplied actions are opaque. Public jumps and staged cards stay isolated from Baofujiao", () => {
+test("18 supplied actions are opaque. 17 approved jumps stay isolated from Baofujiao", () => {
   const original = read(root+"HOTEL_ACTIONS_ORIGINAL.txt").toString().match(/^\/pages\/hotel\/detail\/index\?[^\n]+/gm)!;
   const actions = input.races.flatMap(r=>r.hotels.flatMap(h=>h.action?[h.action]:[]));
   equal(new Set(original).size,18);
@@ -127,17 +148,17 @@ test("18 supplied actions are opaque. Public jumps and staged cards stay isolate
   }});
   try {
     for (const [i,r] of input.races.entries()) {
-      const approved = r.hotels.filter(h=>h.inputStatus==="REVIEW_READY");
+      const approved = r.hotels.filter(h=>i !== 1 || [2,3,4].includes(h.order));
+      equal(approved.length,[5,3,4,5][i]);
       deepEqual(read(root+r.final).toString().match(/^\/pages\/hotel\/detail\/index\?[^\n]+/gm),r.hotels.flatMap(h=>h.action?[h.action.path]:[]));
       const stored = getRaceAccommodationRecommendations(records[i].edition.editionId);
       deepEqual(stored.map(x=>x.hotel.actions.wechat),approved.map(h=>({type:"mini_program",...h.action})));
-      if (i===1) continue;
       const cards=detail(i).accommodationRecommendations;
       deepEqual(cards.map(c=>[c.hotelName,c.recommendationTitle,c.recommendationReason,c.displayOrder]),approved.map(h=>[h.hotelName,h.title,h.description,h.order]));
       for (const c of cards) openHotelMiniProgram(c.actions.wechat!, {success(){},fail(){throw Error("jump");}});
     }
-    equal(jumps.length,11);
-    deepEqual(jumps,input.races.flatMap((r,i)=>i===1?[]:r.hotels.filter(h=>h.inputStatus==="REVIEW_READY").map(h=>h.action)));
+    equal(jumps.length,17);
+    deepEqual(jumps,input.races.flatMap((r,i)=>r.hotels.filter(h=>i !== 1 || h.inputStatus==="REVIEW_READY").map(h=>h.action)));
   } finally {
     if (previous===undefined) Reflect.deleteProperty(globalThis,"wx");
     else Reflect.set(globalThis,"wx",previous);
