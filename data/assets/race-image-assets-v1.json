@@ -2794,6 +2794,342 @@
         "sha256": "eb5062e7994522ece3119e72e8f712c5fde134647836667435015f7c3e0b4802",
         "derivation": "指定原图上半幅 y=[0,768)，仅延展边缘抽象纹理至 1536×768，等比缩小。公开使用及扩图权限、真机效果待确认。 SHA-256 eb86ffdcdf479058eceb251e64ffff15711b21b52ec6462f53d9ff8f69d0a4f0"
       }
+    },
+    {
+      "assetId": "yangzhou-half-marathon-2027-cover",
+      "editionId": "yangzhou-half-marathon-2027",
+      "role": "cover",
+      "publicPath": "/races/yangzhou-half-marathon/2027/cover-display-20261230.jpg",
+      "originalPublicPath": "/races/yangzhou-half-marathon/2027/original.webp",
+      "originalFilename": "扬州半程马拉松 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json yangzhou",
+      "qualityStatus": "temporary",
+      "width": 1344,
+      "height": 756,
+      "aspectRatio": 1.777778,
+      "format": "jpeg",
+      "fileSizeBytes": 313206,
+      "sha256": "221a0e664448125863cfda56633e124e9923753dc34b8edd8a5d1f69da903eee",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "横版保留整幅标志与主视觉，上下以边缘景色延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 2048,
+        "height": 1024,
+        "aspectRatio": 2,
+        "format": "webp",
+        "fileSizeBytes": 516956,
+        "sha256": "2af505f5d51d4c8830fbf89d550eb4646e366918a9b9ce5e4228d0924390d713"
+      },
+      "derived": {
+        "publicPath": "/races/yangzhou-half-marathon/2027/cover-display-20261230.jpg",
+        "width": 1344,
+        "height": 756,
+        "aspectRatio": 1.777778,
+        "format": "jpeg",
+        "fileSizeBytes": 313206,
+        "sha256": "221a0e664448125863cfda56633e124e9923753dc34b8edd8a5d1f69da903eee",
+        "derivation": "横版保留整幅标志与主视觉，上下以边缘景色延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 2af505f5d51d4c8830fbf89d550eb4646e366918a9b9ce5e4228d0924390d713"
+      }
+    },
+    {
+      "assetId": "yangzhou-half-marathon-2027-hero",
+      "editionId": "yangzhou-half-marathon-2027",
+      "role": "hero",
+      "publicPath": "/races/yangzhou-half-marathon/2027/hero-display-20261230.jpg",
+      "originalPublicPath": "/races/yangzhou-half-marathon/2027/original.webp",
+      "originalFilename": "扬州半程马拉松 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json yangzhou",
+      "qualityStatus": "temporary",
+      "width": 1440,
+      "height": 720,
+      "aspectRatio": 2,
+      "format": "jpeg",
+      "fileSizeBytes": 409172,
+      "sha256": "850b7b63000348a1eee06bd2b02d70846f5a165639856c6ab084bca2c33a60b4",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "横版保留整幅标志与主视觉，上下以边缘景色延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 2048,
+        "height": 1024,
+        "aspectRatio": 2,
+        "format": "webp",
+        "fileSizeBytes": 516956,
+        "sha256": "2af505f5d51d4c8830fbf89d550eb4646e366918a9b9ce5e4228d0924390d713"
+      },
+      "derived": {
+        "publicPath": "/races/yangzhou-half-marathon/2027/hero-display-20261230.jpg",
+        "width": 1440,
+        "height": 720,
+        "aspectRatio": 2,
+        "format": "jpeg",
+        "fileSizeBytes": 409172,
+        "sha256": "850b7b63000348a1eee06bd2b02d70846f5a165639856c6ab084bca2c33a60b4",
+        "derivation": "横版保留整幅标志与主视觉，上下以边缘景色延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 2af505f5d51d4c8830fbf89d550eb4646e366918a9b9ce5e4228d0924390d713"
+      }
+    },
+    {
+      "assetId": "west-lake-half-marathon-2027-cover",
+      "editionId": "west-lake-half-marathon-2027",
+      "role": "cover",
+      "publicPath": "/races/west-lake-half-marathon/2027/cover-display-20261230.jpg",
+      "originalPublicPath": "/races/west-lake-half-marathon/2027/original.webp",
+      "originalFilename": "西湖半程马拉松 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json west-lake",
+      "qualityStatus": "temporary",
+      "width": 1344,
+      "height": 756,
+      "aspectRatio": 1.777778,
+      "format": "jpeg",
+      "fileSizeBytes": 144288,
+      "sha256": "f6ddb8fc9ff3078b0b81c1fa6398b016c579e3675576342a4ac4b04eb9737522",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "保留右侧标志、日期、完整主题，按边缘色延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 2048,
+        "height": 940,
+        "aspectRatio": 2.178723,
+        "format": "webp",
+        "fileSizeBytes": 94466,
+        "sha256": "0afb969636e71f3f4d2facaf19ed21740a8de15e183d49243249940421cd2da8"
+      },
+      "derived": {
+        "publicPath": "/races/west-lake-half-marathon/2027/cover-display-20261230.jpg",
+        "width": 1344,
+        "height": 756,
+        "aspectRatio": 1.777778,
+        "format": "jpeg",
+        "fileSizeBytes": 144288,
+        "sha256": "f6ddb8fc9ff3078b0b81c1fa6398b016c579e3675576342a4ac4b04eb9737522",
+        "derivation": "保留右侧标志、日期、完整主题，按边缘色延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 0afb969636e71f3f4d2facaf19ed21740a8de15e183d49243249940421cd2da8"
+      }
+    },
+    {
+      "assetId": "west-lake-half-marathon-2027-hero",
+      "editionId": "west-lake-half-marathon-2027",
+      "role": "hero",
+      "publicPath": "/races/west-lake-half-marathon/2027/hero-display-20261230.jpg",
+      "originalPublicPath": "/races/west-lake-half-marathon/2027/original.webp",
+      "originalFilename": "西湖半程马拉松 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json west-lake",
+      "qualityStatus": "temporary",
+      "width": 1440,
+      "height": 720,
+      "aspectRatio": 2,
+      "format": "jpeg",
+      "fileSizeBytes": 178857,
+      "sha256": "318fba91a12c1a51c66c7549f0c2d5eb33bbaecdf9a265ce91bc8325a2648c55",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "保留右侧标志、日期、完整主题，按边缘色延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 2048,
+        "height": 940,
+        "aspectRatio": 2.178723,
+        "format": "webp",
+        "fileSizeBytes": 94466,
+        "sha256": "0afb969636e71f3f4d2facaf19ed21740a8de15e183d49243249940421cd2da8"
+      },
+      "derived": {
+        "publicPath": "/races/west-lake-half-marathon/2027/hero-display-20261230.jpg",
+        "width": 1440,
+        "height": 720,
+        "aspectRatio": 2,
+        "format": "jpeg",
+        "fileSizeBytes": 178857,
+        "sha256": "318fba91a12c1a51c66c7549f0c2d5eb33bbaecdf9a265ce91bc8325a2648c55",
+        "derivation": "保留右侧标志、日期、完整主题，按边缘色延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 0afb969636e71f3f4d2facaf19ed21740a8de15e183d49243249940421cd2da8"
+      }
+    },
+    {
+      "assetId": "huangyan-jiufeng-trail-2027-cover",
+      "editionId": "huangyan-jiufeng-trail-2027",
+      "role": "cover",
+      "publicPath": "/races/huangyan-jiufeng-trail/2027/cover-display-20261230.jpg",
+      "originalPublicPath": "/races/huangyan-jiufeng-trail/2027/original.webp",
+      "originalFilename": "黄岩九峰大师赛 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json jiufeng",
+      "qualityStatus": "temporary",
+      "width": 1344,
+      "height": 756,
+      "aspectRatio": 1.777778,
+      "format": "jpeg",
+      "fileSizeBytes": 80332,
+      "sha256": "c1d699edc5a9465647ac67ea5c894b6e3487dea0ee651bd9c99c867ecc3d5061",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "原图标志、跑者题字与日期按原比例分区取景，周边采用原图配色柔化延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": 0.5625,
+        "format": "webp",
+        "fileSizeBytes": 86298,
+        "sha256": "f8def2191ca7ed5867f9ce81ba17c5029c8a1e4671e04b91fb89eeb340b44f6d"
+      },
+      "derived": {
+        "publicPath": "/races/huangyan-jiufeng-trail/2027/cover-display-20261230.jpg",
+        "width": 1344,
+        "height": 756,
+        "aspectRatio": 1.777778,
+        "format": "jpeg",
+        "fileSizeBytes": 80332,
+        "sha256": "c1d699edc5a9465647ac67ea5c894b6e3487dea0ee651bd9c99c867ecc3d5061",
+        "derivation": "原图标志、跑者题字与日期按原比例分区取景，周边采用原图配色柔化延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 f8def2191ca7ed5867f9ce81ba17c5029c8a1e4671e04b91fb89eeb340b44f6d"
+      }
+    },
+    {
+      "assetId": "huangyan-jiufeng-trail-2027-hero",
+      "editionId": "huangyan-jiufeng-trail-2027",
+      "role": "hero",
+      "publicPath": "/races/huangyan-jiufeng-trail/2027/hero-display-20261230.jpg",
+      "originalPublicPath": "/races/huangyan-jiufeng-trail/2027/original.webp",
+      "originalFilename": "黄岩九峰大师赛 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json jiufeng",
+      "qualityStatus": "temporary",
+      "width": 1440,
+      "height": 720,
+      "aspectRatio": 2,
+      "format": "jpeg",
+      "fileSizeBytes": 86501,
+      "sha256": "7d759678ff86c8321527c5b173e18a03dc91c34bbbd2c1ee4627f6857ad9c2d9",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "原图标志、跑者题字与日期按原比例分区取景，周边采用原图配色柔化延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": 0.5625,
+        "format": "webp",
+        "fileSizeBytes": 86298,
+        "sha256": "f8def2191ca7ed5867f9ce81ba17c5029c8a1e4671e04b91fb89eeb340b44f6d"
+      },
+      "derived": {
+        "publicPath": "/races/huangyan-jiufeng-trail/2027/hero-display-20261230.jpg",
+        "width": 1440,
+        "height": 720,
+        "aspectRatio": 2,
+        "format": "jpeg",
+        "fileSizeBytes": 86501,
+        "sha256": "7d759678ff86c8321527c5b173e18a03dc91c34bbbd2c1ee4627f6857ad9c2d9",
+        "derivation": "原图标志、跑者题字与日期按原比例分区取景，周边采用原图配色柔化延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 f8def2191ca7ed5867f9ce81ba17c5029c8a1e4671e04b91fb89eeb340b44f6d"
+      }
+    },
+    {
+      "assetId": "trail-donghai-zhoushan-2027-cover",
+      "editionId": "trail-donghai-zhoushan-2027",
+      "role": "cover",
+      "publicPath": "/races/trail-donghai-zhoushan/2027/cover-display-20261230.jpg",
+      "originalPublicPath": "/races/trail-donghai-zhoushan/2027/original.webp",
+      "originalFilename": "越野东海 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json donghai",
+      "qualityStatus": "temporary",
+      "width": 1344,
+      "height": 756,
+      "aspectRatio": 1.777778,
+      "format": "jpeg",
+      "fileSizeBytes": 125992,
+      "sha256": "0f68aa6847d6d58aa28951c9f9088e2a73a5da08c6489e72e6a8fe5c388e00ea",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "选取原图上部 y=[0,616)，避开时效文字，沿横纹延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 1068,
+        "height": 2048,
+        "aspectRatio": 0.521484,
+        "format": "webp",
+        "fileSizeBytes": 108612,
+        "sha256": "dddd7ddbe428d4cd463ef6c33bae2e670df3a35df8ed6965ac23df00666c93e5"
+      },
+      "derived": {
+        "publicPath": "/races/trail-donghai-zhoushan/2027/cover-display-20261230.jpg",
+        "width": 1344,
+        "height": 756,
+        "aspectRatio": 1.777778,
+        "format": "jpeg",
+        "fileSizeBytes": 125992,
+        "sha256": "0f68aa6847d6d58aa28951c9f9088e2a73a5da08c6489e72e6a8fe5c388e00ea",
+        "derivation": "选取原图上部 y=[0,616)，避开时效文字，沿横纹延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 dddd7ddbe428d4cd463ef6c33bae2e670df3a35df8ed6965ac23df00666c93e5"
+      }
+    },
+    {
+      "assetId": "trail-donghai-zhoushan-2027-hero",
+      "editionId": "trail-donghai-zhoushan-2027",
+      "role": "hero",
+      "publicPath": "/races/trail-donghai-zhoushan/2027/hero-display-20261230.jpg",
+      "originalPublicPath": "/races/trail-donghai-zhoushan/2027/original.webp",
+      "originalFilename": "越野东海 cover&hero.webp",
+      "imageYear": 2027,
+      "imageYearEvidence": "Human 指定本届原图，见 four-20261230/manifest.json donghai",
+      "qualityStatus": "temporary",
+      "width": 1320,
+      "height": 660,
+      "aspectRatio": 2,
+      "format": "jpeg",
+      "fileSizeBytes": 151943,
+      "sha256": "fef06843c2f3bd0b334dd95f19893ffcbd8c9606aa505a59e7d91bb61f9a3322",
+      "source": {
+        "type": "user_provided",
+        "receivedAt": "2026-12-30",
+        "sourceUrl": null,
+        "usageRightsStatus": "unverified"
+      },
+      "notes": "选取原图上部 y=[0,616)，避开时效文字，沿横纹延展。原图与衍生公开使用权、真机效果待确认。",
+      "original": {
+        "width": 1068,
+        "height": 2048,
+        "aspectRatio": 0.521484,
+        "format": "webp",
+        "fileSizeBytes": 108612,
+        "sha256": "dddd7ddbe428d4cd463ef6c33bae2e670df3a35df8ed6965ac23df00666c93e5"
+      },
+      "derived": {
+        "publicPath": "/races/trail-donghai-zhoushan/2027/hero-display-20261230.jpg",
+        "width": 1320,
+        "height": 660,
+        "aspectRatio": 2,
+        "format": "jpeg",
+        "fileSizeBytes": 151943,
+        "sha256": "fef06843c2f3bd0b334dd95f19893ffcbd8c9606aa505a59e7d91bb61f9a3322",
+        "derivation": "选取原图上部 y=[0,616)，避开时效文字，沿横纹延展。原图与衍生公开使用权、真机效果待确认。 SHA-256 dddd7ddbe428d4cd463ef6c33bae2e670df3a35df8ed6965ac23df00666c93e5"
+      }
     }
   ]
 }

@@ -1560,6 +1560,116 @@
           "notes": "当届赛期、地区和开报信息。30K 枪次和双境名称以当届官方图为准。"
         }
       ]
+    },
+    {
+      "editionId": "yangzhou-half-marathon-2027",
+      "sources": [
+        {
+          "sourceId": "yangzhou-half-marathon-2027-facts",
+          "url": "https://www.yzmls.com/subject.html?detailId=8651561819679049&topicId=8650044102297829",
+          "domain": "www.yzmls.com",
+          "tier": "primary_official",
+          "sourceType": "regulations",
+          "status": "active",
+          "isPrimary": true,
+          "notes": "当届规程五至七，分区两枪，各枪分别计时。"
+        },
+        {
+          "sourceId": "yangzhou-half-marathon-2027-entry",
+          "url": "https://www.yzmls.com/subject.html?detailId=8651562692094338&topicId=8650045058599213",
+          "domain": "www.yzmls.com",
+          "tier": "primary_official",
+          "sourceType": "registration_notice",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "报名须知，大众报名及缴费安排，1 月中下旬抽签，不使用平台精确时间。"
+        }
+      ]
+    },
+    {
+      "editionId": "west-lake-half-marathon-2027",
+      "sources": [
+        {
+          "sourceId": "west-lake-half-marathon-2027-facts",
+          "url": "https://xm.zhetiyu.cn/newsDetail/2137498009615679490",
+          "domain": "xm.zhetiyu.cn",
+          "tier": "primary_official",
+          "sourceType": "regulations",
+          "status": "active",
+          "isPrimary": true,
+          "notes": "官网规程二（五），具体分枪办法另行通知，仅记录 06:30 大会时间。"
+        },
+        {
+          "sourceId": "west-lake-half-marathon-2027-entry",
+          "url": "https://zuicool.com/event/65495",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "辅助核验身份与赛期，男女分线和起算年不采信。"
+        }
+      ]
+    },
+    {
+      "editionId": "huangyan-jiufeng-trail-2027",
+      "sources": [
+        {
+          "sourceId": "huangyan-jiufeng-trail-2027-facts",
+          "url": "https://zuicool.com/event/46637",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "当届赛事页两组分枪、关门与公众号入口。仅作平台来源。"
+        },
+        {
+          "sourceId": "huangyan-jiufeng-trail-2027-entry",
+          "url": "https://zuicool.com/news/archives/326137",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "主办方大众报名须知转载，含两组名额、起终点、报名时段。"
+        },
+        {
+          "sourceId": "huangyan-jiufeng-trail-2027-elite",
+          "url": "https://zuicool.com/news/archives/326140",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "直通规则及精英报名须知转载。精英窗口不代表大众开放。"
+        }
+      ]
+    },
+    {
+      "editionId": "trail-donghai-zhoushan-2027",
+      "sources": [
+        {
+          "sourceId": "trail-donghai-zhoushan-2027-facts",
+          "url": "https://reg.zuicool.com/83859",
+          "domain": "reg.zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "最酷报名页，12 月 30 日显示报名中。仅该渠道截止，不推定全渠道开放。"
+        },
+        {
+          "sourceId": "trail-donghai-zhoushan-2027-entry",
+          "url": "https://zuicool.com/event/15362",
+          "domain": "zuicool.com",
+          "tier": "trusted_structured",
+          "sourceType": "registration_platform",
+          "status": "active",
+          "isPrimary": false,
+          "notes": "当届身份与竞赛日期，65K 只有区间。"
+        }
+      ]
     }
   ]
 }

@@ -343,7 +343,11 @@ function toPublicCategory(category: CanonicalCategory, primaryCategoryId: string
     distanceKm: category.distanceKm,
     elevationGain: category.elevationGain ?? null,
     elevationLoss: category.elevationLoss ?? null,
-    cutoffTimeHours: category.cutoffTimeHours ?? null,
+    // WeChat 1.0.1 prints fractional hours verbatim. Keep 130 minutes in
+    // Canonical and show the exact duration and wave basis in this guide.
+    cutoffTimeHours: category.categoryId === "west-lake-half-marathon-2027-half-marathon"
+      ? null
+      : category.cutoffTimeHours ?? null,
     startAt: category.startAt ?? null,
     startTimes: category.startTimes?.length ? [...category.startTimes] : null,
     startLocation: category.categoryId === "beijing-marathon-2026-marathon"

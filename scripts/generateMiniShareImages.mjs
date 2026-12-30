@@ -10,6 +10,10 @@ const graph = JSON.parse(readFileSync(graphPath, "utf8"));
 const checkOnly = process.argv.includes("--check");
 // These editions keep their independent share composition.
 const shareSources = new Map([
+  ["yangzhou-half-marathon-2027", "/races/yangzhou-half-marathon/2027/share-source-20261230.jpg"],
+  ["west-lake-half-marathon-2027", "/races/west-lake-half-marathon/2027/share-source-20261230.jpg"],
+  ["huangyan-jiufeng-trail-2027", "/races/huangyan-jiufeng-trail/2027/share-source-20261230.jpg"],
+  ["trail-donghai-zhoushan-2027", "/races/trail-donghai-zhoushan/2027/share-source-20261230.jpg"],
   ["huanglong-extreme-endurance-race-2027", "/races/huanglong-extreme-endurance-race/2027/share-source-20261225.jpg"],
   ["meishan-renshou-half-marathon-2027", "/races/meishan-renshou-half-marathon/2027/cover-display.jpg"],
   ["dalian-100-2027", "/races/dalian-100/2027/cover-display.jpg"],
