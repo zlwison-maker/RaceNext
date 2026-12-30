@@ -5,6 +5,7 @@ type Edition = {
   editionYear: number;
   timezone?: string | null;
   registrationStatus: RegistrationStatus;
+  registrationUrl?: string | null;
   registrationOpenDate?: string | null;
   registrationCloseDate?: string | null;
   governance: {
@@ -103,6 +104,33 @@ function officialOpening(e: Edition, zone: string, now: number): { day: string; 
   return latest;
 }
 
+// Human review 2026-12-30: only the reviewed Zhoushan entry can support
+// display until its own deadline. Expiry says nothing about other channels.
+function zhoushanEntryOpen(e: Edition, zone: string, now: number, start: number): boolean {
+  const url = "https://reg.zuicool.com/83859";
+  const id = "trail-donghai-zhoushan-2027-facts";
+  if (e.editionId !== "trail-donghai-zhoushan-2027" || e.editionYear !== 2027 ||
+    e.registrationUrl !== url || e.registrationStatus !== "registration_open") return false;
+  const fields = e.governance.fieldSources;
+  const status = fields?.registrationStatus;
+  const entry = fields?.registrationUrl;
+  if (status?.sourceType !== "registration_platform" || status.sourceName !== id ||
+    entry?.sourceType !== "registration_platform" || entry.sourceName !== id) return false;
+  const source = e.governance.sources.find(s => s.sourceRecordId === id &&
+    s.sourceName === id && s.sourceType === "registration_platform" && s.sourceUrl === url);
+  const raw = source?.rawData;
+  if (!raw || raw.editionId !== e.editionId || raw.editionYear !== e.editionYear ||
+    raw.latestRelevantOfficialEditionYear !== e.editionYear || raw.registrationUrl !== url ||
+    raw.channelScope !== "最酷" || raw.registrationStatus !== e.registrationStatus ||
+    raw.categoryId || raw.categoryName || (raw.scope && raw.scope !== "edition") ||
+    (raw.phase && raw.phase !== "registration")) return false;
+  const observed = typeof raw.fetchedAt === "string" ? parse(raw.fetchedAt, zone)?.instant : null;
+  const reviewed = status.updatedAt ? parse(status.updatedAt, zone)?.instant : null;
+  const expiry = typeof raw.channelClose === "string" ? parse(raw.channelClose, zone)?.instant : null;
+  return observed != null && reviewed != null && expiry != null &&
+    start <= observed && observed <= reviewed && reviewed <= now && now < expiry;
+}
+
 export function registrationDisplay(e: Edition, now: number): RegistrationStatus {
   const status = e.registrationStatus;
   if (["cancelled", "race_finished", "registration_closed", "lottery", "waiting_list"].includes(status)) {
@@ -153,6 +181,8 @@ export function registrationDisplay(e: Edition, now: number): RegistrationStatus
   }
   if (current) return "registration_open";
   if ((open?.instant === null && today === open.day) || (close?.instant === null && today === close.day)) return "unknown";
+
+  if (!close && open?.instant != null && zhoushanEntryOpen(e, zone, now, open.instant)) return "registration_open";
 
   // Ordinary pre-registration also accepts applications. An opening alone
   // cannot prove an ongoing window, nor does an open window guarantee a place.

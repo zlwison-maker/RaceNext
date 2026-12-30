@@ -6,6 +6,7 @@ import { getRaceEditorialContent } from "../data/race-guides/index.ts";
 import { getRaceAccommodationRecommendations } from "../data/accommodations/index.ts";
 import input from "../docs/project/inputs/four-20261230/manifest.json" with { type: "json" };
 import media from "../docs/project/inputs/four-20261230/media.json" with { type: "json" };
+import { registrationDisplay } from "../lib/registrationDisplay.ts";
 import { evaluatePrePublishFactGate } from "../lib/prePublishFactGate.ts";
 import { createPublicRaceDetailResult, createPublicRaceListResult } from "../lib/raceGraphPublic.ts";
 import { openHotelMiniProgram } from "../miniprogram/services/accommodation.ts";
@@ -113,7 +114,38 @@ test("Ordinary applications, elite window and platform-only deadline stay separa
   equal(status(2,"2027-01-05T10:00:00"),"registration_closed");
   equal(status(2,"2027-01-12T10:00:00"),"registration_closed");
   equal(records[3].edition.registrationCloseDate,null);
-  equal(detail(3).registrationStatus,"unknown");
+  equal(detail(3).registrationStatus,"registration_open");
+  equal(status(3,"2026-12-30T09:59:59"),"unknown");
+  equal(status(3,"2026-12-30T17:07:59"),"unknown");
+  equal(status(3,"2026-12-30T17:08:00"),"registration_open");
+  equal(status(3,"2027-02-28T23:59:58"),"registration_open");
+  equal(status(3,"2027-02-28T23:59:59"),"unknown");
+  equal(status(3,"2027-03-01T00:00:00"),"unknown");
+  equal(records[3].edition.registrationCloseDate,null);
+});
+
+test("Only the reviewed Zhoushan default channel can show open, subject to contrary evidence", () => {
+  const edition = records[3].edition;
+  const t = Date.parse("2027-01-01T10:00:00+08:00");
+  equal(registrationDisplay(edition,t),"registration_open");
+  equal(registrationDisplay({...edition,registrationUrl:"https://example.org"},t),"unknown");
+  equal(registrationDisplay({...edition,editionId:"another-2027"},t),"unknown");
+  for (const registrationStatus of ["cancelled","lottery","waiting_list","registration_closed"] as const) {
+    equal(registrationDisplay({...edition,registrationStatus},t),registrationStatus);
+  }
+  for (const patch of [{channelClose:null},{channelClose:"2027-02-28"},{channelClose:"invalid"},
+    {channelScope:"other"},{categoryId:"TDH-65"},{phase:"payment"},{editionYear:2026},
+    {registrationAvailability:"sold_out"},{registrationAvailability:"closed"},{soldOutOnChannel:["最酷"]}]) {
+    const copy = structuredClone(edition);
+    const entry = copy.governance.sources.find(s=>s.sourceUrl===copy.registrationUrl)!;
+    Object.assign(entry.rawData!,patch);
+    equal(registrationDisplay(copy,t),"unknown");
+  }
+  const copy = structuredClone(edition);
+  copy.governance.sources.push({sourceName:"organizer",sourceType:"official",rawData:{
+    editionId:edition.editionId,editionYear:2027,registrationStatus:"registration_closed"
+  }});
+  equal(registrationDisplay(copy,t),"unknown");
 });
 
 test("Four A–E editorial texts retain reviewed words, including the Donghai research continuation", () => {
