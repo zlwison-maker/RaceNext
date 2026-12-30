@@ -52,7 +52,7 @@ const ninghai25 = category("ninghai-ultra-trail-2026-ynh-25");
 const completeTrailCategories = [gongga, gongga60, gongga40, hk100, hkThird, hkHalf, ninghai100, ninghai25];
 const allTrailCategories = [...completeTrailCategories, ninghai60];
 
-test("coursePoints belong to the seventeen accepted trail Categories", () => {
+test("coursePoints belong to the twenty mapped trail Categories including TDH-65", () => {
   equal(canonical.records.some(({ edition }) => "coursePoints" in edition), false);
   const categoriesWithPoints = canonical.records.flatMap(({ categories }) => categories)
     .filter(({ coursePoints }) => Array.isArray(coursePoints));
@@ -66,6 +66,9 @@ test("coursePoints belong to the seventeen accepted trail Categories", () => {
     "ninghai-ultra-trail-2026-cnh-60",
     "ninghai-ultra-trail-2026-utnh-100",
     "ninghai-ultra-trail-2026-ynh-25",
+    "trail-donghai-zhoushan-2027-cdh-20",
+    "trail-donghai-zhoushan-2027-tdh-65",
+    "trail-donghai-zhoushan-2027-vdh-30",
     "weihai-100-2027-100k",
     "weihai-100-2027-168k",
     "weihai-100-2027-20k",

@@ -1,0 +1,378 @@
+{
+  "batch": "20261230-four-races",
+  "baseline": {
+    "production_sha": "8d169bb",
+    "editions": 34,
+    "categories": 98,
+    "display_items": 103,
+    "miniprogram": "1.0.1",
+    "auto_apply": false
+  },
+  "target_if_all_gates_pass": {
+    "editions": 38,
+    "categories_if_jiufeng_two": 105,
+    "display_items_if_no_new_virtual_items": 110,
+    "list_and_detail_requests": 39
+  },
+  "appId": "wx0e6ed4f51db9d078",
+  "races": [
+    {
+      "key": "yangzhou",
+      "name": "2027中国银行世界田联路跑锦标赛暨扬州半程马拉松",
+      "research": "research/RaceNext_2027_Yangzhou_Half_Research_V1.1_20261229.md",
+      "guide": "final/yangzhou-RACE_GUIDE.md",
+      "final": "final/yangzhou-FINAL.md",
+      "image": {
+        "file": "assets/yangzhou-2027-original.webp",
+        "original_filename": "扬州半程马拉松 cover&hero.webp",
+        "width": 2048,
+        "height": 1024,
+        "sha256": "2af505f5d51d4c8830fbf89d550eb4646e366918a9b9ce5e4228d0924390d713",
+        "image_year": 2027,
+        "source": "Human提供的当届赛事视觉；原始发布URL及公开/衍生使用权待确认",
+        "adaptation": "横版约2:1。优先安全裁切/外围适配，保留春景、弯曲跑道与跑者、「一起跑 向美好」及赛事识别标识；5:4分享重点保留赛事主题，不把图中创意道路视为实际路线。"
+      },
+      "evidence": [
+        "evidence/image(20261229-061330).webp",
+        "evidence/image(20261229-061340).webp"
+      ],
+      "hotels": [
+        {
+          "order": 1,
+          "hotelName": "桔子酒店(扬州东站健民路店)",
+          "hotelId": 128446049,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=128446049&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610384554&sct=open_platform"
+          },
+          "title": "往届赛事推荐的起点片区住宿",
+          "description": "酒店位于健民路，紧邻市民中心广场，并曾列入扬马跑者友好酒店名单。适合想在起跑片区集中安排赛前休息、检录和出发的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 2,
+          "hotelName": "汉庭酒店(扬州东站市民中心广场店)",
+          "hotelId": 121180003,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=121180003&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610460605&sct=open_platform"
+          },
+          "title": "起点旁的简洁住宿",
+          "description": "酒店位于市民中心广场旁的健民路，参赛前不必专门住在老城区或高铁站附近。适合独自或结伴参赛、以比赛安排为主的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 3,
+          "hotelName": "扬州东站市民中心希尔顿欢朋酒店",
+          "hotelId": 73214033,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=73214033&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610484507&sct=open_platform"
+          },
+          "title": "住在起点片区，兼顾同行家人",
+          "description": "酒店位于文昌东路，靠近市民中心广场所在区域。适合乘高铁抵达扬州、希望赛前住得更从容并兼顾家人同行的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 4,
+          "hotelName": "扬州运河春天饭店(东高铁站店)",
+          "hotelId": 1228612,
+          "inputStatus": "HOLD_TRANSPORT",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=1228612&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610511862&sct=open_platform"
+          },
+          "title": "往届参赛住宿选择",
+          "description": "酒店位于广陵新城京杭北路，曾有扬马参赛者入住并使用酒店当时安排的接驳。适合已经落实赛晨到场交通、希望在新城片区休息的跑者。",
+          "copy_status": "conditional_draft_only",
+          "gate": "旧点评提到接驳落客较远；取得当届可靠晨间到场证据或有独立可行的普通交通方案，核实经营及身份，方可解除 HOLD；不得承诺班车。"
+        },
+        {
+          "order": 5,
+          "hotelName": "扬州京华城明月湖希尔顿欢朋酒店",
+          "hotelId": 46782333,
+          "inputStatus": "HOLD_NAME_TRANSPORT",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=46782333&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610570916&sct=open_platform"
+          },
+          "title": "西区完赛与返程住宿",
+          "description": "酒店位于明月湖片区，适合计划完赛后在扬州西区休息、从扬州站返程，并已安排好赛晨前往东部起点交通的跑者。",
+          "copy_status": "conditional_draft_only",
+          "gate": "研究稿旧名扬州文昌路希尔顿欢朋酒店，ID 同为46782333；必须核对当前正式名、地址、与新区岗的实际交通关系及可靠赛晨方案后才允许使用。旧届终点500米不继承。"
+        }
+      ]
+    },
+    {
+      "key": "west-lake",
+      "name": "2027西湖半程马拉松",
+      "research": "research/RaceNext_2027_West_Lake_Half_Research_V1.1_20261229.md",
+      "guide": "final/west-lake-RACE_GUIDE.md",
+      "final": "final/west-lake-FINAL.md",
+      "image": {
+        "file": "assets/west-lake-2027-original.webp",
+        "original_filename": "西湖半程马拉松 cover&hero.webp",
+        "width": 2048,
+        "height": 940,
+        "sha256": "0afb969636e71f3f4d2facaf19ed21740a8de15e183d49243249940421cd2da8",
+        "image_year": 2027,
+        "source": "Human提供的当届赛事视觉；原始发布URL及公开/衍生使用权待确认",
+        "adaptation": "横版约2.18:1。保留蓝底、主题「心跳在左 湖山在右」、3.21与西湖赛事标志，注意右侧Logo和中部文字不能被拉伸或截断；必要时用同色外边扩展。"
+      },
+      "evidence": [
+        "evidence/image(20261229-061241).webp"
+      ],
+      "hotels": [
+        {
+          "order": 1,
+          "hotelName": "杭州西湖亚朵音乐酒店",
+          "hotelId": 3690288,
+          "inputStatus": "HOLD_NO_ACTION",
+          "action": null,
+          "title": null,
+          "description": null,
+          "copy_status": "not_publishable",
+          "gate": "Human明确携程联盟找不到该酒店；保留历史证据，不生成Action，不上线卡片，不用普通OTA链接替代。"
+        },
+        {
+          "order": 2,
+          "hotelName": "杭州西湖黄龙体育中心漫心酒店",
+          "hotelId": 33510851,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=33510851&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610944287&sct=open_platform"
+          },
+          "title": "黄龙北侧街区住宿",
+          "description": "酒店位于黄姑山路，邻近黄龙体育中心，已有普通住客反馈可步行前往场馆。适合希望住在黄龙北侧、赛前赛后均留在场馆片区的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 3,
+          "hotelName": "全季酒店(杭州黄龙店)",
+          "hotelId": 975704,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=975704&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798611072196&sct=open_platform"
+          },
+          "title": "浙大玉泉校区一侧的参赛住宿",
+          "description": "酒店位于浙大路，靠近玉泉校区与黄龙体育中心。适合以参赛为主、希望在黄龙西南侧住标准化连锁酒店的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 4,
+          "hotelName": "杭州黄龙饭店",
+          "hotelId": 373059,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=373059&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613195123&sct=open_platform"
+          },
+          "title": "兼顾参赛与家人同行",
+          "description": "酒店位于曙光路黄龙洞附近，处于黄龙场馆与西湖之间。适合跑者参赛之余还计划与家人游览西湖、赛后留在这一带休息的人。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 5,
+          "hotelName": "Pagoda君亭设计酒店(杭州西湖·武林广场店)",
+          "hotelId": 435431,
+          "inputStatus": "HOLD_TRANSPORT",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=435431&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613487870&sct=open_platform"
+          },
+          "title": "武林商圈住宿备选",
+          "description": "酒店位于武林广场片区，适合计划兼顾市区旅行、已经落实清晨前往黄龙体育中心交通的跑者。",
+          "copy_status": "conditional_draft_only",
+          "gate": "仅历史2026预约接驳证据；当届可靠早晨到场交通确认后才允许使用，不承诺酒店免费接驳、普通订单权益。"
+        }
+      ]
+    },
+    {
+      "key": "jiufeng",
+      "name": "2027黄岩九峰越野大师赛",
+      "research": "research/RaceNext_2027_Huangyan_Jiufeng_Research_V1.1_20261229.md",
+      "guide": "final/jiufeng-RACE_GUIDE.md",
+      "final": "final/jiufeng-FINAL.md",
+      "image": {
+        "file": "assets/jiufeng-2027-original.webp",
+        "original_filename": "黄岩九峰大师赛 cover&hero.webp",
+        "width": 1080,
+        "height": 1920,
+        "sha256": "f8def2191ca7ed5867f9ce81ba17c5029c8a1e4671e04b91fb89eeb340b44f6d",
+        "image_year": 2027,
+        "source": "Human提供的当届赛事视觉；原始发布URL及公开/衍生使用权待确认",
+        "adaptation": "竖版约9:16。不要中心硬裁只剩躯干。保留GTNS与九峰标志、BECOME OR SURPASS、跑者姿态及2027赛事名称/日期，优先裁切与外围渐变扩展或基于原图不失真的重新布局；「竞赛规程」是封面附属文字，可通过安全取景弱化，但不得改赛事名称、标识及日期。"
+      },
+      "evidence": [
+        "evidence/image(20261229-061448).webp"
+      ],
+      "hotels": [
+        {
+          "order": 1,
+          "hotelName": "台州黄岩国际大酒店",
+          "hotelId": 979387,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=979387&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613388128&sct=open_platform"
+          },
+          "title": "九峰公园片区住宿",
+          "description": "酒店位于九峰路，曾进入黄岩文旅的九峰大师赛住宿攻略，靠近赛事所在九峰公园。适合将比赛日上午的到场便利性放在首位的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 2,
+          "hotelName": "摩天酒店(黄岩九峰公园店)",
+          "hotelId": 2167495,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=2167495&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613448149&sct=open_platform"
+          },
+          "title": "横街东路的赛场周边住宿",
+          "description": "酒店位于横街东路，已有普通住客反馈公园就在附近。适合提前到黄岩、想住在九峰公园所在城区并减少跨区通勤的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 3,
+          "hotelName": "锦江之星酒店(台州黄岩九峰公园店)",
+          "hotelId": 511456,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=511456&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613525329&sct=open_platform"
+          },
+          "title": "九峰公园附近的基础连锁住宿",
+          "description": "酒店位于环城东路，被往届黄岩文旅赛事攻略列为主赛场周边住宿选择。适合以赛事为主、偏好基础连锁住宿的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 4,
+          "hotelName": "台州摩天·潮酒店(黄岩九峰公园店)",
+          "hotelId": 71649407,
+          "inputStatus": "HOLD_DUPLICATE_SCENARIO",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=71649407&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613552845&sct=open_platform"
+          },
+          "title": "九峰路赛场片区住宿",
+          "description": "酒店位于九峰路，曾列入黄岩文旅的九峰大师赛住宿攻略，适合希望提前到黄岩、在公园周边安排赛前休息的跑者。",
+          "copy_status": "conditional_draft_only",
+          "gate": "与横街东路摩天酒店是不同实体，但推荐场景重叠；仅证实独立的西门到场优势或明确替换另一家后公开，不为凑数同时上线。"
+        }
+      ]
+    },
+    {
+      "key": "donghai",
+      "name": "越野东海-2027舟山普陀海岛越野赛",
+      "research": "research/RaceNext_2027_Trail_Donghai_Research_V1_20261230.md",
+      "guide": "final/donghai-RACE_GUIDE.md",
+      "final": "final/donghai-FINAL.md",
+      "image": {
+        "file": "assets/donghai-2027-original.webp",
+        "original_filename": "越野东海 cover&hero.webp",
+        "width": 1068,
+        "height": 2048,
+        "sha256": "dddd7ddbe428d4cd463ef6c33bae2e670df3a35df8ed6965ac23df00666c93e5",
+        "image_year": 2027,
+        "source": "Human提供的当届赛事视觉；原始发布URL及公开/衍生使用权待确认",
+        "adaptation": "竖版约0.52:1。优先上半幅Trail Dong Hai、GTNS/越野东海Logo、2027舟山普陀海岛越野赛；保留蓝色横纹和十周年主题（如能合理保留「拾光东海」及组别色块）；不保留时效性「明日开放报名」，通过选择安全区域/裁切或移除该时效区域的展示实现，保留原图不变。不得伪造真实跑者、赛道或更新报名标语。"
+      },
+      "evidence": [
+        "evidence/image(20261230-052635).webp",
+        "evidence/image(20261230-052651).webp",
+        "evidence/image(20261230-052701).webp",
+        "evidence/image(20261230-052716).webp",
+        "evidence/image(20261230-052724).webp",
+        "evidence/image(20261230-052732).webp"
+      ],
+      "hotels": [
+        {
+          "order": 1,
+          "hotelName": "舟山雅高铂尔曼酒店",
+          "hotelId": 26376738,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=26376738&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613620944&sct=open_platform"
+          },
+          "title": "起终点便利",
+          "description": "位于海洲路711号，东港莲花洋广场就在附近。适合希望简化清晨起跑和完赛返程的 65K、TDH+ 跑者，也适合家属同行时减少比赛日往返折腾。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 2,
+          "hotelName": "般蓝酒店(舟山普陀凯萨质感店)",
+          "hotelId": 6079193,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=6079193&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613647471&sct=open_platform"
+          },
+          "title": "参赛与用餐兼顾",
+          "description": "位于东港海印路，靠近莲花洋广场、凯虹广场和商圈。适合希望领物、比赛和赛前用餐都尽量安排在同一片区的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "复核研究4.3身份、经营、赛事关联及实际到场条件，保持既有独立住宿Gate；不承诺当届未证服务。"
+        },
+        {
+          "order": 3,
+          "hotelName": "舟山繁花·日不落海景民宿(普陀山机场半升洞码头店)",
+          "hotelId": 125311891,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=125311891&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613678012&sct=open_platform"
+          },
+          "title": "往届跑者入住选择",
+          "description": "位于东港海洲路的莲洋广场综合体。曾有 2026 年越野东海参赛者在入住后提到，可沿海边前往当时的出发点，适合偏好海边民宿、想兼顾参赛和海岛周末体验的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "确认同一酒店ID与当前店名、地址；仅转述2026参赛者的当时体验，不承诺2027步行路径或赛时通行。"
+        },
+        {
+          "order": 4,
+          "hotelName": "汉庭酒店(舟山东港凯虹广场店)",
+          "hotelId": 813183,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=813183&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613721189&sct=open_platform"
+          },
+          "title": "基础连锁住宿",
+          "description": "位于东港山海街，适合以参赛为主要目的、优先考虑基础连锁住宿的跑者。比紧邻广场的酒店更需要安排清晨出行，适合能提前落实赛前、赛后交通的人。",
+          "copy_status": "research_reviewed",
+          "gate": "核验当前酒店及赛晨/赛后交通条件；普通住客地标距离不是实际赛时路线。若独立价值成立且可合理安排交通则保留研究文案，否则独立HOLD。"
+        },
+        {
+          "order": 5,
+          "hotelName": "舟山普陀万豪万枫酒店",
+          "hotelId": 119968173,
+          "inputStatus": "REVIEW_READY",
+          "action": {
+            "appId": "wx0e6ed4f51db9d078",
+            "path": "/pages/hotel/detail/index?id=119968173&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613758289&sct=open_platform"
+          },
+          "title": "多日参赛与衣物整理",
+          "description": "位于普陀东港海印路、武岭湿地公园和莲花洋公园一带，酒店设有全天候自助洗衣设施。适合参加两日挑战或计划多住一晚、需要整理跑衣装备的跑者。",
+          "copy_status": "research_reviewed",
+          "gate": "核实品牌官网自助洗衣服务及地址，确认多日参赛可行出行；不承诺临时洗衣可用或晚退。"
+        }
+      ]
+    }
+  ],
+  "input_note": "Human-selected hotels and images for development; not unconditional public eligibility or image rights confirmation. Research immutable; final overlays override old approval/candidate state."
+}

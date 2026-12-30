@@ -1,0 +1,850 @@
+{
+  "checkedAt": "2026-12-30T13:51:38.871Z",
+  "smoke": 39,
+  "calls": 39,
+  "groups": 110,
+  "home": 24,
+  "images": 111,
+  "rows": [
+    [
+      "kailas-gongga-100-2026",
+      3,
+      "registration_closed",
+      "3b447ac985b06a8c117427f146a0bf8454ebf09a622a56607aeed79599763a93"
+    ],
+    [
+      "beijing-marathon-2026",
+      1,
+      "registration_closed",
+      "1a9a43218a64260c871748011bcc60404c20ee431675b705469e45325f92a9da"
+    ],
+    [
+      "xian-marathon-2026",
+      2,
+      "registration_closed",
+      "b78a8330da422bd5e7ba80e273c78ad3d61f52428da60c54cfd721924d3ccc3d"
+    ],
+    [
+      "chengdu-marathon-2026",
+      2,
+      "registration_closed",
+      "5ca85c81ec0733db754c094b1d7bd3ee647e9b7584b1e20fb5d4e148b2b4c8f6"
+    ],
+    [
+      "tsaigu-kuocang-2026",
+      3,
+      "registration_closed",
+      "2ee024b11f92ace790f1c0041daff941e6fbceff3c3ce6d67969b451705181e6"
+    ],
+    [
+      "ninghai-ultra-trail-2026",
+      3,
+      "registration_closed",
+      "322be89143b139c9ffd9be24ae973bca7e0bfd423e333238b0201c873d7e5bf6"
+    ],
+    [
+      "nanjing-marathon-2026",
+      1,
+      "registration_closed",
+      "9bb2ce37c7a1fc9fa493644b162ad21bb52702a86e074e33309f71ad8798f693"
+    ],
+    [
+      "shaoxing-marathon-2026",
+      2,
+      "registration_closed",
+      "f15256800aad5506dde0e1f8a667066cbda7d79db7278bd6e8d7bdd8695958cf"
+    ],
+    [
+      "shanghai-marathon-2026",
+      1,
+      "registration_closed",
+      "85959eb0cf174be60332f98300bd8b6a0573df8b7a651d65cf351b2cc3e5852c"
+    ],
+    [
+      "shenzhen-marathon-2026",
+      1,
+      "unknown",
+      "4af15033f5f06a2d5975bcfa4d4ee5e9d79ed950c8a3afd358e9020c5fde5705"
+    ],
+    [
+      "guangzhou-marathon-2026",
+      1,
+      "registration_closed",
+      "c55eeb7be3d535ddc0345eff3b5f1eaa0461d30c18ec909b8474020df50a19cb"
+    ],
+    [
+      "shenzhen-100-2026",
+      5,
+      "registration_closed",
+      "e73c6d6cbdfd799c51db09502d71d0f3a83ae062c38958202eb2d7a489b21d3a"
+    ],
+    [
+      "fuzhou-marathon-2026",
+      2,
+      "unknown",
+      "021b7a7d3367365a54dac41271ad5ae032e12548e56675c980719d81b7d6ea8e"
+    ],
+    [
+      "hengqin-marathon-2026",
+      2,
+      "unknown",
+      "2932f1ccaad055239a84283d8a9158811f126241130887254f387407f73f9b79"
+    ],
+    [
+      "chongqing-marathon-2027",
+      1,
+      "registration_closed",
+      "bdda7519dfa372fbcc24945a5f8a65ca31c34ec9520eaec6fefacf50af5eceec"
+    ],
+    [
+      "xiamen-marathon-2027",
+      1,
+      "registration_closed",
+      "696fb2299c5bb1d58a92da462bb3cc0a0552da046f822c0181467509fe3f18ba"
+    ],
+    [
+      "guangzhou-100-2027",
+      4,
+      "registration_closed",
+      "91c0b3a0ae94d3ed203a09ebcaa4b57f81806bb865b9d278e775cacb3dae4f03"
+    ],
+    [
+      "standard-chartered-hong-kong-marathon-2027",
+      1,
+      "registration_closed",
+      "ee094115906addc0c81effb175f4008e2916f78eb33f02c23da43f39fb79ec69"
+    ],
+    [
+      "hk100-2027",
+      3,
+      "registration_closed",
+      "bcdbc5e875a1f62fc838ea57d52b4741d9453847bf24061be2a8e9424f47aae1"
+    ],
+    [
+      "huangyan-jiufeng-trail-2027",
+      2,
+      "upcoming",
+      "3e73c5628c72b9f0c760411389de23ffa42d8ec0ade99670598720b09980100d"
+    ],
+    [
+      "meishan-renshou-half-marathon-2027",
+      1,
+      "registration_closed",
+      "dbe4c71613dcf334d978d6f3389dc250fcd6a2303281888fe8533d402c5e1427"
+    ],
+    [
+      "trail-donghai-zhoushan-2027",
+      3,
+      "registration_open",
+      "cb63a91f8199a1cbff3d894dc86b199c24cbe6419dd4def26241f07a580a81c7"
+    ],
+    [
+      "wuxi-marathon-2027",
+      2,
+      "registration_open",
+      "0eeef12955cdc1adc1410263d3216e6a2ff0d0625753d1a34446c27ce42da77c"
+    ],
+    [
+      "tengchong-gaoligong-ultra-2027",
+      6,
+      "registration_open",
+      "270ab1ca570c7db4814cf2f0a0b6ca0cb1853579da60d43374ea69bb14e8f28c"
+    ],
+    [
+      "donghai-yunding-trail-race-2027",
+      3,
+      "registration_closed",
+      "8644caea0f697d2177d24148f93fc68530ee68bbf1c47d3ec37bd91965d255b9"
+    ],
+    [
+      "wenling-golden-coast-trail-2027",
+      3,
+      "unknown",
+      "7606f9ab8be467f9200045084fabb4d09f656a6fa9f10fa54c5b2acc2cfffbf9"
+    ],
+    [
+      "west-lake-half-marathon-2027",
+      1,
+      "registration_open",
+      "566d4fc8014b1c8afdf1692c2e36760d1c175bce136b600c4845d44c30f7fd99"
+    ],
+    [
+      "wuhan-marathon-2027",
+      2,
+      "registration_closed",
+      "4d4fb525a7f38f412e0373ad82d54cfa35645e2cf42cd311a6563d54e331f4f3"
+    ],
+    [
+      "panda-shudao-shan-2027",
+      5,
+      "unknown",
+      "6d3bcbc5896f58e76663e02404981071a7620a7f07fba1bfcd1d2b0d4d4f48e0"
+    ],
+    [
+      "huangshan-huizhou-ancient-city-trail-2027",
+      5,
+      "unknown",
+      "024bc3c626706700e6fea0e0c9458670ae5198ef8d5f0240aa93a1a64397b50d"
+    ],
+    [
+      "outopia-mogan-cloud-flower-trail-2027",
+      3,
+      "unknown",
+      "5df3a351484d82655ef6a1dd4cb35511f03854e9b80c0c9644504d778a3256cc"
+    ],
+    [
+      "yangzhou-half-marathon-2027",
+      1,
+      "registration_open",
+      "2193f90627b433d44de5ed67d18ba88a54f8ce088a80cba025bcbdeb0c811348"
+    ],
+    [
+      "tnf100-emeishan-trail-2027",
+      8,
+      "registration_closed",
+      "ff07d85e3b8f1929b254e57561e08205b8725b8274eacdb13633ebeb6cb4278d"
+    ],
+    [
+      "outopia-baofujiao-trail-2027",
+      1,
+      "unknown",
+      "2b02abe3b15cb5a7f562876732dbf1bcd98684556a7d3d5753e84e4958a1bbc5"
+    ],
+    [
+      "ultra-trail-mogan-by-utmb-2027",
+      6,
+      "unknown",
+      "75e7f7a2442b2e594d69f77089a0c7670bbc2ba1936b786a1114904cfb7681eb"
+    ],
+    [
+      "weihai-100-2027",
+      8,
+      "unknown",
+      "a1306fe86d3e78b53d7fca2f79caf683e4dd4cc182d95f5ae34427317dca53f0"
+    ],
+    [
+      "dalian-100-2027",
+      3,
+      "unknown",
+      "5f452429fdd956a50c9f5d20dd8d2fbb2613658bf2d5f6e0ea3b13d7f9ba7eb8"
+    ],
+    [
+      "huanglong-extreme-endurance-race-2027",
+      8,
+      "unknown",
+      "7a2b0094f4b5c513bee03276ed13e176e855b6f505c98bf9623ee4c735fc2e13"
+    ]
+  ],
+  "meta": {
+    "/races/kailas-gongga-100/2026/cover-display-v1.jpg": [
+      200355,
+      "fba121a39b1e6999d51f635cd339c1cfd78f0f66218791dcdda1af7ede5e7897"
+    ],
+    "/races/kailas-gongga-100/2026/hero-original.jpeg": [
+      215734,
+      "e9d7e5d90bfe83c7e3ea6763d8ba2f9ab41c2304825d8f2c35cbf327fd7597b7"
+    ],
+    "/races/kailas-gongga-100/2026/share-cover-5x4.jpg": [
+      149682,
+      "de8a2ce7b7da2c63b13d4f025a734377a67eecf777dd938bea30cc3838c0a9a0"
+    ],
+    "/races/beijing-marathon/2026/cover-display-v1.jpg": [
+      201254,
+      "0cd9141782cb53a33be5102bec2734a5506ee89bd1ea071349118960f4641ed2"
+    ],
+    "/races/beijing-marathon/2026/hero-display-v1.jpg": [
+      598272,
+      "10ba81b76d1c4e65aa9d6e8ae365d6fc09426f6a098152b8cb11d071b444f846"
+    ],
+    "/races/beijing-marathon/2026/share-cover-5x4.jpg": [
+      163910,
+      "9e08877549e281d61092db097153941b2a165bfe61b22ba9bf5c3519c1bdfd82"
+    ],
+    "/races/xian-marathon/2026/cover-original.png": [
+      412005,
+      "32c95927e96fb6e4ee9f1f75ebde1f118cb0e552dc0393bc5d14b0cb05ace2b1"
+    ],
+    "/races/xian-marathon/2026/hero-original.png": [
+      442660,
+      "a52d0b31cf550a0c25aff972ddc081f205ca519161862b483786fc6230062133"
+    ],
+    "/races/xian-marathon/2026/share-cover-5x4.jpg": [
+      141015,
+      "76909ad2241302c4897d1d2a7ea89d80df5e5d0b01b4c7bcb671eb4958f22617"
+    ],
+    "/races/chengdu-marathon/2026/cover-display-v1.jpg": [
+      430208,
+      "528d4068c45cb9d9b91fa39ccf75a26cffecd50891e05ab91000b17df560896b"
+    ],
+    "/races/chengdu-marathon/2026/hero-display-v1.jpg": [
+      609031,
+      "537907911006abe5e90859541529686aac6095b05d1fbdedc1579c0845ddd5e1"
+    ],
+    "/races/chengdu-marathon/2026/share-cover-5x4.jpg": [
+      166223,
+      "df8100302e04632aeb862e6544452aee3ee78b59c24ab167f2e4c3070aa9f094"
+    ],
+    "/races/tsaigu-kuocang/2026/cover-display-v1.jpg": [
+      440155,
+      "5c9a1f4fbbed3cdbde36f1531f0708e472d3e45ae3ba41c2da6e1d9f8f8043fd"
+    ],
+    "/races/tsaigu-kuocang/2026/hero-display-v1.jpg": [
+      656726,
+      "7770ab09f315b8b9cb2869c83d460e76ccc3912b5e710b251b67c19f0d7786ec"
+    ],
+    "/races/tsaigu-kuocang/2026/share-cover-5x4.jpg": [
+      199802,
+      "40cc2e5da52236da1b9899c82e3606979d2e231abdf2c60f845e8968fba6a144"
+    ],
+    "/races/ninghai-ultra-trail/2026/cover-original.jpg": [
+      310265,
+      "fc0fcaa5efd710216d7234918f5581990a680d6eb2c0251066b07f5606a298f8"
+    ],
+    "/races/ninghai-ultra-trail/2026/hero-original.jpeg": [
+      252661,
+      "c1ae54de4312f4f724134121bba57371cc4e535d6cb7fe676e80d75af689d1a9"
+    ],
+    "/races/ninghai-ultra-trail/2026/share-cover-5x4.jpg": [
+      143095,
+      "9fc5c3e1b2d5297bf2742e2c4f3cdd74e54de3caf7e355d3618e8378097d0597"
+    ],
+    "/races/nanjing-marathon/2026/display-v1.jpg": [
+      141883,
+      "b6d9a3542bd87671710b8fa76a64677c689314902da1d9694b637cf95fd479fc"
+    ],
+    "/races/nanjing-marathon/2026/share-cover-5x4.jpg": [
+      112504,
+      "aa6600c06681b6d4dc25926f5eeb9f4ee36a2cb942c9fe875e61864a7ffeed38"
+    ],
+    "/races/shaoxing-marathon/2026/display-v1.jpg": [
+      346599,
+      "146a016ffc15349546eb66d330cc76ffba75634f0112d4b1a341f800f92cac1f"
+    ],
+    "/races/shaoxing-marathon/2026/share-cover-5x4.jpg": [
+      275680,
+      "edfbb883beb19972dc8a0bdfc7e817285d11ca2f22ae8486be1aca1903ec5931"
+    ],
+    "/races/shanghai-marathon/2026/cover-original.jpg": [
+      181018,
+      "22eb77348ae5f14e5dde47347f8a49283ea3a4988ec6d25923da07515f39da97"
+    ],
+    "/races/shanghai-marathon/2026/hero-display-v1.jpg": [
+      240276,
+      "c50669f3855be71a1fbd5b13bc35314e212f0f4074a65622f897cb7e3e23ed20"
+    ],
+    "/races/shanghai-marathon/2026/share-cover-5x4.jpg": [
+      158140,
+      "64340e2dec1b2d5c04f6e3855df96fbe18336c75b221fe5de1d9eb1957022f4b"
+    ],
+    "/races/shenzhen-marathon/2026/display-v1.jpg": [
+      508190,
+      "8311750bcb03af69a092d7707c2fc0e1dd391b21cb9b775856f35443bcdd9af2"
+    ],
+    "/races/shenzhen-marathon/2026/share-cover-5x4.jpg": [
+      171094,
+      "161f5354cb1c8336735a157dd111cfa5d6e58c29407d8396f057fbc696465a83"
+    ],
+    "/races/guangzhou-marathon/2026/cover-display-v1.jpg": [
+      173120,
+      "30165b857e14f15081b2fbc72e007e3941eb235d4378662ef1879216a4ce13aa"
+    ],
+    "/races/guangzhou-marathon/2026/hero-display-v1.jpg": [
+      615270,
+      "d9b44a967418ea4364756cf5eb81c3cb70b715991e731cf61523508fa2bbcccb"
+    ],
+    "/races/guangzhou-marathon/2026/share-cover-5x4.jpg": [
+      130046,
+      "f4865bd322bdd8f9b11c061ffd436f2bbe77caa06c5e8b7ed91ccf3b639b8ed8"
+    ],
+    "/races/shenzhen-100/2026/cover-display-v1.jpg": [
+      345980,
+      "81f6db7296c836ca943ba2acb99b0cc749800ccfb89aa09319cc3bac5c3bbfda"
+    ],
+    "/races/shenzhen-100/2026/hero-display-v1.jpg": [
+      345980,
+      "81f6db7296c836ca943ba2acb99b0cc749800ccfb89aa09319cc3bac5c3bbfda"
+    ],
+    "/races/shenzhen-100/2026/share-cover-5x4.jpg": [
+      168691,
+      "848151c4592879698159e2a87d7fff98b7bdef2376ef1d094d33a27de3cc24d8"
+    ],
+    "/races/fuzhou-marathon/2026/display-v1.jpg": [
+      296515,
+      "ed40924406dc826e42c8931766f2f2692bf76fe98945508e94c0a179e5db9428"
+    ],
+    "/races/fuzhou-marathon/2026/share-cover-5x4.jpg": [
+      112638,
+      "c8ab5e2b7b2a14f115ed6a9cab926f3be5fe1d75d6fe9e0e2dda6f08d9297b5c"
+    ],
+    "/races/hengqin-marathon/2026/display-v1.jpg": [
+      184961,
+      "4e9184f47830138b570603fce504eb6e4f7efdcc596734b6d933b2f466208b65"
+    ],
+    "/races/hengqin-marathon/2026/share-cover-5x4.jpg": [
+      122449,
+      "b34e5c6027a478df09415e54b9fb38c9dacfc6d74d9bbbaa45004044b0e3bba9"
+    ],
+    "/races/chongqing-marathon/2027/cover-display-v1.jpg": [
+      123230,
+      "c8c264f4956be084c457739f7a6a1b1c5a4ff5baace89fb32350e698e896b4fb"
+    ],
+    "/races/chongqing-marathon/2027/cover-hero-original.png": [
+      699795,
+      "c8c4986d136c648de89f0a9b577d7cc4d77196f197e180afbdf60ae1da43d2fe"
+    ],
+    "/races/chongqing-marathon/2027/share-cover-5x4.jpg": [
+      75650,
+      "92ddc2cf615938a50e86775b086a1ae8fa75badf39c2cd0e806daed7a2598506"
+    ],
+    "/races/xiamen-marathon/2027/cover-display-v1.jpg": [
+      382715,
+      "b176fa562bda7cc4cb60eadc097fdf905e38f0ba401f579bcd5f409648b9e48f"
+    ],
+    "/races/xiamen-marathon/2027/hero-display-v1.jpg": [
+      579576,
+      "a01c4cdc5c38241f5337a9be455928cdb1ea3a32d1e53237b16c6f42a9dc9535"
+    ],
+    "/races/xiamen-marathon/2027/share-cover-5x4.jpg": [
+      144002,
+      "cb8cd1843ffc258d93bb6f2e2f95bc521b48fc63bfc034f132da3695d6ce1681"
+    ],
+    "/races/guangzhou-100/2027/display-v1.jpg": [
+      462195,
+      "481155a47eb0189ea38ce924ef7ebb44d0984bda9e118c5946fccc9684d04f1f"
+    ],
+    "/races/guangzhou-100/2027/share-cover-5x4.jpg": [
+      251354,
+      "bad51f17c66c9c53c31d586a88a5a80ba56cf4481a35056be8c1e7525fb32694"
+    ],
+    "/races/standard-chartered-hong-kong-marathon/2027/display-v1.jpg": [
+      224394,
+      "0d7e9b306a8de05d8c5862b6b5761722178ed0e3664e6da6050c5f9e0a57b162"
+    ],
+    "/races/standard-chartered-hong-kong-marathon/2027/share-cover-5x4.jpg": [
+      124254,
+      "941e5151565d95b3b8952e94daba897e00c5ae1981dc6ae2d618f646cd15b2d7"
+    ],
+    "/races/hk100/2027/cover-display-v1.jpg": [
+      438769,
+      "5d690156a9d89f2f05604fba19e994f6c5cc45ad1499b861de1ae6c092571f12"
+    ],
+    "/races/hk100/2027/hero-display-v1.jpg": [
+      246490,
+      "1bc3475fa0fe78bdc1350384a9f0d62a84ff9c4233ef8394fa7269eba6a1bb40"
+    ],
+    "/races/hk100/2027/share-cover-5x4.jpg": [
+      181081,
+      "1fb520a77b53b892fe321432ceadec289652192027cc4daf9f3f8b2d359c4c78"
+    ],
+    "/races/huangyan-jiufeng-trail/2027/cover-display-20261230.jpg": [
+      80332,
+      "c1d699edc5a9465647ac67ea5c894b6e3487dea0ee651bd9c99c867ecc3d5061"
+    ],
+    "/races/huangyan-jiufeng-trail/2027/hero-display-20261230.jpg": [
+      86501,
+      "7d759678ff86c8321527c5b173e18a03dc91c34bbbd2c1ee4627f6857ad9c2d9"
+    ],
+    "/races/huangyan-jiufeng-trail/2027/share-cover-5x4.jpg": [
+      65821,
+      "1e2f0a97c10fed9105b0e789ebf91168b4c64164aeafb495e4771d44489b0f14"
+    ],
+    "/races/meishan-renshou-half-marathon/2027/cover-display-v3.jpg": [
+      150949,
+      "7662c34534d39700a857de36d4fb6d6522c19158e5c3b6e630d1f35993ed930a"
+    ],
+    "/races/meishan-renshou-half-marathon/2027/hero-display-v2.jpg": [
+      135139,
+      "874ae3d4419d7000efa2768bc5f366b1faf47208273196657c4d7551b1cb5387"
+    ],
+    "/races/meishan-renshou-half-marathon/2027/share-cover-5x4.jpg": [
+      82352,
+      "2480c4b23a68e1eed2b52f6e667c93b2c56da62f969d0602dd809472737ca249"
+    ],
+    "/races/trail-donghai-zhoushan/2027/cover-display-20261230.jpg": [
+      125992,
+      "0f68aa6847d6d58aa28951c9f9088e2a73a5da08c6489e72e6a8fe5c388e00ea"
+    ],
+    "/races/trail-donghai-zhoushan/2027/hero-display-20261230.jpg": [
+      151943,
+      "fef06843c2f3bd0b334dd95f19893ffcbd8c9606aa505a59e7d91bb61f9a3322"
+    ],
+    "/races/trail-donghai-zhoushan/2027/share-cover-5x4.jpg": [
+      89821,
+      "4dea721350038f30d5c1ab0c3f46f23c01f799bd06d1e0fd92aee7c94df74ebb"
+    ],
+    "/races/wuxi-marathon/2027/cover-display-20261215.jpg": [
+      127790,
+      "c0e7fef665ee27ab6102a4cf395b49371241fcaec5eddb390de72896560bbb9d"
+    ],
+    "/races/wuxi-marathon/2027/hero-display-20261216.jpg": [
+      129461,
+      "e413a0ab693e2d844d5b4676c9708efb56616a424591f8f2e67538a23838db4a"
+    ],
+    "/races/wuxi-marathon/2027/share-cover-5x4.jpg": [
+      88571,
+      "36cc5653a26da1ae6edb6c2159e1a815a15dc6eb065438ed2d9b1029e3dbee61"
+    ],
+    "/races/tengchong-gaoligong-ultra/2027/cover-display-20261215.jpg": [
+      185547,
+      "d717fd8d7d2027d80803967f6112393de0fbbc39006b94c4c12719a3978b7e6d"
+    ],
+    "/races/tengchong-gaoligong-ultra/2027/hero-display-20261216.jpg": [
+      227033,
+      "939125399e4a2b31f028c2b8e8f0b7b273e86bb23eaa8020ac3cd66c8ff7615e"
+    ],
+    "/races/tengchong-gaoligong-ultra/2027/share-cover-5x4.jpg": [
+      119342,
+      "dae034f3ba48b8a13da970366a105af2b5dfbddb109dbba636314f07905f6f61"
+    ],
+    "/races/donghai-yunding-trail-race/2027/cover-display-20261215.jpg": [
+      206415,
+      "c53f642a79c6e82660abd178e3a68029dae1ec474e475deff0908700c9f77ddf"
+    ],
+    "/races/donghai-yunding-trail-race/2027/hero-display-20261216.jpg": [
+      200122,
+      "e0a1609f47c647d7cb5c016bbdf9798344342922812510611123044e0aa4787e"
+    ],
+    "/races/donghai-yunding-trail-race/2027/share-cover-5x4.jpg": [
+      133950,
+      "230e34c429c4368bc9fee5a664e8fb77d82d929ac98316816732b740613077aa"
+    ],
+    "/races/wenling-golden-coast-trail/2027/cover-display-20261215.jpg": [
+      117196,
+      "0f18029eef87b2466b06674d2217d471caf5e2b884cc8ecf2323810f11900816"
+    ],
+    "/races/wenling-golden-coast-trail/2027/hero-display-20261216.jpg": [
+      115463,
+      "ee80a6a1510f4ef937805b34ed476aec880b031fea6db594f656241e27a74596"
+    ],
+    "/races/wenling-golden-coast-trail/2027/share-cover-5x4.jpg": [
+      81212,
+      "6eeac5048b076d404b8d682c4ac35123f938b7b45e90668bcc0a17d76d4807a6"
+    ],
+    "/races/west-lake-half-marathon/2027/cover-display-20261230.jpg": [
+      144288,
+      "f6ddb8fc9ff3078b0b81c1fa6398b016c579e3675576342a4ac4b04eb9737522"
+    ],
+    "/races/west-lake-half-marathon/2027/hero-display-20261230.jpg": [
+      178857,
+      "318fba91a12c1a51c66c7549f0c2d5eb33bbaecdf9a265ce91bc8325a2648c55"
+    ],
+    "/races/west-lake-half-marathon/2027/share-cover-5x4.jpg": [
+      75784,
+      "1fcfb9fa04a7f9bc7b16cafa934b8b89e48fdf66e81527cbd1795ddefe35fbc0"
+    ],
+    "/races/wuhan-marathon/2027/cover-display-20261215.jpg": [
+      264362,
+      "4070a8a0d4a7f55bcd92131cf4d5877c488ea99346e0bcbc1a32e01ea086aadc"
+    ],
+    "/races/wuhan-marathon/2027/hero-display-20261216.jpg": [
+      266099,
+      "e1665fe1ebb02535fbd1871229a3dc51c3dddcad68ccc7af3795dd334bd3520f"
+    ],
+    "/races/wuhan-marathon/2027/share-cover-5x4.jpg": [
+      152421,
+      "6523db55d8951a040cfc7a6136a13c25337b94f97aa722214a7bded9fa30fc7f"
+    ],
+    "/races/panda-shudao-shan/2027/display-v1.jpg": [
+      60129,
+      "090cf9d155c82c081b37ac3321003bfcf57681f4cc47d01e115c9308c1c0383c"
+    ],
+    "/races/panda-shudao-shan/2027/share-cover-5x4.jpg": [
+      32012,
+      "b4e29cf780abac6001127cd4d1c7e2722b96b2f63749e5186dd42ff7825546ae"
+    ],
+    "/races/huangshan-huizhou-ancient-city-trail/2027/display-v2.jpg": [
+      201540,
+      "4ccf46ebc6ed6001f7dd8f507db7d7a9d7e93f2a383ed0f12aed7fefdb508ca4"
+    ],
+    "/races/huangshan-huizhou-ancient-city-trail/2027/share-cover-5x4.jpg": [
+      231277,
+      "01a6908da8996d0b293691d1f50141d811dd6b27ebe0cf5e3567fba91ea03c52"
+    ],
+    "/races/outopia-mogan-cloud-flower-trail/2027/display-v1.jpg": [
+      61696,
+      "111a0e9b4de80102849ba4824cebfb63c4390fac9bf530daaa64aad76b554581"
+    ],
+    "/races/outopia-mogan-cloud-flower-trail/2027/share-cover-5x4.jpg": [
+      62439,
+      "002e61beb3080b8cfa4ba53a2cc7838cbddbd6a0234ed4a0816c27f624ad752d"
+    ],
+    "/races/yangzhou-half-marathon/2027/cover-display-20261230.jpg": [
+      313206,
+      "221a0e664448125863cfda56633e124e9923753dc34b8edd8a5d1f69da903eee"
+    ],
+    "/races/yangzhou-half-marathon/2027/hero-display-20261230.jpg": [
+      409172,
+      "850b7b63000348a1eee06bd2b02d70846f5a165639856c6ab084bca2c33a60b4"
+    ],
+    "/races/yangzhou-half-marathon/2027/share-cover-5x4.jpg": [
+      145942,
+      "10a6d529f7d874ee0aae2e17992e2c3c90b3a41f4bc0c098f22d9613082749c8"
+    ],
+    "/races/tnf100-emeishan-trail/2027/cover-display-20261215.jpg": [
+      172691,
+      "bcee55f095b368568453b40e4da1abc6ce261cdfb1a0701577c7d6141b036fc3"
+    ],
+    "/races/tnf100-emeishan-trail/2027/hero-display-20261216.jpg": [
+      198488,
+      "c8938667c20f756329387e83baf5312e3c2bd5a0c96d9194d3685180e6bedf12"
+    ],
+    "/races/tnf100-emeishan-trail/2027/share-cover-5x4.jpg": [
+      91102,
+      "b9f23beb766be8f9bb58bde243840232a9f1f8d6b74c04358965de3ade661a7f"
+    ],
+    "/races/outopia-baofujiao-trail/2027/cover-display-20261215.jpg": [
+      83866,
+      "263568ac6b6e674abf3c567edcea44bc2d45c2e30fce8a76163a5b1de4437209"
+    ],
+    "/races/outopia-baofujiao-trail/2027/hero-display-20261216.jpg": [
+      85178,
+      "9ffa1865712703a47cffe7e04032f5dcebef855d472f50d7749b9d9cd5eb9ac3"
+    ],
+    "/races/outopia-baofujiao-trail/2027/share-cover-5x4.jpg": [
+      54418,
+      "dbad3e2cbebd63e203af4da08f32df998baa5ba02306b7411ea7f8b7d59225da"
+    ],
+    "/races/ultra-trail-mogan-by-utmb/2027/display-v1.jpg": [
+      191202,
+      "db8866592baa066b190cc531400d769ca1a695789971c1d0d098e27df279e92c"
+    ],
+    "/races/ultra-trail-mogan-by-utmb/2027/share-cover-5x4.jpg": [
+      85348,
+      "ce2d866d3ff90f62aecdd7f353a16f4f6ab4bb66d8927e9f2e6a86fb9965fec9"
+    ],
+    "/races/weihai-100/2027/cover-display-20261215.jpg": [
+      45999,
+      "24b33a38e2d87fc4713ed4a2820d055bda6b3db0648e95e2a1b26c4cdf6c45e5"
+    ],
+    "/races/weihai-100/2027/hero-display-20261216.jpg": [
+      46628,
+      "bc092d3236a2cdfe01b6e23fb50222a489ab8209b7915cf72afd58dbc907c38b"
+    ],
+    "/races/weihai-100/2027/share-cover-5x4.jpg": [
+      48211,
+      "7c3ebada69ee28446b3ed04a34989631cabe78c287d23ca983b070cab917e6c7"
+    ],
+    "/races/dalian-100/2027/cover-display-v3.jpg": [
+      155691,
+      "0e4a44095230ddb6f0e5e2e9494ba94ff657f3f82c2ecdb3e69814d1a7e763dd"
+    ],
+    "/races/dalian-100/2027/hero-display-v2.jpg": [
+      208169,
+      "67929c17a5c0efaa26556c538600cbb01d5866ed63d8d5d4b25cdb2c1aacc9cc"
+    ],
+    "/races/dalian-100/2027/share-cover-5x4.jpg": [
+      71527,
+      "5edab9fb94c1c8447a37488a432934ca30d5d248aa6e060228c88fc67e3ec66a"
+    ],
+    "/races/huanglong-extreme-endurance-race/2027/cover-display-20261225.jpg": [
+      145230,
+      "e768bece3bd6d97629b263055a33e70e1880dc13ed093eb2f7d30bf045785dc5"
+    ],
+    "/races/huanglong-extreme-endurance-race/2027/hero-display-20261225.jpg": [
+      175300,
+      "eb5062e7994522ece3119e72e8f712c5fde134647836667435015f7c3e0b4802"
+    ],
+    "/races/huanglong-extreme-endurance-race/2027/share-cover-5x4.jpg": [
+      112419,
+      "6fda3814083371afb22a01e46aa6e0633028d5e8f91876c711d556392b0f8698"
+    ],
+    "/races/yangzhou-half-marathon/2027/original.webp": [
+      516956,
+      "2af505f5d51d4c8830fbf89d550eb4646e366918a9b9ce5e4228d0924390d713"
+    ],
+    "/races/yangzhou-half-marathon/2027/share-source-20261230.jpg": [
+      356434,
+      "1a7f7f25cfa6f8cfe011b0a44897c937a248580c3cdddaf93d1bf662676eda05"
+    ],
+    "/races/west-lake-half-marathon/2027/original.webp": [
+      94466,
+      "0afb969636e71f3f4d2facaf19ed21740a8de15e183d49243249940421cd2da8"
+    ],
+    "/races/west-lake-half-marathon/2027/share-source-20261230.jpg": [
+      173874,
+      "307ba78391801897d8fe90faa39ef1c44aac013dc900871bf95489189be932cc"
+    ],
+    "/races/huangyan-jiufeng-trail/2027/original.webp": [
+      86298,
+      "f8def2191ca7ed5867f9ce81ba17c5029c8a1e4671e04b91fb89eeb340b44f6d"
+    ],
+    "/races/huangyan-jiufeng-trail/2027/share-source-20261230.jpg": [
+      164130,
+      "625516a13581e2951634e28e5a4c727fa428f2fd0f01db0ef8d0951d6d27f425"
+    ],
+    "/races/trail-donghai-zhoushan/2027/original.webp": [
+      108612,
+      "dddd7ddbe428d4cd463ef6c33bae2e670df3a35df8ed6965ac23df00666c93e5"
+    ],
+    "/races/trail-donghai-zhoushan/2027/share-source-20261230.jpg": [
+      210499,
+      "96a19b920d02360263818c7dd4a03e0e064c5ea2ee89d2309d52aa28d1ac792b"
+    ]
+  },
+  "baselineSha": "ee7ae4e298bbf4ae4486c28feb9f4f64fe7198ac",
+  "productionComparison": {
+    "url": "https://racenext.run/api/races",
+    "time": "2026-12-30T17:01:00+08:00",
+    "oldListAndDetailsEqual": 34,
+    "oldDisplayItems": 103,
+    "canonicalCategoriesShown": 98,
+    "http200": 35
+  },
+  "reviewedBatch": {
+    "categories": 7,
+    "hotelCards": [
+      5,
+      3,
+      4,
+      5
+    ],
+    "suppliedActions": 18,
+    "hiddenWaveTimes": [
+      "west-lake-half-marathon-2027-half-marathon",
+      "trail-donghai-zhoushan-2027-tdh-65"
+    ],
+    "coursePoints": [
+      6,
+      4,
+      3
+    ]
+  },
+  "publicIndependentCategories": 105,
+  "simulatedCtripNavigations": 17,
+  "imagesScope": "Public VM paths plus new originals, share sources and approved previews, compared byte-for-byte",
+  "inputZipSha256": "a19164524b5a853bb1f50ea37954e677abf09c9b4c206f90de2847a139a72ed8",
+  "evidence": {
+    "image(20261229-061241).webp": "7a64322ce6fdc9e4f9a6f6db7c5d5daf56a384ca1621a2c83dd010e592ab5806",
+    "image(20261229-061330).webp": "163d34c685e0a1cb94dcbbe7d9f54fe2c0e08aaf6e76ca65ab67d834a13a51a2",
+    "image(20261229-061340).webp": "c5668d4a33a0d2affd84213bd9f696932852a38321529f05a6bed55ac35af712",
+    "image(20261229-061448).webp": "42b98a77df31d870aaa7906e78c2b7ec3fe3d712f96746ee320b728b85526df2",
+    "image(20261230-052635).webp": "5a9136852db6ebfbd764b2e274667a4ac5705f32b4d8241e6ed456fe1476c6c2",
+    "image(20261230-052651).webp": "555d9689f8134b11d4063702607667033a88b0372a4e50c7f5f769058e057982",
+    "image(20261230-052701).webp": "554976c8b15efe80ca2515ce93850bf3fc80343a25218f8422407a2f5c3a4ead",
+    "image(20261230-052716).webp": "c3729fa863382222a37b764be392c2f80531cdfb696a498f866a5c7158ab7fd2",
+    "image(20261230-052724).webp": "4e97496180fcdf86a0a7c058e47228d8279f43688f71e9bb07b6431ad9e32a9d",
+    "image(20261230-052732).webp": "b0993fe62fe3d60d949a4752aa50c67239894fc9d6c541cb10adadd98c93b1d4",
+    "jiufeng-elite.jpg": "cae508ada1e2e60f306877d09ea8b618e5cf0e9fddb0ee3caedd7f4b21df683e",
+    "jiufeng-public.jpg": "be1871869e4cbc7a59356843983660a7bfe38f3031ea3b952f46ee25d1a1b441",
+    "west-lake-cutoff.jpg": "dc9dd8769eb65bf5e1953ec4d683bf7fcec8e17cf019aff9dac03397c1b4ae20",
+    "west-lake-qualification.jpg": "31bf09cd8052f0d451038bd5742450b89d1e9dd85504869ceb2242bb9acbe582",
+    "west-lake-starts.jpg": "55e15216698a0a583076a7556fcf8090024916db592a5a1442965d0642cd0370"
+  },
+  "clientSource": "baa79c57550bd25eb9f8f2ddf407091c7b15aea1",
+  "readOnlyRecheck": [
+    {
+      "key": "y1",
+      "source": "https://mara-public-res-online.oss-cn-beijing.aliyuncs.com/beta/cms/internal/YZCN/detailArticle/8651561819679049.json",
+      "sha256": "99d29dba877d9709ec776ec1db609c82151578f40ab37e80cb0e229a15364fd3",
+      "observedAt": "2026-12-30T09:04:28.174179+00:00"
+    },
+    {
+      "key": "y2",
+      "source": "https://mara-public-res-online.oss-cn-beijing.aliyuncs.com/beta/cms/internal/YZCN/detailArticle/8651562692094338.json",
+      "sha256": "4fe9fff607f0c6bb5e35c213c9269b7c91039774d5d81b00b6d1dc8d5a6a6e47",
+      "observedAt": "2026-12-30T09:04:28.144392+00:00"
+    },
+    {
+      "key": "wxh",
+      "source": "https://xm.zhetiyu.cn/mls/tbl/mlsInformation/detail?id=2137498009615679490",
+      "sha256": "53d2f85e0764edbd00d14481adedf3ff386f021d35f90fe85d588b81b13c2ce7",
+      "observedAt": "2026-12-30T09:04:28.693341+00:00"
+    },
+    {
+      "key": "46637",
+      "source": "https://zuicool.com/event/46637",
+      "sha256": "6c412119f5cde7c3e82ac33f168faf6d8ed4255c88261857974daee97eb3798d",
+      "observedAt": "2026-12-30T09:01:46.226948+00:00"
+    },
+    {
+      "key": "326137",
+      "source": "https://zuicool.com/news/archives/326137",
+      "sha256": "125afa988a54942bfb413aefa916ee8be5f8bbd2029b7ce5b4435a69154a3ffd",
+      "observedAt": "2026-12-30T09:01:46.174264+00:00"
+    },
+    {
+      "key": "326140",
+      "source": "https://zuicool.com/news/archives/326140",
+      "sha256": "3e438fcf79ebfc36cec0dd40a4268be2a2507b663f1142cbd43b1557abc9d9c3",
+      "observedAt": "2026-12-30T09:01:46.242047+00:00"
+    },
+    {
+      "key": "15362",
+      "source": "https://zuicool.com/event/15362",
+      "sha256": "af21b081d2b7235163a78df07a4039dd1f4696de36a50eb24ca57afc03228815",
+      "observedAt": "2026-12-30T09:01:46.324293+00:00"
+    },
+    {
+      "key": "z",
+      "source": "https://reg.zuicool.com/83859",
+      "sha256": "35bbf18dac1a3410d888e029a77335441563917a4b969c0d0cda13513b0154ee",
+      "observedAt": "2026-12-30T09:01:53.959342+00:00"
+    },
+    {
+      "key": "65495",
+      "source": "https://zuicool.com/event/65495",
+      "sha256": "7fa7b0aa04b1b232e3e83735c7038cc4a707ee131a927684ac17e3228deae19c",
+      "observedAt": "2026-12-30T09:01:50.131532+00:00"
+    },
+    {
+      "key": "apply",
+      "source": "https://yangzhouhalf-registration.mararun.com/?c=f52c509ae374190a05004933b4d82d19&lang=cn",
+      "sha256": "abce9b3993cc8d23a923e4094f2de473f6f70ea25b2b5b43a5f96ea504f3aa2a",
+      "observedAt": "2026-12-30T09:07:39.589308+00:00"
+    },
+    {
+      "key": "xhome",
+      "source": "https://xm.zhetiyu.cn/",
+      "sha256": "940e391d3eac441edbc2bf8e12533f86b31787644a04747719c5ac38319b4fd2",
+      "observedAt": "2026-12-30T09:07:42.967021+00:00"
+    },
+    {
+      "key": "hotel4",
+      "source": "https://hotels.ctrip.com/hotels/1228612.html",
+      "sha256": "55cd0045b3dc18a91d8d955d14085cab0576112c72962e00e5e301b5d606f830",
+      "observedAt": "2026-12-30T13:19:51.679989+00:00"
+    },
+    {
+      "key": "hotel5",
+      "source": "https://hotels.ctrip.com/hotels/46782333.html",
+      "sha256": "da583889b65850b6ed19269e8f76d058dad52fa5526aba8a7868462603f3a3ca",
+      "observedAt": "2026-12-30T13:19:51.684319+00:00"
+    },
+    {
+      "key": "hotelj",
+      "source": "https://hotels.ctrip.com/hotels/71649407.html",
+      "sha256": "03ea2f728b23f16df391b39c9ee87780b344184e1db73677ab448dd3fa98de6d",
+      "observedAt": "2026-12-30T13:19:52.595331+00:00"
+    },
+    {
+      "key": "reg2",
+      "source": "https://reg.zuicool.com/83859",
+      "sha256": "b76d62ceaf6d13aa49bd4b7a8f18d1d85e0df10e26f12501f691ffd92acf2908",
+      "observedAt": "2026-12-30T13:19:50.609549+00:00"
+    },
+    {
+      "key": "evt2",
+      "source": "https://zuicool.com/event/15362",
+      "sha256": "23d6383b73ede5b5c4660d559d511bfb42811645267790bf7f3d7310e7925fe2",
+      "observedAt": "2026-12-30T13:19:51.871614+00:00"
+    },
+    {
+      "key": "xh2",
+      "source": "https://xm.zhetiyu.cn/mls/tbl/mlsInformation/detail?id=2137498009615679490",
+      "sha256": "cb1c479676a432bf27fc63b0268d52766176de30f177d00f365d726de731e8be",
+      "observedAt": "2026-12-30T13:19:51.177456+00:00"
+    }
+  ],
+  "westLakeCutoffReview": {
+    "comparedTo": "ddc7c5ae7c06334acbb407fa05bcaf73c57bf943",
+    "otherDetailResponsesUnchanged": 37,
+    "canonicalMinutes": 130,
+    "publicCutoffTimeHours": null,
+    "clientCoreFactKeys": [
+      "distance"
+    ],
+    "guideExperience": "02",
+    "guideText": "2小时10分钟（按最后一枪起算）",
+    "verifiedWith": "1.0.1 source replay"
+  }
+}

@@ -1,0 +1,71 @@
+yangzhou | 桔子酒店(扬州东站健民路店) | 128446049
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=128446049&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610384554&sct=open_platform
+
+yangzhou | 汉庭酒店(扬州东站市民中心广场店) | 121180003
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=121180003&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610460605&sct=open_platform
+
+yangzhou | 扬州东站市民中心希尔顿欢朋酒店 | 73214033
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=73214033&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610484507&sct=open_platform
+
+yangzhou | 扬州运河春天饭店(东高铁站店) | 1228612
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=1228612&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610511862&sct=open_platform
+
+yangzhou | 扬州京华城明月湖希尔顿欢朋酒店 | 46782333
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=46782333&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610570916&sct=open_platform
+
+west-lake | 杭州西湖黄龙体育中心漫心酒店 | 33510851
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=33510851&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798610944287&sct=open_platform
+
+west-lake | 全季酒店(杭州黄龙店) | 975704
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=975704&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798611072196&sct=open_platform
+
+west-lake | 杭州黄龙饭店 | 373059
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=373059&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613195123&sct=open_platform
+
+west-lake | Pagoda君亭设计酒店(杭州西湖·武林广场店) | 435431
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=435431&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613487870&sct=open_platform
+
+jiufeng | 台州黄岩国际大酒店 | 979387
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=979387&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613388128&sct=open_platform
+
+jiufeng | 摩天酒店(黄岩九峰公园店) | 2167495
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=2167495&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613448149&sct=open_platform
+
+jiufeng | 锦江之星酒店(台州黄岩九峰公园店) | 511456
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=511456&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613525329&sct=open_platform
+
+jiufeng | 台州摩天·潮酒店(黄岩九峰公园店) | 71649407
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=71649407&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613552845&sct=open_platform
+
+donghai | 舟山雅高铂尔曼酒店 | 26376738
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=26376738&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613620944&sct=open_platform
+
+donghai | 般蓝酒店(舟山普陀凯萨质感店) | 6079193
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=6079193&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613647471&sct=open_platform
+
+donghai | 舟山繁花·日不落海景民宿(普陀山机场半升洞码头店) | 125311891
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=125311891&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613678012&sct=open_platform
+
+donghai | 汉庭酒店(舟山东港凯虹广场店) | 813183
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=813183&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613721189&sct=open_platform
+
+donghai | 舟山普陀万豪万枫酒店 | 119968173
+wx0e6ed4f51db9d078
+/pages/hotel/detail/index?id=119968173&inday=2027-01-01&outday=2027-01-02&biz=1&ouid=link&AllianceID=9729651&sid=327120872&guid=10650054344_share_9729651_1798613758289&sct=open_platform

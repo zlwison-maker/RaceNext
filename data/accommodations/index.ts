@@ -1,4 +1,5 @@
 import { huanglongHotels, huanglongRecommendations } from "./huanglong-extreme-endurance-race.ts";
+import { batch20261230Hotels, batch20261230Recommendations } from "./batch-20261230.ts";
 import { batch20261215Hotels, batch20261215Recommendations } from "./batch-20261215.ts";
 import { batch20261124Hotels, batch20261124Recommendations } from "./batch-20261124.ts";
 import { batch20261123Hotels, batch20261123Recommendations, heldHuangshanHotelRecommendationId } from "./batch-20261123.ts";
@@ -15,6 +16,7 @@ const hotels: Hotel[] = [
   ...batch20261119Hotels,
   ...batch20261123Hotels,
   ...batch20261124Hotels,
+  ...batch20261230Hotels,
   ...batch20261215Hotels,
   ...huanglongHotels,
   {
@@ -585,6 +587,7 @@ const recommendations: RaceAccommodationRecommendation[] = [
   ...batch20261119Recommendations,
   ...batch20261123Recommendations.filter(({ recommendationId }) => recommendationId !== heldHuangshanHotelRecommendationId),
   ...batch20261124Recommendations,
+  ...batch20261230Recommendations,
   ...batch20261215Recommendations,
   ...huanglongRecommendations,
   {
