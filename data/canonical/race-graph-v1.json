@@ -1,6 +1,6 @@
 {
   "schemaVersion": "race-graph-v1",
-  "generatedAt": "2026-11-17T07:58:31.377Z",
+  "generatedAt": "2026-11-30T08:23:29.598Z",
   "records": [
     {
       "event": {
@@ -11282,7 +11282,7 @@
         "region": "east_china",
         "timezone": "Asia/Shanghai",
         "registrationStatus": "registration_open",
-        "registrationOpenDate": "2026-11-19",
+        "registrationOpenDate": "2026-11-19T10:00:00+08:00",
         "registrationCloseDate": null,
         "registrationUrl": "https://reg.zuicool.com/54221",
         "officialWebsite": "https://cdsxhw.saihuitong.com/event?id=910563&mid=86546",
@@ -11295,7 +11295,7 @@
           41
         ],
         "createdAt": "2026-11-23T07:58:18.817Z",
-        "updatedAt": "2026-11-23T07:58:18.817Z",
+        "updatedAt": "2026-11-30T08:23:29.598Z",
         "governance": {
           "sources": [
             {
@@ -11355,8 +11355,8 @@
               "sourceName": "outopia-mogan-cloud-flower-trail-2027-partner-registration",
               "sourceUrl": "https://reg.zuicool.com/54221",
               "sourceRecordId": "outopia-mogan-cloud-flower-trail-2027-partner-registration",
-              "crawledAt": "2026-11-23T07:54:09.063596+00:00",
-              "confidence": 0.92,
+              "crawledAt": "2026-11-27T06:25:13.991Z",
+              "confidence": 0.95,
               "rawData": {
                 "editionYear": 2027,
                 "contentHash": "9499a417bd58fcfd7cc7cfee598e81f752f93703ba07d2bde6921c6b3677452c",
@@ -11418,10 +11418,10 @@
             },
             "registrationOpenDate": {
               "field": "registrationOpenDate",
-              "sourceType": "registration_platform",
+              "sourceType": "official",
               "sourceName": "outopia-mogan-cloud-flower-trail-2027-partner-registration",
-              "confidence": 0.92,
-              "updatedAt": "2026-11-23T07:58:18.817Z"
+              "confidence": 0.95,
+              "updatedAt": "2026-11-30T08:23:29.598Z"
             }
           },
           "sourcePriority": {
@@ -11435,8 +11435,8 @@
           "missingFields": [
             "registrationCloseDate"
           ],
-          "lastCrawledAt": "2026-11-23T07:55:49.794354+00:00",
-          "lastUpdatedAt": "2026-11-23T07:58:18.817Z",
+          "lastCrawledAt": "2026-11-30T08:23:29.598Z",
+          "lastUpdatedAt": "2026-11-30T08:23:29.598Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
           "reviewNotes": "比赛日仅3月28日；26/27为报到和活动，保留于Evidence。总体合作入口开放，16K渠道已报满。",
@@ -12913,7 +12913,7 @@
         "timezone": "Asia/Shanghai",
         "registrationStatus": "registration_open",
         "registrationOpenDate": "2026-11-18",
-        "registrationCloseDate": "2026-12-20",
+        "registrationCloseDate": "2026-12-20T22:00:00+08:00",
         "registrationUrl": "https://reg.zuicool.com/17623",
         "officialWebsite": "https://www.sichuanbojiesports.com/races/2027-mei-mountain-ren-shou-half-marathon",
         "rulebookUrl": "https://www.sichuanbojiesports.com/articles/331",
@@ -12923,7 +12923,7 @@
           21.0975
         ],
         "createdAt": "2026-11-24T06:51:07Z",
-        "updatedAt": "2026-11-24T06:51:07Z",
+        "updatedAt": "2026-11-30T08:23:29.598Z",
         "governance": {
           "sources": [
             {
@@ -12953,8 +12953,8 @@
               "sourceName": "meishan-renshou-half-marathon-2027-zuicool-registration",
               "sourceUrl": "https://reg.zuicool.com/17623",
               "sourceRecordId": "meishan-renshou-half-marathon-2027-zuicool-registration",
-              "crawledAt": "2026-11-24T06:51:07Z",
-              "confidence": 0.92,
+              "crawledAt": "2026-11-27T06:25:58.369Z",
+              "confidence": 0.95,
               "rawData": {
                 "editionYear": 2027,
                 "fetchedAt": "2026-11-24T06:51:07Z",
@@ -13012,9 +13012,9 @@
             "registrationCloseDate": {
               "field": "registrationCloseDate",
               "sourceType": "official",
-              "sourceName": "meishan-renshou-half-marathon-2027-official-home",
-              "confidence": 0.98,
-              "updatedAt": "2026-11-24T06:51:07Z"
+              "sourceName": "meishan-renshou-half-marathon-2027-zuicool-registration",
+              "confidence": 0.95,
+              "updatedAt": "2026-11-30T08:23:29.598Z"
             },
             "registrationStatus": {
               "field": "registrationStatus",
@@ -13040,8 +13040,8 @@
           "verificationStatus": "verified",
           "verifiedAt": "2026-11-24T06:51:07Z",
           "missingFields": [],
-          "lastCrawledAt": "2026-11-24T06:51:07Z",
-          "lastUpdatedAt": "2026-11-24T06:51:07Z",
+          "lastCrawledAt": "2026-11-30T08:23:29.598Z",
+          "lastUpdatedAt": "2026-11-30T08:23:29.598Z",
           "schemaVersion": "race-graph-v1",
           "dataQualityLevel": "B",
           "reviewNotes": "预报名按抽签执行。终点、后续分区枪次、领物与赛日交通留待正式手册。",
