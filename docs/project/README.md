@@ -1,9 +1,11 @@
 # RaceNext Project Context
-## 当前生产版本 · 2026-12-29
+## 当前生产版本 · 2026-12-30
 
-服务端已部署 [PR #68](https://github.com/zlwison-maker/RaceNext/pull/68) 合并提交 `8d169bb`。生产公开 **34 场赛事、98 个独立组别**。加上黄龙 T2、T3 的 5 个分日展示项，详情共 103 项。35 个公网接口与微信正式版 1.0.1 真机验收通过。[发布结项与验收证据](PR68_PRODUCTION_RELEASE_CLOSEOUT_20261229.md)
+服务端已部署 [PR #70](https://github.com/zlwison-maker/RaceNext/pull/70) 合并提交 `22b5f2a`。生产公开 **38 场赛事、105 个独立组别**。加上黄龙 T2、T3 的 5 个分日展示项，详情共 110 项。本批新增 17 家公开酒店。39 个公网接口与微信正式版 1.0.1 真机验收通过。[发布结项与验收证据](PR70_PRODUCTION_RELEASE_CLOSEOUT_20261230.md)
 
 ## 历史发布记录
+
+2026-12-29，服务端已部署 [PR #68](https://github.com/zlwison-maker/RaceNext/pull/68) 合并提交 `8d169bb`。生产公开 **34 场赛事、98 个独立组别**。加上黄龙 T2、T3 的 5 个分日展示项，详情共 103 项。35 个公网接口与微信正式版 1.0.1 真机验收通过。[发布结项与验收证据](PR68_PRODUCTION_RELEASE_CLOSEOUT_20261229.md)
 
 2026-12-21，生产服务端已部署 [PR #66](https://github.com/zlwison-maker/RaceNext/pull/66) 合并提交 `c8fb822`。公开 **33 场赛事、95 个组别**。动态报名状态已生效，34 个公网接口及微信正式版 1.0.1 真机验收通过。[发布结项与验收证据](PR66_PRODUCTION_RELEASE_CLOSEOUT_20261221.md)
 
@@ -53,6 +55,7 @@
 
 ### Release Handoff
 
+- [四场开发交接](FOUR_RACES_20261230.md) · [PR #70 发布结项及 Data PR 同步](PR70_PRODUCTION_RELEASE_CLOSEOUT_20261230.md)。2026-12-30，服务端及线上正式版真机验收通过。
 - [黄龙开发交接](HUANGLONG_2027_INTEGRATION_20261225.md) · [PR #68 发布结项及 Data PR 同步](PR68_PRODUCTION_RELEASE_CLOSEOUT_20261229.md)。2026-12-29，服务端及线上正式版真机验收通过。
 
 - [报名展示服务端调整与验收](REGISTRATION_DISPLAY_HANDOFF_20261218.md) · [33 场报名审计](REGISTRATION_AUDIT_20261218.md) · [事实与读取时展示规则](RACENEXT_DATA_SYSTEM_V1.md#报名事实与读取时展示)。2026-12-21，[PR #66 已发布并结项](PR66_PRODUCTION_RELEASE_CLOSEOUT_20261221.md)。

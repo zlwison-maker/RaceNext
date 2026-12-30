@@ -3,11 +3,13 @@
 帮跑者找到最适合的下一场比赛。
 
 ## Current Status
-### 当前生产版本 · 2026-12-29
+### 当前生产版本 · 2026-12-30
 
-[PR #68 黄龙极限耐力赛已发布并结项](docs/project/PR68_PRODUCTION_RELEASE_CLOSEOUT_20261229.md)。[生产 API](https://racenext.run/api/races) 公开 **34 场赛事、98 个独立组别**。微信正式版 1.0.1 线上真机验收通过。
+[PR #70 扬州、西湖、黄岩九峰及越野东海已发布并结项](docs/project/PR70_PRODUCTION_RELEASE_CLOSEOUT_20261230.md)。[生产 API](https://racenext.run/api/races) 公开 **38 场赛事、105 个独立组别**。微信正式版 1.0.1 线上真机验收通过。
 
 ### 历史发布
+
+2026-12-29，[PR #68 黄龙极限耐力赛已发布并结项](docs/project/PR68_PRODUCTION_RELEASE_CLOSEOUT_20261229.md)。[生产 API](https://racenext.run/api/races) 公开 **34 场赛事、98 个独立组别**。微信正式版 1.0.1 线上真机验收通过。
 
 2026-12-21，[PR #66 服务端发布及真机验收已结项](docs/project/PR66_PRODUCTION_RELEASE_CLOSEOUT_20261221.md)。[生产 API](https://racenext.run/api/races) 公开 **33 场赛事、95 个组别**。服务端按请求时间计算报名状态，微信正式版保持 1.0.1。
 
