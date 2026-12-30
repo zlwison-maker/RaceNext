@@ -57,7 +57,7 @@ test("West Lake and TDH-65 show verified facts without treating a first wave or 
   const categories = races.flatMap(r => r.categories);
   deepEqual(categories.map(c => [c.distanceKm, c.elevationGain, c.cutoffTimeHours, c.startTimes?.map(t => t.slice(11,16)) ?? null]), [
     [21.0975, null, 3, ["07:40","08:00"]],
-    [21.0975, null, 130/60, null],
+    [21.0975, null, null, null],
     [30, 2079, 6.75, ["07:00","07:10","07:20","07:30"]],
     [30, 2079, 4, ["11:30","12:00"]],
     [65, 3527, 17, null],
@@ -148,7 +148,17 @@ test("Only the reviewed Zhoushan default channel can show open, subject to contr
   equal(registrationDisplay(copy,t),"unknown");
 });
 
-test("Four A–E editorial texts retain reviewed words, including the Donghai research continuation", () => {
+test("West Lake retains 130 minutes in Canonical and shows its last-wave rule only in the guide", () => {
+  const west = records[1].categories[0];
+  equal(west.cutoffTimeHours, 130 / 60);
+  const race = detail(1);
+  equal(race.categories[0].cutoffTimeHours, null);
+  equal(JSON.stringify(race.raceGuide).split("2小时10分钟（按最后一枪起算）").length, 2);
+  ok(!JSON.stringify(race).includes("2.166666"));
+  equal(west.cutoffTimeHours, 130 / 60);
+});
+
+test("Four A–E texts match reviewed copy with the West Lake cutoff and Donghai continuation", () => {
   const normalize = (s: string) => s.replace(/\s+/g, "");
   for (const [i,r] of input.races.entries()) {
     const guide = getRaceEditorialContent(records[i].event.eventId)!;
@@ -156,7 +166,10 @@ test("Four A–E editorial texts retain reviewed words, including the Donghai re
     const original = read(root+r.research).toString();
     ok(original.includes(final));
     const full = r.key === "donghai" ? original.slice(original.indexOf(final)).split("## Trail Only")[0] : final;
-    const expected = full.replace(/^##+ E｜.*$/gm,"").replace(/^##+ (?:[A-D]|0[1-3])｜/gm,"").replace(/^- /gm,"").replaceAll("**","");
+    const reviewed = r.key === "west-lake"
+      ? full.replace("且关门时间相对紧凑。", "关门时间为2小时10分钟（按最后一枪起算）。")
+      : full;
+    const expected = reviewed.replace(/^##+ E｜.*$/gm,"").replace(/^##+ (?:[A-D]|0[1-3])｜/gm,"").replace(/^- /gm,"").replaceAll("**","");
     const actual = [guide.impression.title,...guide.impression.paragraphs.map(p=>p.text),
       guide.viewpoint.title,...guide.viewpoint.paragraphs.map(p=>p.text),guide.evidence.title,
       ...guide.evidence.sections.flatMap(s=>[s.title,...s.paragraphs]),guide.suitability.title,

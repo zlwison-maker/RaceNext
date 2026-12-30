@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T13:27:59.042Z",
+  "checkedAt": "2026-12-30T13:51:38.871Z",
   "smoke": 39,
   "calls": 39,
   "groups": 110,
@@ -166,7 +166,7 @@
       "west-lake-half-marathon-2027",
       1,
       "registration_open",
-      "f4cd3bf6b7cfb7cb7a3ed93bb7de7250ace71592f34720cf14e0cf3aff10d4ba"
+      "566d4fc8014b1c8afdf1692c2e36760d1c175bce136b600c4845d44c30f7fd99"
     ],
     [
       "wuhan-marathon-2027",
@@ -834,5 +834,17 @@
       "sha256": "cb1c479676a432bf27fc63b0268d52766176de30f177d00f365d726de731e8be",
       "observedAt": "2026-12-30T13:19:51.177456+00:00"
     }
-  ]
+  ],
+  "westLakeCutoffReview": {
+    "comparedTo": "ddc7c5ae7c06334acbb407fa05bcaf73c57bf943",
+    "otherDetailResponsesUnchanged": 37,
+    "canonicalMinutes": 130,
+    "publicCutoffTimeHours": null,
+    "clientCoreFactKeys": [
+      "distance"
+    ],
+    "guideExperience": "02",
+    "guideText": "2小时10分钟（按最后一枪起算）",
+    "verifiedWith": "1.0.1 source replay"
+  }
 }
